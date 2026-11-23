@@ -1,0 +1,17 @@
+{
+  "order" : "zz",
+  "description" : "A contract answers what remains once its waiting payments are approved",
+  "expectedResult" : "A contract answers what remains once its waiting payments are approved",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 23-11-2026 At 14:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 23-11-2026 At 14:00:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}
