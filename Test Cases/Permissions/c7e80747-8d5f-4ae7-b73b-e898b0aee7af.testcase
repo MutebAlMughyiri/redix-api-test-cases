@@ -1,0 +1,17 @@
+{
+  "order" : "yn",
+  "description" : "Every route approving projects refuses whoever lacks it and opens for the admin",
+  "expectedResult" : "The registered projects, approving and rejecting a project answer forbidden to someone holding every permission of the project but approving projects, and let the admin through",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 23-11-2026 At 15:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 23-11-2026 At 15:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
