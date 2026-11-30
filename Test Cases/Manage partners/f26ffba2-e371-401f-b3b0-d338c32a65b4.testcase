@@ -1,7 +1,7 @@
 {
   "order" : "zo",
-  "description" : "Whoever holds see all capital sees every partner",
-  "expectedResult" : "Whoever holds SeeAllCapital sees every partner (BR-31)",
+  "description" : "Whoever manages users sees every partner whatever is ticked",
+  "expectedResult" : "Someone holding Manage users sees every partner, their tables unticked or not, so a waiting movement always has an approver (redix-api #184 D2)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""

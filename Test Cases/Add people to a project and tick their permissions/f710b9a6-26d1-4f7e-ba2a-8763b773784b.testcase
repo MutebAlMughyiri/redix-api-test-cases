@@ -1,7 +1,7 @@
 {
   "order" : "zq",
-  "description" : "Row190_many unchooses of one partner at the same moment all answer as done and leave it unchosen",
-  "expectedResult" : "A tick, an untick, a chosen partner, its unchoosing or a role name sent twice at the same moment answers as done for both, keeping one row or none (findings row 190); any other refusal, a change to a row no longer there included, is still refused",
+  "description" : "Row190_many unticks of one table at the same moment all answer as done and leave it unticked",
+  "expectedResult" : "Unticks of one partner's table sent at the same moment all answer as done and leave it unticked once (findings row 190, redix-api #184)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
   "module" : "UC-008",
   "testData" : "",
   "preConditions" : ""

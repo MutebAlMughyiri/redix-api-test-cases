@@ -1,0 +1,17 @@
+{
+  "order" : "zu",
+  "description" : "Loading a project file needs what the file does in their name beside managing project files",
+  "expectedResult" : "Manage project files alone is refused 403 and nothing is saved; with what the file does in their name, recording entries, charging the institution's account, approving, moving money and generating reports, the file loads (findings row 342)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #76 row 342",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

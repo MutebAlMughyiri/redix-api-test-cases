@@ -1,7 +1,7 @@
 {
   "order" : "zm",
-  "description" : "Someone who is no partner sees no partners",
-  "expectedResult" : "redix-api #106: someone without SeeAllCapital sees only the partners chosen for them, or none; a partner's own login gives no sight (BR-31)",
+  "description" : "Someone who is no partner sees no partner unticked for them",
+  "expectedResult" : "Someone who is no partner, the partner's table unticked for them, sees no partner (redix-api #184 R1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""

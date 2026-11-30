@@ -1,7 +1,7 @@
 {
   "order" : "zw",
-  "description" : "Someone with chosen partners sees only their lines and someone with neither sees none",
-  "expectedResult" : "redix-app #101: the partners' history lists partner actions and approved capital movements, one partner's or what I did, only partners the caller sees; adding and changing a partner write History rows; paging is HistoryPage, shared with the accounts' history",
+  "description" : "Someone sees the lines of the partners ticked for them and none of the unticked",
+  "expectedResult" : "The partners' history shows someone the lines of the partners ticked for them, and none once every partner is unticked (redix-api #184 R1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""

@@ -1,7 +1,7 @@
 {
   "order" : "o",
-  "description" : "A document needs a name a group of100 letters at most a file of25 mb at most and is kept once",
-  "expectedResult" : "A document needs a name, a group of 100 letters at most, a file of 25 MB at most, and is kept once",
+  "description" : "A document needs a name a group of100 letters at most a file of25 mb at most and one file may be kept as two documents",
+  "expectedResult" : "A document needs a name, a group of 100 letters at most and a file of 25 MB at most, and one file may be kept as two documents (#107 D1, 24 Nov 2026)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
   "module" : "UC-064",
   "testData" : "",
   "preConditions" : ""

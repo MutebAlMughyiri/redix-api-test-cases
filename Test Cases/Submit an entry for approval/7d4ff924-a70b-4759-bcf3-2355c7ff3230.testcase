@@ -1,7 +1,7 @@
 {
   "order" : "zzm",
-  "description" : "One partners money read by its ID is left to that partner and whoever sees all capital",
-  "expectedResult" : "BR-31: one partner's money read by its id answers 404 to anyone but that partner and whoever holds seeAllCapital; the list and the single read share one filter",
+  "description" : "One partners money read by its ID is left to whoever has that partners table ticked and whoever manages users",
+  "expectedResult" : "A partner's capital movement read by its id is answered to whoever has the partner's table ticked and to whoever manages users, and not found to someone it is unticked for (redix-api #184 R1, D2)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
   "module" : "UC-028",
   "testData" : "",
   "preConditions" : ""
