@@ -1,0 +1,17 @@
+{
+  "order" : "zzv",
+  "description" : "A person signs in with their email in any case of its letters",
+  "expectedResult" : "Signing in with the account's email, in capitals, small letters or with spaces around it, opens the same session the username opens (redix-api #91 R1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #91",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

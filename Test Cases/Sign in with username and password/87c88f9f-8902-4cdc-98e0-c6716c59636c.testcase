@@ -1,0 +1,17 @@
+{
+  "order" : "zzy",
+  "description" : "An instance set up for Google offers it and its start sends the browser to Google",
+  "expectedResult" : "GET /config answers googleSignIn 1, and the app's start answers 303 to Google's page with the instance's client, an S256 challenge, the scope openid email and the instance's own return address (redix-api #188 R5, R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : "The server runs with REDIX_Google__ClientId and REDIX_Google__ClientSecret set"
+}

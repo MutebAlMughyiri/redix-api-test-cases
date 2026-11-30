@@ -1,0 +1,17 @@
+{
+  "order" : "zzw",
+  "description" : "An email no account holds is refused as an unknown username is",
+  "expectedResult" : "An email no account holds answers 401 invalidCredentials, the answer of an unknown username, so no answer says which emails have an account (redix-api #91 R5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #91",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

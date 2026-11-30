@@ -1,0 +1,17 @@
+{
+  "order" : "zzzs",
+  "description" : "A reset code serves once even when requests carry it at the same moment",
+  "expectedResult" : "Five resets sent with one code at the same moment: one answers 204 and the others codeWrong, and the history has one reset (findings row 426)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #76 row 426",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzz",
+  "description" : "Google's start refuses an app that is not REDIX or a challenge that is no S256 one",
+  "expectedResult" : "The app's start answers 400 for an app id that is not REDIX's, a challenge that is not 43 characters, or a language that is neither ar nor en (redix-api #188 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : "The server runs with its Google settings"
+}

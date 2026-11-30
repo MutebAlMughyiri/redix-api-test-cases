@@ -1,0 +1,17 @@
+{
+  "order" : "zzzq",
+  "description" : "An email Google proved that no account holds makes no account",
+  "expectedResult" : "The app is sent googleNoAccount and no account is made; an email Google has not verified opens nothing (redix-api #188 R4); proved by Go against a fake Google",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

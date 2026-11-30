@@ -1,0 +1,17 @@
+{
+  "order" : "zzzm",
+  "description" : "Google's return that no start began has nowhere to go and opens nothing",
+  "expectedResult" : "Google's return to a browser that began no sign-in answers the page saying it did not finish, with no button and no link to an app (redix-api #188 D9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : "The server runs with its Google settings"
+}

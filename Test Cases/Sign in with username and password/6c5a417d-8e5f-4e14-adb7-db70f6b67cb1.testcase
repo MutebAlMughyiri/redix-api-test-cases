@@ -1,0 +1,17 @@
+{
+  "order" : "zzzp",
+  "description" : "A hand-off code opens once and only with the verifier the app began with",
+  "expectedResult" : "The code the return page hands the app opens a session once, within 2 minutes, and only with the verifier whose challenge the app began with, so a code another app catches opens nothing (redix-api #188 R8); proved by Go against a fake Google",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
