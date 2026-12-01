@@ -1,0 +1,17 @@
+{
+  "order" : "h",
+  "description" : "A finished project takes requests as it takes its users",
+  "expectedResult" : "redix-api findings row 289 (the owner, 1 Dec 2026): in a finished project a person asks for a permission and withdraws it, and the manager approves one request and rejects the next, none refused projectFinished",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "Findings row 289",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 20:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 20:50:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
