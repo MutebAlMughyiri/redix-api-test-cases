@@ -1,6 +1,6 @@
 {
   "order" : "zzzm",
-  "description" : "A delete applied to all hides it on every item of that type",
+  "description" : "A delete applied to all removes it from every item of that type",
   "expectedResult" : "\"Apply to all items\" reaches every item of that type, disabled ones too, and no other",
   "status" : "PENDING",
   "steps" : [],

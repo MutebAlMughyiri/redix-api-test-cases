@@ -1,0 +1,17 @@
+{
+  "order" : "h",
+  "description" : "Everyone reads the default template and no manager shapes it",
+  "expectedResult" : "Anyone signed in reads the default template's categories; a manager adding one to it is refused (403), and the default never shows among the projects (redix-api #111 Q5, D6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #111",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 02-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 02-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "module" : "UC-074",
+  "testData" : "",
+  "preConditions" : ""
+}
