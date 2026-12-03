@@ -1,7 +1,7 @@
 {
   "order" : "n",
-  "description" : "A purchases naw al qayd is a list of shira plus and murtaja minus",
-  "expectedResult" : "«نوع القيد» is a core list of the purchase template, «شراء» (+) and «مرتجع» (−) (redix-api #129)",
+  "description" : "Naw al qayd is a column of a list of shira plus and murtaja minus",
+  "expectedResult" : "نوع القيد is a column of a list whose choices say the direction (R9)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-026",
   "testData" : "",
   "preConditions" : ""

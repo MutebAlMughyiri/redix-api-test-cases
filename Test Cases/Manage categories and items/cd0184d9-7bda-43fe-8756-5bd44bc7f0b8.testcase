@@ -1,7 +1,7 @@
 {
   "order" : "zzm",
-  "description" : "A changed type asks the columns of the new type and keeps what a person added",
-  "expectedResult" : "A changed type asks the default columns of the new type, and keeps what a person added",
+  "description" : "A changed type keeps the sets the item has and takes those given for what it needs",
+  "expectedResult" : "The item keeps its sets and takes those given for what its new type needs (R11)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

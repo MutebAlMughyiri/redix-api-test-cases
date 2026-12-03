@@ -1,7 +1,7 @@
 {
   "order" : "m",
-  "description" : "A manager creates a login holding what was ticked and seeing the project who must change the password",
-  "expectedResult" : "A new user can sign in and must change the temporary password (AC-02.1)",
+  "description" : "A manager adds a person holding what was ticked who signs in with a code and sees the project",
+  "expectedResult" : "A new user signs in with a code sent to the email they were added with (AC-02.1, D7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-007",
   "testData" : "",
   "preConditions" : ""

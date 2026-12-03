@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnn",
+  "description" : "An email Google proved that no account holds makes its account",
+  "expectedResult" : "Google's email opens the account holding it, or makes it (R20)",
+  "status" : "DISABLED",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

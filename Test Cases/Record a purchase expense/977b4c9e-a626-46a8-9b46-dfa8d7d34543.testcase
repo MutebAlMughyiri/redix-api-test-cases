@@ -1,0 +1,17 @@
+{
+  "order" : "zzznn",
+  "description" : "A price and a quantity are values kept with the entry and reckon nothing",
+  "expectedResult" : "The price and the quantity are columns of the project like any other: kept, and no amount is worked out of them (R17)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzm",
+  "description" : "A device that asks with six logins in an hour is blocked for an hour",
+  "expectedResult" : "An install that asks with six logins in an hour is blocked for an hour (B7, D14)",
+  "status" : "DISABLED",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-02.8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

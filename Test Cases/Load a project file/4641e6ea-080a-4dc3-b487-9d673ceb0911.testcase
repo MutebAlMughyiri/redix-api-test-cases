@@ -1,7 +1,7 @@
 {
   "order" : "zm",
-  "description" : "A project holding an entry says so and refuses the file with project has entries",
-  "expectedResult" : "AC-53.3, D15: a project holding an entry says so, and refuses the file with projectHasEntries",
+  "description" : "A file that carries entries is refused into a project holding one",
+  "expectedResult" : "A file that carries entries into a project holding one is refused with projectHasEntries (AC-57.3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-071",
   "testData" : "",
   "preConditions" : ""

@@ -1,7 +1,7 @@
 {
   "order" : "s",
-  "description" : "The manager changing a persons email ends the reset code sent to the old one",
-  "expectedResult" : "Another email ends the person's codes, a reset code to the old address and a code to an address not yet confirmed; an edit keeping the email ends none (redix-api #127)",
+  "description" : "The manager changing a persons email sends the next code there and the one before opens nothing of theirs",
+  "expectedResult" : "The code then goes to the new email, and the one before opens nothing of theirs (R7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-007",
   "testData" : "",
   "preConditions" : ""

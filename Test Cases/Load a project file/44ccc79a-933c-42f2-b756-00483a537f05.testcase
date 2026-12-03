@@ -1,7 +1,7 @@
 {
   "order" : "p",
-  "description" : "A project file is read with its report its actual balances its lists and its tables",
-  "expectedResult" : "A project file is read with its report, its actual balances, its lists and its tables",
+  "description" : "A project file brings its missing parts and says how many of each",
+  "expectedResult" : "A file brings its missing lists, sets, categories, items and tables, and says what it added (R13, D5, D6)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-071",
   "testData" : "",
   "preConditions" : ""

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnn",
+  "description" : "An email no account holds becomes one as its code is typed and never before",
+  "expectedResult" : "The account is made when its code is typed, holding no project (R19, D13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

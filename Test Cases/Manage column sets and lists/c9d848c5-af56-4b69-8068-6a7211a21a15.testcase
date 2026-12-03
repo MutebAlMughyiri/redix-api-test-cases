@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnn",
+  "description" : "A set has one column of each fact of the entry and any number of values",
+  "expectedResult" : "A set has one column of each fact of the entry, and any number of values (R8, R10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

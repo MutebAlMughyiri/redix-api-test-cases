@@ -1,7 +1,7 @@
 {
   "order" : "n",
-  "description" : "A file that is not a redix project file is refused and nothing is read",
-  "expectedResult" : "AC-53.9: a file that is not a REDIX project file, or is not laid out as one, is refused with notAProjectFile, and nothing is read",
+  "description" : "A file that is not a redix project file or is of version 1 is refused and nothing is read",
+  "expectedResult" : "A file that is not a REDIX project file, is not laid out as one, or is of version 1 is refused (AC-57.9, D14)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-071",
   "testData" : "",
   "preConditions" : ""

@@ -1,7 +1,7 @@
 {
   "order" : "zv",
-  "description" : "A required custom column is asked only of its item when sending",
-  "expectedResult" : "FR-41, AC-41.1: a required column is asked when sending, of its own item only, and only what its kind of entry is asked",
+  "description" : "A required column is asked of every item of its set when sending",
+  "expectedResult" : "A required column is asked of the items of its set alone when sending (AC-41.1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-022",
   "testData" : "",
   "preConditions" : ""

@@ -1,7 +1,7 @@
 {
   "order" : "t",
-  "description" : "A manager creates a login holding what was ticked and seeing the project who must change the password",
-  "expectedResult" : "A new login holds what was ticked and ReadProject, never the admin's permission",
+  "description" : "A person added holds what was ticked and seeing the project",
+  "expectedResult" : "Who is added holds what was ticked and ReadProject (FR-02)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-008",
   "testData" : "",
   "preConditions" : ""

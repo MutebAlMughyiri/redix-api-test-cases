@@ -1,7 +1,7 @@
 {
   "order" : "x",
-  "description" : "A file with no report no accounts and no rows loads its structure alone and issues nothing",
-  "expectedResult" : "D2, D9: a file with no report, no accounts and no rows loads its structure alone and issues nothing",
+  "description" : "A file of tables alone needs the files permission alone and comes into a project holding entries",
+  "expectedResult" : "A file of tables alone needs ManageProjectFiles alone, and comes into a project that holds entries (D10)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-071",
   "testData" : "",
   "preConditions" : ""

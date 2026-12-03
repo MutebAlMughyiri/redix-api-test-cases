@@ -1,7 +1,7 @@
 {
   "order" : "u",
-  "description" : "A table without the unit price is refused one and takes its amount typed",
-  "expectedResult" : "The unit price and the quantity are kept with the entry as every other column is, and a table without one is refused its value; there is no product column (redix-api #129, R2, R5)",
+  "description" : "A contracts table is refused a column of its items purchases",
+  "expectedResult" : "A contract's payment is asked its contracts' set alone (R11)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-022",
   "testData" : "",
   "preConditions" : ""

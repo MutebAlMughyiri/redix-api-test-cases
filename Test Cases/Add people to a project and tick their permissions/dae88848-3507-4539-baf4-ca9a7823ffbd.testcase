@@ -1,7 +1,7 @@
 {
   "order" : "q",
-  "description" : "An empty form names the username first and the email only after the other fields_as the form orders them",
-  "expectedResult" : "The email is checked after the other fields, in the order the form shows them, so an empty form names the username first",
+  "description" : "A refused person names the first field wrong in the order the form has them",
+  "expectedResult" : "A refusal names the email's form only after the name and mobile (D1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-008",
   "testData" : "",
   "preConditions" : ""

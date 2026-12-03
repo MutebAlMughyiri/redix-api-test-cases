@@ -1,7 +1,7 @@
 {
   "order" : "q",
-  "description" : "More_info_a registration with a description too long creates nothing",
-  "expectedResult" : "A description has at most 2,000 characters, when written and when the project is made or registered",
+  "description" : "More_info_a newcomers project with a description too long creates nothing",
+  "expectedResult" : "A description of more than 2,000 characters is refused, and no project is kept",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-006",
   "testData" : "",
   "preConditions" : ""

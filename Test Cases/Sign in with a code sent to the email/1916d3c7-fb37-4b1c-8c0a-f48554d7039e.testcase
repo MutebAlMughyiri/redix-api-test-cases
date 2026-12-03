@@ -1,0 +1,17 @@
+{
+  "order" : "zzt",
+  "description" : "Development keeps each email as a file in its folder and sends nothing",
+  "expectedResult" : "With no mail server named, each email is kept in a folder and none is sent (#127 D7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

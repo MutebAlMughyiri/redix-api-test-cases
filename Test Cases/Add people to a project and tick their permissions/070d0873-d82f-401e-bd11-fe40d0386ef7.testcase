@@ -1,7 +1,7 @@
 {
   "order" : "p",
-  "description" : "An email another account holds is refused whatever its case",
-  "expectedResult" : "Adding a person needs a well-formed email no other account holds, whatever its case, and a refusal creates nothing (AC-07.8, D1, R9)",
+  "description" : "Someone already in REDIX is added by their email with their own name and mobile",
+  "expectedResult" : "Someone already in REDIX is added by their email, in any case of its letters (D11, G1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-008",
   "testData" : "",
   "preConditions" : ""

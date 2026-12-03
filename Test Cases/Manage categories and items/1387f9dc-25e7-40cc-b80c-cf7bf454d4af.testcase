@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnn",
+  "description" : "An item added standing alone is a line of its side by itself",
+  "expectedResult" : "An item is added to its side standing alone and shows in that side's summary by itself (R18)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

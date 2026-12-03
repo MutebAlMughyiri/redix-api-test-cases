@@ -1,0 +1,17 @@
+{
+  "order" : "zun",
+  "description" : "A projects exported tables imported elsewhere are the same and add nothing the second time",
+  "expectedResult" : "A project's exported tables, imported into another, are the same there, and add nothing the second time (R13, R16)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnn",
+  "description" : "An item moves into and out of a category of its side at any time",
+  "expectedResult" : "An item moves into or out of a category of its side at any time, its entries with it (R19)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
