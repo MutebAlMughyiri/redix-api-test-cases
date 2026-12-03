@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnn",
+  "description" : "A contract holding no payment is unticked back to a table",
+  "expectedResult" : "The table keeps its place with the name typed, and the contract is gone",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 D30",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

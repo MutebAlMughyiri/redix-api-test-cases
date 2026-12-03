@@ -1,7 +1,7 @@
 {
   "order" : "zz",
-  "description" : "Only finance changes a type and never another projects",
-  "expectedResult" : "An item's type changes while no entry names it, in the History table, old and new",
+  "description" : "Only finance changes a side and never another projects",
+  "expectedResult" : "403 for one who only records, 404 for another projects item, 400 for no side there is",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

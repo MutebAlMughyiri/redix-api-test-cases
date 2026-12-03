@@ -1,7 +1,7 @@
 {
   "order" : "m",
-  "description" : "A new set holds the date and the amount and is renamed and deleted while no item uses it",
-  "expectedResult" : "A new set holds the date and the amount; it is renamed, and deleted while no item uses it (R7, R11)",
+  "description" : "A new set holds the date and the amount and is renamed and deleted while no table uses it",
+  "expectedResult" : "A new set holds the date and the amount; it is renamed, and deleted while no table uses it (R7, R11)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

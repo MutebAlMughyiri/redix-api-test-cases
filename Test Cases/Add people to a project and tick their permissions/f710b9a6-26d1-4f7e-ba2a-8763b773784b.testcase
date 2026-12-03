@@ -1,7 +1,7 @@
 {
   "order" : "zq",
   "description" : "Row190_many unticks of one table at the same moment all answer as done and leave it unticked",
-  "expectedResult" : "Unticks of one partner's table sent at the same moment all answer as done and leave it unticked once (findings row 190, redix-api #184)",
+  "expectedResult" : "Unticks of one table sent at the same moment all answer as done and leave it unticked once (findings row 190, redix-api #184)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

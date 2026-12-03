@@ -1,7 +1,7 @@
 {
   "order" : "zr",
-  "description" : "Sub table_a sub table added is offered and takes a purchase",
-  "expectedResult" : "A sub-table added is offered to an expense and takes a purchase",
+  "description" : "Table_a table added is offered and takes a purchase",
+  "expectedResult" : "The purchase is kept in it",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

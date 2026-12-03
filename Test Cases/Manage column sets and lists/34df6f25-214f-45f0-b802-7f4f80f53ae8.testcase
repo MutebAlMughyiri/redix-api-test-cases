@@ -1,7 +1,7 @@
 {
   "order" : "p",
-  "description" : "A set says how many columns it has how many items use it and the types it is offered first",
-  "expectedResult" : "Each set says its columns, the items using it and the types it is offered first (G11)",
+  "description" : "A set says how many columns it has how many tables use it and the sides it is offered first",
+  "expectedResult" : "Ten columns, every table made on it, and the expenses",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

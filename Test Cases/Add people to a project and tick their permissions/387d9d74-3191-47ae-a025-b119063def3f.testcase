@@ -1,7 +1,7 @@
 {
   "order" : "zm",
   "description" : "Row190_many unticks of one permission at the same moment all answer as done and leave no row",
-  "expectedResult" : "A tick, an untick, a chosen partner, its unchoosing or a role name sent twice at the same moment answers as done for both, keeping one row or none (findings row 190); any other refusal, a change to a row no longer there included, is still refused",
+  "expectedResult" : "A tick, an untick, a table unticked, its ticking again or a role name sent twice at the same moment answers as done for both, keeping one row or none (findings row 190); any other refusal, a change to a row no longer there included, is still refused",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
