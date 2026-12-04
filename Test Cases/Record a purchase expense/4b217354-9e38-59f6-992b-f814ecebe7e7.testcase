@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnnn",
+  "description" : "An entry with no movement type is refused",
+  "expectedResult" : "Refused with movementNeeded, a draft too, when the movement type is left out or is neither of the two",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R47",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
