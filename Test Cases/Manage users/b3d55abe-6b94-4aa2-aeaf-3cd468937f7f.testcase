@@ -1,7 +1,7 @@
 {
   "order" : "t",
-  "description" : "A code to an address the person asked for still confirms it after the manager changed their email",
-  "expectedResult" : "A code confirms the address it was sent to, whatever the email was meanwhile (R7, AC-56.1)",
+  "description" : "A code to an address the person asked for still confirms it after the manager changed their email and they signed in again",
+  "expectedResult" : "The manager's change signs the person out of every device (findings row 440); signed in again, the code confirms the address it was sent to, whatever the email was meanwhile (R7, AC-56.1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 05-12-2026 At 06:40:00 [Asia/Riyadh]",
   "module" : "UC-007",
   "testData" : "",
   "preConditions" : ""
