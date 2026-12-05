@@ -1,7 +1,7 @@
 {
   "order" : "m",
   "description" : "Finance adds a supplier with all its details",
-  "expectedResult" : "Finance adds a supplier with its name, VAT number, mobile and default item (FR-06)",
+  "expectedResult" : "Finance adds a supplier with its name, VAT number and mobile (FR-06); a supplier has no usual item, and one sent is not read (findings row 446)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 05-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-017",
   "testData" : "",
   "preConditions" : ""
