@@ -1,0 +1,17 @@
+{
+  "order" : "zzw",
+  "description" : "An edit is PUT and a POST to it is refused",
+  "expectedResult" : "A POST to an account's own route answers 405 and leaves its name; a PUT renames it (redix-api #98)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #98",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "A count may leave accounts out but not every one and none of another project",
+  "expectedResult" : "An empty count is refused nothingCounted and one naming another project's account unknownAccount; a count of one account of two is kept, that account alone checked (FR-24, redix-api #107 D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "FR-24 redix-api #107 D1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

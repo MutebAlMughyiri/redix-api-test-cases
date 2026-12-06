@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "The app reads the fixed limits the checks hold to and the public settings alone",
+  "expectedResult" : "GET /config answers each limit a check holds to, the API's own number, beside the public settings, and no other key: none of the server's own settings (redix-api #107 R8, #186 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 R8 #186 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}

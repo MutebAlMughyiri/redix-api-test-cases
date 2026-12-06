@@ -1,0 +1,17 @@
+{
+  "order" : "zzv",
+  "description" : "An edit changes the name and the custodian and is in the history",
+  "expectedResult" : "A cash custody renamed and given another custodian keeps its type and has both, and «سجل المشروع» says it was changed, naming it as it was and as it is; a bank account edited with nobody is left with nobody (R21)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R21",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

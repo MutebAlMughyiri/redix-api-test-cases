@@ -1,0 +1,17 @@
+{
+  "order" : "zzx",
+  "description" : "A delete is DELETE and the old delete route is gone",
+  "expectedResult" : "The old POST .../delete route answers 404 and deletes nothing; DELETE on the account's own route deletes it (redix-api #98)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #98",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
