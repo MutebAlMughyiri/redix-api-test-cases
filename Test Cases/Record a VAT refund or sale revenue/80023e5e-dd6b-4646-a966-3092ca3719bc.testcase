@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "Revenue waits for approval counts once approved and reaches its account",
+  "expectedResult" : "A sale of 70 sent waits, listed as revenue with its description, counting in the summary as revenue waiting and not as revenue; approved, it raises the revenue, the surplus and its account by 70 (R10, FR-28, D23, AC-28.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R10 FR-28 D23 AC-28.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}

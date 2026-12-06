@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "Removing an approved sale takes it out of the revenue",
+  "expectedResult" : "A sale of 1150 approved, then removed by whoever holds the removal, leaves the revenue at nothing (redix-app #119)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #119",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}

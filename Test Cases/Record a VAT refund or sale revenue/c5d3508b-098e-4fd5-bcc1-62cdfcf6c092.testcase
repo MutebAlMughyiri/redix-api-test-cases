@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "The summary keeps revenue categories apart and they add up to the revenue for every reader",
+  "expectedResult" : "With 500 put into رأس المال and a sale of 70 approved, someone who reads sees revenue categories totalling the revenue of 570, رأس المال last, and none of them among the expense categories (AC-46.7, BR-06)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-46.7 BR-06",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}
