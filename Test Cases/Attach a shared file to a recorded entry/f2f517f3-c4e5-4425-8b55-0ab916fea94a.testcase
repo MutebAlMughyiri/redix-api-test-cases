@@ -1,0 +1,17 @@
+{
+  "order" : "zn",
+  "description" : "An edit keeps the shared file and a file chosen in the form replaces only its own",
+  "expectedResult" : "A draft holding its own file and a shared one, edited with its own file, holds both; edited with another file chosen, holds the shared one and the chosen one (R5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-039",
+  "testData" : "",
+  "preConditions" : ""
+}
