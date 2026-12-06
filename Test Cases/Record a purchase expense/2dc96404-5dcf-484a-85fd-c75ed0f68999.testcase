@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnnt",
+  "description" : "Someone who is not its custodian cannot charge a custody",
+  "expectedResult" : "A person who records entries is refused another's custody accountNotOffered; the manager charges it (Open question 4, BR-33)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-33",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

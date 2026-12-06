@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnns",
+  "description" : "An entry is dated from its projects first day to its today",
+  "expectedResult" : "An entry dated the project's first day or its today is kept; the day before its first day, tomorrow and the year 1 are refused invalidDate (BR-12)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-12",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

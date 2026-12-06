@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnnw",
+  "description" : "An item and a table of another item are refused together",
+  "expectedResult" : "An entry naming one item and a table of another, either way round, is refused unknownTable (AC-38.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-38.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

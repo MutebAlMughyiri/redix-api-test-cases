@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnno",
+  "description" : "An expense keeps the id the phone made and its description with the spaces cut off",
+  "expectedResult" : "The answer names the id the phone made; the description is kept without the spaces around it (UC-022, D10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-022 D10",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

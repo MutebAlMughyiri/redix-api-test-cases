@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnnq",
+  "description" : "An amount that is nothing below zero too big or of more than two decimals is refused",
+  "expectedResult" : "Amounts 0, -5, 1.234 and 1000000000000000.99 are refused invalidAmount; the id of all zeros is refused invalidEntryId (UC-022, NFR-04)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-022 NFR-04",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

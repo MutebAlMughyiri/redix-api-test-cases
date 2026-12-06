@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnnv",
+  "description" : "Someone who does not record entries is offered no table",
+  "expectedResult" : "A person who only reads the project, and one who approves, sees reports and moves money but does not record, are refused unknownTable (BR-33)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-33",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

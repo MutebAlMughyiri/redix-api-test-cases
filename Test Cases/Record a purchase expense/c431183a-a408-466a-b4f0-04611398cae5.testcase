@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnnr",
+  "description" : "Every value a column cannot hold is refused naming it",
+  "expectedResult" : "A key the set has no column for is refused unknownColumn; a price of 1.234 or -5 and a quantity of a word, -2 or 2.125 are refused invalidColumnValue, each naming its column (UC-022)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-022",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
