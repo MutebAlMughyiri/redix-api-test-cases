@@ -1,0 +1,17 @@
+{
+  "order" : "zzo",
+  "description" : "A contract holds its documents each once and goes where its item is moved",
+  "expectedResult" : "A contract added with a document holds it; an amendment naming a file the project does not keep is refused unknownAttachment, and one naming both documents and another item leaves the contract holding the two, on that item (FR-07, UC-021)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "FR-07 UC-021",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

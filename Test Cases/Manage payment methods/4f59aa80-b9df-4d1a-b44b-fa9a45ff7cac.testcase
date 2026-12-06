@@ -1,0 +1,17 @@
+{
+  "order" : "zo",
+  "description" : "Every method pays from every account until one is unticked",
+  "expectedResult" : "A method naming no accounts pays from every account, an account added later is paid from by every method of the project, a deleted account by none, and a deleted method is listed no more (R4, D1b, AC-40.2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R4 D1b AC-40.2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-014",
+  "testData" : "",
+  "preConditions" : ""
+}

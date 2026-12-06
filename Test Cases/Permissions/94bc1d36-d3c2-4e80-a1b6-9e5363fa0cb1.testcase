@@ -1,0 +1,17 @@
+{
+  "order" : "zt",
+  "description" : "No token is asked to sign in and a token that is not valid is named in the challenge",
+  "expectedResult" : "A request with no token is answered 401 as a problem, its challenge \"Bearer\"; one with a token that is not valid is answered 401 with the challenge Bearer error=\"invalid_token\" (AC-02.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-02.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zp",
+  "description" : "A method pays from at least one of the projects accounts",
+  "expectedResult" : "In a project with no account a method naming none pays from nothing, and the first account added is ticked on it; once there is an account, naming none is refused paysFromNothing and an account of no project unknownAccount (R10, D1b)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R10 D1b",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-014",
+  "testData" : "",
+  "preConditions" : ""
+}

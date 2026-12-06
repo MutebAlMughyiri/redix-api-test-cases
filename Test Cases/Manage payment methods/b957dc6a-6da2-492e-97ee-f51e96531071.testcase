@@ -1,0 +1,17 @@
+{
+  "order" : "zn",
+  "description" : "A method pays from the accounts its dialog ticks",
+  "expectedResult" : "A method added paying from a custody pays from it alone; ticking the bank too pays from both, and a rename naming no accounts leaves them (R3, AC-40.2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R3 AC-40.2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-014",
+  "testData" : "",
+  "preConditions" : ""
+}
