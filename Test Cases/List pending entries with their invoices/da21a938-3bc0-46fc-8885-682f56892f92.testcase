@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "Where entries stand whose they are and their period are read from the query",
+  "expectedResult" : "With a sale approved and a purchase waiting, a reader lists both, the waiting one by its status, both for today, none from tomorrow and none of their own (redix-app #104)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #104",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

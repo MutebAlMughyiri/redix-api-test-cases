@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "The count is what the search keeps of what the caller sees",
+  "expectedResult" : "Of a sale and a purchase a reader sees two, and the count shows what each search keeps: one sale, no approved, none of their own, the purchase of 300 (findings row 337)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 337",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

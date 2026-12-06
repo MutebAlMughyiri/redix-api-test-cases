@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "An item of another project is not found",
+  "expectedResult" : "The report of another project's item answers 404 (BR-33)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-33",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

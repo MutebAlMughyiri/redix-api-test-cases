@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "An items tables and its contracts among them add up to its total",
+  "expectedResult" : "Purchases of 115 and 50 in the item's table and a payment of 300 on its contract of 10000 make a total of 465: the table 165, the contract 300 paid of 10000 with 9700 remaining (AC-30.1, redix-api #193 R32)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-30.1 redix-api #193 R32",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

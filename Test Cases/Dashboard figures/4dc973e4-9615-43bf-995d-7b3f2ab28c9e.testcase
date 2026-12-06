@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "The summary carries the reconciliation difference once there is one",
+  "expectedResult" : "Before any count the summary says it was never reconciled and differs by nothing; after a count of 25 it was reconciled and differs by 25 (UC-049)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}

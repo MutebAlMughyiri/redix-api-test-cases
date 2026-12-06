@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "The list gives only what the search keeps the newest first a page at a time",
+  "expectedResult" : "Of two sales and three purchases, the list gives all five newest first; purchases and payments taking two give the two newest purchases; 200 typed gives the sale of 200 (redix-app #104)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #104",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

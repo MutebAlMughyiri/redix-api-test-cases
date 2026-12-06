@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "An approval shows at once in the surplus the pending and the categories",
+  "expectedResult" : "A purchase of 300 waiting counts one entry of 300 waiting and nothing in the expenses or its category; approved, the expenses and its category hold 300, the surplus -300 and nothing waits (AC-34.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-34.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}

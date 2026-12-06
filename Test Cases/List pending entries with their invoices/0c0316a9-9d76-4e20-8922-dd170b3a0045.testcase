@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "A row says why its caller may not change it",
+  "expectedResult" : "The recorder's own waiting entry says it waits for a decision and another's says it is not theirs; the manager may change both; someone who manages any entry but records none is told unknownTable; an approved one says so, and every one in a finished project (findings row 398)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 398",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

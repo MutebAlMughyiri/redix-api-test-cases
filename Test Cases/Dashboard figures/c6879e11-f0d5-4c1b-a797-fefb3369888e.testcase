@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "Completion is expenses as a percentage of revenue everyone sees it and nobody types it",
+  "expectedResult" : "With 1000 sold and 250 spent, whoever reads the project sees 25 percent complete; a completion typed by hand answers 404 (UC-063)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-063",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}
