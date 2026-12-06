@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "Revenue is above zero and asks no payment method",
+  "expectedResult" : "A sale or a movement of -70 is refused invalidAmount; a purchase naming a method the project does not offer is refused unknownPaymentMethod; a sale naming one is refused unknownColumn; a sale with none is kept (redix-app #110 D7, redix-api #193)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #110 D7 redix-api #193",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}

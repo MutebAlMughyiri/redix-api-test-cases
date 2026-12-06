@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "A draft moved to another kind of table becomes that kind and keeps nothing of the old",
+  "expectedResult" : "A purchase's draft moved to the partner's table is revenue, in that table, with no description and no supplier left (redix-app #110 G3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #110 G3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}

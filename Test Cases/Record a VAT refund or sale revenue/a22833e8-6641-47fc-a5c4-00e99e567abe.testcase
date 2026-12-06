@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "An entry read to be changed names its table whatever its kind",
+  "expectedResult" : "A movement of رأس المال and a sale read back are revenue naming their tables; a purchase's draft is a purchase naming its table (redix-app #110 R14)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #110 R14",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}

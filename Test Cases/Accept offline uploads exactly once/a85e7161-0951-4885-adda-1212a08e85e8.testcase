@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "An entry kept offline is entered when it was typed and the history says when it arrived",
+  "expectedResult" : "An entry typed eight hours ago is entered then; one whose phone clock ran an hour ahead, and one sent as typed, are entered when they arrive; the history line of each says when it arrived (findings row 417)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 417",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-029",
+  "testData" : "",
+  "preConditions" : ""
+}

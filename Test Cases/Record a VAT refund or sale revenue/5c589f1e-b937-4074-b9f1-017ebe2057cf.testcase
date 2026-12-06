@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "Add entry offers revenue tables only to whoever moves money",
+  "expectedResult" : "The manager is offered the partner's, the sale's and the purchase's tables; someone who records but moves no money is offered the purchase's alone and refused a movement unknownTable; someone who only reads is offered none (BR-30, redix-app #110 R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-30 redix-app #110 R11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A revenue entry posted twice is one entry",
+  "expectedResult" : "A movement posted twice answers 201, then 200 with the same id waiting for approval, and is listed once (redix-app #110 R15)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #110 R15",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}

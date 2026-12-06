@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "A rejected revenue entry is fixed and sent again in one edit",
+  "expectedResult" : "A movement of 500 sent, rejected, then changed to 600 and sent in one edit waits for approval at 600 (redix-app #110 R13, R14)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #110 R13 R14",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-047",
+  "testData" : "",
+  "preConditions" : ""
+}
