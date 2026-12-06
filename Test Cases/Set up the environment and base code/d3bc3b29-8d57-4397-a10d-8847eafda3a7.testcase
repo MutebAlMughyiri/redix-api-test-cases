@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "A route answers at its path and under api v1 and an unknown path or method is refused as a problem",
+  "expectedResult" : "A project's accounts read the same at /projects/{id}/accounts and /api/v1/projects/{id}/accounts; an unknown path is a 404 problem, and a known path asked with another method a 405 problem saying which methods it allows (R4, R6, N16)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R4 R6 N16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
