@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "A credit note prints as its own minus row in the statements format",
+  "expectedResult" : "Of a purchase of 1150 and a credit note of 320, the credit note is the second row, its movement withdrawing, its amount -320, and the table totals 830 (redix-app #119 D4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #119 D4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

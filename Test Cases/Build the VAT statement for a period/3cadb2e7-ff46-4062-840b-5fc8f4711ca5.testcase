@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "A purchase with no supplier is on the VAT statement with no party and no VAT number",
+  "expectedResult" : "A purchase of 115 with no supplier and no description is a row of the statement with its day, no party, its table for a description, no VAT number and 115 (redix-api #129)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #129",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-056",
+  "testData" : "",
+  "preConditions" : ""
+}

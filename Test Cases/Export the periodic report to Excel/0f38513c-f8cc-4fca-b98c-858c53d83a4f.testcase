@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "The issued report holds every figure as worked out by hand",
+  "expectedResult" : "Purchases of 1250.5 and 749.5 less a credit note of 200, a tax refund of 300 and رأس المال of 6000 and 4000 less 1000 taken out make expenses of 1800, revenue of 9300 and a surplus of 7500, in the report and in its workbook, each figure of الخلاصة a formula reading its sheet (AC-29.1, AC-45.2, FR-29)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-29.1 AC-45.2 FR-29",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

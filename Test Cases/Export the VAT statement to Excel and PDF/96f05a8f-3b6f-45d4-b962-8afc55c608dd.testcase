@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "The VAT workbook works VAT out of each total at the configured rate",
+  "expectedResult" : "Of a purchase of 115 with no description from a supplier with a VAT number and one of 230 with none, the workbook titles its columns, shows the first with its supplier, its table and the VAT number, and works the VAT and the amount before it out of each total and their sum by formulas at the rate GET /config says (D18, AC-47.1, D19)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "D18 AC-47.1 D19",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-057",
+  "testData" : "",
+  "preConditions" : ""
+}

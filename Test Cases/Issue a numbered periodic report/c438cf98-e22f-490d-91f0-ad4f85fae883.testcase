@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "Reports are numbered with no gaps and the next says what waits",
+  "expectedResult" : "With a purchase of 70 waiting, the next report is number 1 with one expense of 70 waiting and no revenue; two issued are 1 and 2, listed newest first with no expenses; report 3, its PDF and its workbook are not found (AC-29.3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-29.3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "What waits is expenses and revenue with partners money apart and the summary the next and the issued report agree",
+  "expectedResult" : "With an expense of 5 waiting and revenue of 270 waiting - 300 put into رأس المال, 100 taken out and 70 of tax refund - the summary, the next report and the issued report each say one expense of 5 and three revenue entries of 270 (findings row 147)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 147",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

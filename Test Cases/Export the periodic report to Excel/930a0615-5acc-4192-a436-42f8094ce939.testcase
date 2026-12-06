@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "The workbook shows waiting expenses beside their difference and waiting revenue under the surplus",
+  "expectedResult" : "With an expense of 5 and revenue of 270 waiting, الخلاصة shows the one expense waiting and its 5 under the difference, and the three revenue entries waiting and their 270 under the surplus (findings row 147)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 147",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "A purchase table prints its items columns in their order each under its own name and no invoice number",
+  "expectedResult" : "A credit note of 320 with its supplier, its unit price, its quantity, its entry type and a file prints in its table's workbook under the table's name: each column under its own name in its order, the amount last, no bill number, the file as «فتح المرفق» (redix-api #129 R1, AC-33.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #129 R1 AC-33.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

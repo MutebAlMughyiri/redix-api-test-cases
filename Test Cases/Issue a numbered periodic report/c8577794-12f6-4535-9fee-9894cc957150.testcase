@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "An entry approved later leaves the issued report as it was and is new in the next",
+  "expectedResult" : "Report 1, issued after a purchase of 100, keeps 0 before, 100, a difference of 100 and a surplus of -100 with its row new; report 2, after another of 40, says 100 before, 140, 40 and -140, the old row not new and the new one new (AC-29.2, BR-26, BR-09)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-29.2 BR-26 BR-09",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "Every row of an items table shows its entrys number and a draft is not there",
+  "expectedResult" : "Of an approved purchase, a draft and another approved one, the table's workbook numbers its rows 1 and 3 under «رقم القيد»; the draft, number 2, is not there (AC-54.6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-54.6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

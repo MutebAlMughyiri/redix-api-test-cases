@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "A reports summary adds up as the statement does",
+  "expectedResult" : "With 1000 approved into رأس المال, a purchase of 300 approved and one of 5 waiting, the report says revenue 1000, expenses 300, a surplus of 700 and one waiting of 5; العظم holds the 300 (BR-03, FR-34)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-03 FR-34",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
