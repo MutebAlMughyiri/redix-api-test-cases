@@ -1,7 +1,7 @@
 {
   "order" : "e",
   "description" : "Only those who see an entrys table are told of it",
-  "expectedResult" : "redix-api #106 R11: an approver unticked from a table is not told of an entry sent into it, and is told of one sent into a table they see",
+  "expectedResult" : "An approver unticked from a table is not told of an entry sent into it, is told of one sent into a table they see, and finds only that one waiting (redix-api #106 R11)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Thursday 19-11-2026 At 04:10:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 19-11-2026 At 04:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
   "module" : "UC-009",
   "testData" : "",
   "preConditions" : ""
