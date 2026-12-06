@@ -1,7 +1,7 @@
 {
   "order" : "p",
-  "description" : "An open value contract adds up with no remaining and no alert",
-  "expectedResult" : "AC-07.2: an open-value contract only adds up",
+  "description" : "A contract with no value adds up with no remaining and no alert",
+  "expectedResult" : "AC-07.2: a contract with no value only adds up (redix-api #197 R2)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 22:45:00 [Asia/Riyadh]",
   "module" : "UC-027",
   "testData" : "",
   "preConditions" : ""
