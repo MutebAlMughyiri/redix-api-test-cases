@@ -1,0 +1,17 @@
+{
+  "order" : "zw",
+  "description" : "A list column is added with its choices or nothing is and a blank choice is left out",
+  "expectedResult" : "A list column is added with all its choices or nothing: a repeated or overlong choice, or a taken column name, adds nothing; a blank choice is left out (D4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 D4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

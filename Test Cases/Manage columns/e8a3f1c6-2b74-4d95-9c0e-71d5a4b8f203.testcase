@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnnnn",
+  "description" : "A new table is offered the columns the last table of an item of its side ticks",
+  "expectedResult" : "Before any table a new one is offered no column beyond the fixed; after one, an expense item's new table is offered what it ticks, required as it was; a revenue item's nothing (G10, G11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G10, G11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

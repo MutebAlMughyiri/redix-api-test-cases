@@ -1,0 +1,17 @@
+{
+  "order" : "zm",
+  "description" : "A column needs a name of at most 100 characters that the project has not",
+  "expectedResult" : "A column's name is required, at most 100 characters, and taken once in the project, adding or renaming; one of 100 characters is kept (R2, BR-15)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnnnnn",
+  "description" : "Every table requires the date the movement type the account and the amount and the description where it says so",
+  "expectedResult" : "A table requires the date, the movement type, the account and the amount; ticked so, the description too, and an entry without it is not sent (R8, R13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R8, R13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

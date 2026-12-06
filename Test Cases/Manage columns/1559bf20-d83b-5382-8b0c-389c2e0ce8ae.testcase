@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnn",
+  "description" : "A new column goes last in the projects one order",
+  "expectedResult" : "A new column goes last in the project's one order, whatever order the columns were moved into (R2, D3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R2, D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

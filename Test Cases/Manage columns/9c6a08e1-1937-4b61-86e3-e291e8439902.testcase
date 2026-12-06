@@ -1,0 +1,17 @@
+{
+  "order" : "zzv",
+  "description" : "An order must name every column of the project exactly once",
+  "expectedResult" : "An order of the project's columns missing one or naming one twice is refused invalidOrder, and the order stays (D3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

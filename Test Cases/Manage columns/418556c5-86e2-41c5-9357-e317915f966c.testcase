@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "Unticking a column takes its values off that tables entries alone",
+  "expectedResult" : "Unticking a column in one table takes its value off that table's entries, and another table's entry keeps its value (G1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

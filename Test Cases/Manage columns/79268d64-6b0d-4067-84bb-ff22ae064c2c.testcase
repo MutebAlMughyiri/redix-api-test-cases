@@ -1,0 +1,17 @@
+{
+  "order" : "zzt",
+  "description" : "A removed column can be removed or changed no more and its name is free again",
+  "expectedResult" : "A removed column answers 404 to its removal, its use and its edit, and its name is free for a new column (G3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

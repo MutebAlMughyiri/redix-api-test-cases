@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnnn",
+  "description" : "A contract added on its own ticks the columns of the last contract",
+  "expectedResult" : "A contract added from Contracts ticks the columns of the last contract of the project, a value column among them (G10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G10",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

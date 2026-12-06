@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A column says how many tables tick it and how many entries hold its value",
+  "expectedResult" : "A column says how many tables tick it and how many entries hold a value of it, of all its tables or of the one table asked (G2, G3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G2, G3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

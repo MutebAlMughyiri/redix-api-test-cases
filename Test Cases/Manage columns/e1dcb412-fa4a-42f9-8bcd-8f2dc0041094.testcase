@@ -1,0 +1,17 @@
+{
+  "order" : "zzzs",
+  "description" : "A finished project refuses every change of its columns and stays readable",
+  "expectedResult" : "A finished project refuses adding, ordering, editing and removing a column with projectFinished, and its columns stay as they were and readable (AC-04.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196, AC-04.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

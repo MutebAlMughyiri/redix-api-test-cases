@@ -1,0 +1,17 @@
+{
+  "order" : "zzzq",
+  "description" : "Everyone with access reads the columns and only whoever manages the structure changes them",
+  "expectedResult" : "Whoever has access reads the columns; adding, a choice, removing and a column's use need ManageStructure, 403 without it (BR-33)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196, BR-33",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

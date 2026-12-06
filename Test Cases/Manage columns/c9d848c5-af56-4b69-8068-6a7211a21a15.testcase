@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnn",
+  "description" : "The project has one column of each fact of the entry and any number of values",
+  "expectedResult" : "A second column of a fact of the entry is refused holdsTaken; values of each kind are added twice; a fact's column removed is offered again (G4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

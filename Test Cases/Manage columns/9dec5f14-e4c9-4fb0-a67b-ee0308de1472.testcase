@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsn",
+  "description" : "Two tables of one item each ask the columns they tick and no other",
+  "expectedResult" : "A column ticked by one table of an item is asked by that table, and refused unknownColumn by the item's other table (R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

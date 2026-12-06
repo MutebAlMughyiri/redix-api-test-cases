@@ -1,0 +1,17 @@
+{
+  "order" : "zzp",
+  "description" : "A column that is not a fixed one is renamed taken out of the reports and required by its table",
+  "expectedResult" : "A column that is not fixed is renamed and taken out of the reports; a table makes it required for its own entries, and another table ticking it does not (R2, R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R2, R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}
