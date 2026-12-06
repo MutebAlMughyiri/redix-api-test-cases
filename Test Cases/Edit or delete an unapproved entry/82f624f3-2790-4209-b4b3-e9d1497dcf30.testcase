@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "The field changes their own draft and not someone elses",
+  "expectedResult" : "Someone of the field is refused 403 changing another's draft; their own draft takes the new amount and description (UC-033)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-033",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

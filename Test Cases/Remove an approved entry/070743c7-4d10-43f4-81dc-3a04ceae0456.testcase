@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "Without the removal an approved entry stays whatever else one holds",
+  "expectedResult" : "The field and the manager, holding every other permission, are refused removing an approved entry 403 (AC-50.1, D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-50.1 D1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-035",
+  "testData" : "",
+  "preConditions" : ""
+}

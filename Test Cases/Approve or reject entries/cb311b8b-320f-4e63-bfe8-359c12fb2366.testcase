@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "Two expenses on a pending supplier approved together approve it",
+  "expectedResult" : "Two expenses on a supplier the field added, approved in one request, are both approved and the supplier with them (AC-44.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-44.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

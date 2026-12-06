@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "An approved entry stays as the server keeps it",
+  "expectedResult" : "Deleting an approved entry is refused 403, and an offline edit of it 409; it keeps its amount (AC-50.2, AC-16.2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-50.2 AC-16.2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

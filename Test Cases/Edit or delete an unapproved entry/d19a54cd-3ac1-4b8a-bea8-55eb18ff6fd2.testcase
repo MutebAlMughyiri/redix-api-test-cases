@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "A rejected entry is fixed and sent again in one edit and keeps who entered it and when",
+  "expectedResult" : "A rejected entry changed to 175 and sent in one edit waits for approval; it still names its author and the moment it was entered (UC-033)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-033",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

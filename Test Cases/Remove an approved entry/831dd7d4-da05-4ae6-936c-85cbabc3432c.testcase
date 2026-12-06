@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A removed entry leaves every list and is changed no more",
+  "expectedResult" : "A removed entry leaves the project's entries and the recorder's own; reading it, its row, changing it, describing it, sending it and removing it again answer 404 (D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "D1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-035",
+  "testData" : "",
+  "preConditions" : ""
+}

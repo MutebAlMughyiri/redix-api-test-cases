@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "Once sent the manager reads and changes it before approval",
+  "expectedResult" : "The field's draft, once sent, is read and changed by the manager before it is approved (BR-42)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-42",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

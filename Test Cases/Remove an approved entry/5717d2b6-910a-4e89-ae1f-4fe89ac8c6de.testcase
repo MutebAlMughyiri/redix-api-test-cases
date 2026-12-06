@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "A removed entry leaves the summary its account and its item",
+  "expectedResult" : "Of two approved purchases of 100 and 200, removing the second leaves the summary's expenses 100, the account -100 and the item 100 (D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "D1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-035",
+  "testData" : "",
+  "preConditions" : ""
+}

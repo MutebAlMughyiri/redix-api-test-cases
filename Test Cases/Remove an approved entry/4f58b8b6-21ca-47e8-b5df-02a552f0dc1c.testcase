@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "A removed entry comes back with every figure and the history says who",
+  "expectedResult" : "Restored, the entry counts in the summary again and is listed; the project history's newest line of entries says the remover restored it (Undo)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "Undo",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-035",
+  "testData" : "",
+  "preConditions" : ""
+}

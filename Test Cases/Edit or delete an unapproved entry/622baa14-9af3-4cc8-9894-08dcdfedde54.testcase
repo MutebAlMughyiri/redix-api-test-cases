@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "The list gives the newest as many as asked and every one when not asked",
+  "expectedResult" : "Of three drafts, the list gives all three; take=2 gives two, the newest first (redix-app #105 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #105 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

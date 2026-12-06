@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "The histories leave the removed entrys approval",
+  "expectedResult" : "The approval history and the accounts' history hold the approved purchase of 200 until it is removed, and no line of it after (D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "D1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-035",
+  "testData" : "",
+  "preConditions" : ""
+}

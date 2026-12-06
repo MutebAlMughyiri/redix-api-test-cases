@@ -1,0 +1,17 @@
+{
+  "order" : "zn",
+  "description" : "What was typed keeps the lines whose reason or amount holds it",
+  "expectedResult" : "مكرره keeps the rejection whose reason is spelled مكررة; 1150 keeps the approval (redix-app #104 R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #104 R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

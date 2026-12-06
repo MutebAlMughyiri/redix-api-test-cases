@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "Every approval and rejection is a line newest first saying who on which item and for how much",
+  "expectedResult" : "The approval history holds the rejection of 300 with its reason, then the approval of 1150 with none, each by the admin, on its item (the owner, 12 Nov 2026)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "the owner, 12 Nov 2026",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

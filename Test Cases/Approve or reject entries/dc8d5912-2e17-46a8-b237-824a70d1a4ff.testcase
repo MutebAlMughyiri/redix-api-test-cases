@@ -1,0 +1,17 @@
+{
+  "order" : "zo",
+  "description" : "Another projects decisions are not in its approval history",
+  "expectedResult" : "A project with no decision of its own reads an empty approval history while another project has two (the owner, 12 Nov 2026)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "the owner, 12 Nov 2026",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

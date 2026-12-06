@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "Whoever holds the removal removes an approved entry and the history says who",
+  "expectedResult" : "Someone holding the removal removes an approved entry; the project history's newest line of entries says they deleted it (AC-50.1, FR-50)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-50.1 FR-50",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-035",
+  "testData" : "",
+  "preConditions" : ""
+}

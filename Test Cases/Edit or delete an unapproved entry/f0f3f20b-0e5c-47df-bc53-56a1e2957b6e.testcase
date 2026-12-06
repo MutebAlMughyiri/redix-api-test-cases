@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "Nobody but its author sends changes describes deletes or attaches to a draft",
+  "expectedResult" : "The manager is refused 403 sending, changing, describing, deleting and attaching a file to the field's draft (BR-42)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-42",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

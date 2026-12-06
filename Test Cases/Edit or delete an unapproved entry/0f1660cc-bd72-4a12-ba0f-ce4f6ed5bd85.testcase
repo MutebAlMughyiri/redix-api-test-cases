@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "Notes hold two thousand characters and change on an approved entry",
+  "expectedResult" : "An approved entry's notes of 2001 characters are refused 400, and of 2000 are kept (UC-033, AC-50.2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-033 AC-50.2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

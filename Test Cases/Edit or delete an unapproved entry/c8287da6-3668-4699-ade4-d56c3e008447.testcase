@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "Someone who reads sees every sent entry with its status and no one elses draft",
+  "expectedResult" : "A member who reads lists a sent entry as pendingApproval and not the field's draft; its author lists the draft as draft (UC-033, BR-42)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-033 BR-42",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

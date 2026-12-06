@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "A bill not approved is deleted draft waiting or rejected and its history stays",
+  "expectedResult" : "A rejected, a waiting and a draft entry are each deleted, are found no more, and the project history keeps a deleted line for each (UC-033)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-033",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

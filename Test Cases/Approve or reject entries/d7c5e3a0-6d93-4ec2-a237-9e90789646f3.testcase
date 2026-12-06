@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "A rejections reason past five hundred characters is refused",
+  "expectedResult" : "A reason of 501 characters is refused invalidReason (AC-19.1, redix-api #107 R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-19.1 redix-api #107 R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "Only a removed entry comes back and only for whoever holds the removal",
+  "expectedResult" : "Restoring an entry not removed answers 404; restoring a removed one without the removal answers 403 (Undo)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "Undo",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-035",
+  "testData" : "",
+  "preConditions" : ""
+}

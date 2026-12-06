@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "A list row carries its notes account and payment method",
+  "expectedResult" : "A draft's row in the entries list carries its description and the names of its account and its payment method (findings row 201, UC-083)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 201 UC-083",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}
