@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnnz",
+  "description" : "An entry is not sent without an account",
+  "expectedResult" : "An expense sent for approval with no account is refused requiredColumnMissing; with its account it is kept (redix-api #193 R60)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R60",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

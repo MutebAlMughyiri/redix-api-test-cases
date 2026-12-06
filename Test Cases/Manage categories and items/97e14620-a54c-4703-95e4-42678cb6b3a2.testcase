@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnno",
+  "description" : "A contract holding a payment is neither unticked nor removed",
+  "expectedResult" : "A contract holding a payment refuses being made a table and being removed tableHasEntries (409), and stays a contract (redix-api #193 G16)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 G16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

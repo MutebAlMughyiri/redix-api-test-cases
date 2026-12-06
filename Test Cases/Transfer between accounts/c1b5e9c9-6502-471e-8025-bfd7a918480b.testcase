@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "A transfer is dated within its project as an entry is",
+  "expectedResult" : "In a project begun 15 days ago, a transfer dated the day before it began, tomorrow or the year 1 is refused invalidDate and nothing moves; one dated its first day and one dated today move (BR-12, redix-api #107 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-12 redix-api #107 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-040",
+  "testData" : "",
+  "preConditions" : ""
+}

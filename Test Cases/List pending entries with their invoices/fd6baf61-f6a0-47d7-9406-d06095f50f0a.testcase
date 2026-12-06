@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "The entries list read in batches keeps its order and its take",
+  "expectedResult" : "Of 1200 entries, the list gives each once, newest first and then by number; a take of 1, 499, 500, 501, 1000 or 5000 gives that many of its first, or all (redix-api #87 R6 R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #87 R6 R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

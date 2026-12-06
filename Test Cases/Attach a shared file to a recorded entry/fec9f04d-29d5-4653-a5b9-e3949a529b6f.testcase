@@ -1,0 +1,17 @@
+{
+  "order" : "zo",
+  "description" : "An edit sending back a file the entry holds keeps it once",
+  "expectedResult" : "A draft holding its own file and a shared one, edited with the shared file chosen, holds the shared file alone, once (findings row 345)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 345",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-039",
+  "testData" : "",
+  "preConditions" : ""
+}

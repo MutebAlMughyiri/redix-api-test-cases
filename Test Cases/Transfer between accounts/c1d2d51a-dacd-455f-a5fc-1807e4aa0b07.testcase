@@ -1,7 +1,7 @@
 {
   "order" : "n",
   "description" : "A transfer is refused where it may not move and nothing moves",
-  "expectedResult" : "An amount of 0, -5, 1.234 or past the limit, one account to itself, to or from a disabled one, to another project's, more than the bank holds and notes past 1000 characters are each refused naming why; someone who does not move money is refused 403; nothing moves; exactly what the bank holds, with 1000 characters of notes, moves (R14, R26, D1)",
+  "expectedResult" : "An amount of 0, -5, 1.234, past the limit or no number, one account to itself, to or from a disabled one, to another project's, more than the bank holds and notes past 1000 characters are each refused naming why; someone who does not move money is refused 403; nothing moves; exactly what the bank holds, with 1000 characters of notes, moves (R14, R26, D1, redix-api #107 D6)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

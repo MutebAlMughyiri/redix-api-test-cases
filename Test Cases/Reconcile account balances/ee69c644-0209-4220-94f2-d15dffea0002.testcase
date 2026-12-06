@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "A balance that is no number is refused as an amount",
+  "expectedResult" : "A count whose actual balance is no number is refused invalidAmount and nothing is counted; one of 25 is counted (redix-api #107 D6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "zzznnnq",
   "description" : "An amount that is nothing below zero too big or of more than two decimals is refused",
-  "expectedResult" : "Amounts 0, -5, 1.234 and 1000000000000000.99 are refused invalidAmount; the id of all zeros is refused invalidEntryId (UC-022, NFR-04)",
+  "expectedResult" : "Amounts 0, -5, 1.234, 1000000000000000.99 and one that is no number are refused invalidAmount; the id of all zeros is refused invalidEntryId (UC-022, NFR-04, redix-api #107 D6)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

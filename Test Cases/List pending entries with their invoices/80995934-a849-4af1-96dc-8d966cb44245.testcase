@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "A page begins after the entry its before names",
+  "expectedResult" : "Of 1200 entries, a page of 100 before the entry at 0, 499, 500, 1100 or the last gives the next 100 after it, or what is left; an unknown entry or one that is no id is refused unknownEntry (findings row 383)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 383",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "zy",
   "description" : "An item with an entry keeps its side",
-  "expectedResult" : "itemHasEntries (409), and the item is as it was",
+  "expectedResult" : "An expense item holding an entry and a revenue item holding one each refuse another side itemHasEntries (409) and keep theirs; the revenue item's table refuses its removal tableHasEntries",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnny",
+  "description" : "An entrys today is its projects today in its zone",
+  "expectedResult" : "A project in Shanghai and one in Los Angeles each take an entry dated their own today and refuse one dated the day after it invalidDate (BR-12, redix-app #107)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-12 redix-app #107",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
