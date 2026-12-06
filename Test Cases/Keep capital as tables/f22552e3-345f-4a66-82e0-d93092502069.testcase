@@ -1,0 +1,17 @@
+{
+  "order" : "zynnnt",
+  "description" : "Money in and out is an entry and the old routes are gone",
+  "expectedResult" : "Adding a partner's table makes no account; the old routes of capital movements, revenue, expenses, contractor payments and partners answer 404 (R4, R6, redix-api #110, #193 R35)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R4 R6 redix-api #110 #193 R35",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

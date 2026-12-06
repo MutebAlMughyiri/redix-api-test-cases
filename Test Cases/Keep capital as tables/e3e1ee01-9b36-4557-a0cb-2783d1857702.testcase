@@ -1,0 +1,17 @@
+{
+  "order" : "zynnno",
+  "description" : "A movement counts only once approved and a rejected one never",
+  "expectedResult" : "A movement of 1000 waiting leaves رأس المال at nothing, with no table; approved, it counts 1000; one of 500 rejected leaves it at 1000 (R10, BR-30)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R10 BR-30",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

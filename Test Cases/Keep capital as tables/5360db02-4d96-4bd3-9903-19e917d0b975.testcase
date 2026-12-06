@@ -1,7 +1,7 @@
 {
   "order" : "zu",
   "description" : "Money put in adds to its table and money taken out lowers it",
-  "expectedResult" : "The tables say 3,000 and 500, the item 3,500, and the projects revenue the same",
+  "expectedResult" : "Of 5000 put in and 2000 taken out of one table and 500 put in another, the tables hold 3000 and 500, رأس المال, the revenue and the account 3500 (FR-25, BR-05, redix-api #193 R36, G23)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""

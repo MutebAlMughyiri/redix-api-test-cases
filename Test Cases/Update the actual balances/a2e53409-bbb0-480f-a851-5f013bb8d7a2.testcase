@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "The difference is the actual balances less the surplus",
+  "expectedResult" : "Before any count each account shows unchecked; with 1000 put in, a count of 700.25 and 200.50 answers a surplus of 1000, 900.75 counted and a difference of -99.25; an account added after it shows unchecked and the others checked (AC-24.1, BR-08, findings row 215)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-24.1 BR-08 findings row 215",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-040",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "zynn",
   "description" : "Money is taken out of any revenue table",
-  "expectedResult" : "The table of the sale says 600 of 1,000 put in and 400 taken out",
+  "expectedResult" : "Of 1000 sold and 400 taken back out of the sale table, the item, the revenue and the account hold 600 (redix-api #193 R36)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""

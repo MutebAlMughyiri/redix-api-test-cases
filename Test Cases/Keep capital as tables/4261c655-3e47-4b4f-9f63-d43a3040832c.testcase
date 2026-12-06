@@ -1,0 +1,17 @@
+{
+  "order" : "zynnns",
+  "description" : "What waits names each entrys table and a movement sent tells whoever approves",
+  "expectedResult" : "What waits and the entries list name a partner's movement B (رأس المال), one in a table of no name رأس المال, and a sale البيع; whoever approves is told the movement was sent, and who sent it is not (redix-api #101 R16, #193 R38)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #101 R16 #193 R38",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

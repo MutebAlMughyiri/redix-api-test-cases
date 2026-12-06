@@ -1,0 +1,17 @@
+{
+  "order" : "zynnnr",
+  "description" : "A disabled capital takes no movement yet its table is still renamed",
+  "expectedResult" : "Once رأس المال is disabled, a movement into its table is refused unknownTable, and the table is still renamed (BR-15, UC-109)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "BR-15 UC-109",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

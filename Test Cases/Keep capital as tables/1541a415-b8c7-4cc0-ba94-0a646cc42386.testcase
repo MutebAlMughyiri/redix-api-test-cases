@@ -1,0 +1,17 @@
+{
+  "order" : "zynnnq",
+  "description" : "A movements text is its description and it takes a receipt or none",
+  "expectedResult" : "A movement's row shows its description, and shows the new one once it is changed; a movement keeps no file, or its receipt when sent with one (UC-109)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-109",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

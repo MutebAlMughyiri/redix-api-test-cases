@@ -1,0 +1,17 @@
+{
+  "order" : "zynnnp",
+  "description" : "A movements row names its movement type and signs its amount",
+  "expectedResult" : "Of 300 put in and 100 taken out, the rows of the partner's table say إضافة مبلغ at 300 and سحب مبلغ at -100 (redix-api #129, #193 R47)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #129 #193 R47",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}
