@@ -1,7 +1,7 @@
 {
   "order" : "z",
   "description" : "An amendment with the value left empty leaves the contract with none",
-  "expectedResult" : "An amendment sent with no value leaves the contract with a value of 0, answering isOpenValue (redix-api #197 R2)",
+  "expectedResult" : "An amendment sent with no value leaves the contract with a value of 0, answering hasNoValue (redix-api #197 R2)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

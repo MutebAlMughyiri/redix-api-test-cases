@@ -1,7 +1,7 @@
 {
   "order" : "r",
   "description" : "A contract whose value is left empty or 0 has none set",
-  "expectedResult" : "A contract whose value is left empty, or sent as 0, has a value of 0 and answers isOpenValue; one with a value does not (redix-api #197 R2, R5)",
+  "expectedResult" : "A contract whose value is left empty, or sent as 0, has a value of 0 and answers hasNoValue; one with a value does not (redix-api #197 R2, R5)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
