@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "An answer keeps the trace id of the apps traceparent",
+  "expectedResult" : "A request carrying a traceparent is answered with an X-Trace-Id of the same trace and a span of its own; a traceparent that is not one gets a new trace of 55 characters (incidents R10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "incidents R10",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}

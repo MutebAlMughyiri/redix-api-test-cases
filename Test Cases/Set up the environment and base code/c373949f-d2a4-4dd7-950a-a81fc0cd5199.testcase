@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "The privacy policy and the terms are served to anyone in Arabic and English naming REDIXs contact",
+  "expectedResult" : "/privacy and /terms answer anyone as text/html; charset=utf-8, each in Arabic and English and naming Tech Details, and each names REDIX's info@ address once under «التواصل», then once under «Contact» (Q6, R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "Q6 R11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
