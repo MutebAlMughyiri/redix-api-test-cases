@@ -1,0 +1,17 @@
+{
+  "order" : "zwo",
+  "description" : "A manager types what someone is called in the project of at most 50 letters and that person reads it",
+  "expectedResult" : "A role name is kept without the spaces around it, up to 50 letters, and emptied; the person reads it with their project. One of 51 letters is refused invalidRoleName, and someone of another project is not found (UC-008)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-008",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

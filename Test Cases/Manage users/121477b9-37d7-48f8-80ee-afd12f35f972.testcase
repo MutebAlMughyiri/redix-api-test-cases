@@ -1,0 +1,17 @@
+{
+  "order" : "zzuo",
+  "description" : "Each person says when they were last seen or never before their first sign in",
+  "expectedResult" : "A person added and not yet signed in is last seen at 1900-01-01T00:00:00Z; once signed in, at that moment, which the answer to a change of their role name says too (redix-api #182)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #182",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-007",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zto",
+  "description" : "A confirmed address signs its person out of every other device",
+  "expectedResult" : "Once a person confirms a new address, the device that confirmed it keeps working and every other device of theirs is signed out (findings row 440)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 440",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}
