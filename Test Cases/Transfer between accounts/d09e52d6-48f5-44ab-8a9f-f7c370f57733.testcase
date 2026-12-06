@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "An account is deleted only when nothing names it",
+  "expectedResult" : "An account a transfer, a count or a draft names is refused deleting accountInUse; one nothing names is refused to someone without the settings 403 and deleted by the manager, its creation and deletion left in its project's account history (R15, BR-15)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R15 BR-15",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-040",
+  "testData" : "",
+  "preConditions" : ""
+}

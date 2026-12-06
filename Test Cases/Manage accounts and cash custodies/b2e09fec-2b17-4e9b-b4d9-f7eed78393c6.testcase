@@ -1,0 +1,17 @@
+{
+  "order" : "zzq",
+  "description" : "Drafts sends and rejections are not account lines",
+  "expectedResult" : "A draft, an entry waiting and one rejected leave the account history at the bank's creation alone (H11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "H11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

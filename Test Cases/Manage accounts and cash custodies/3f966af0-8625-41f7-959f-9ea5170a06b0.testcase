@@ -1,0 +1,17 @@
+{
+  "order" : "zz",
+  "description" : "A member reads every kind of account line with who and when newest first",
+  "expectedResult" : "Someone who reads the project sees, newest first, the count, the purchase paid, the transfer, the treasury added, the sale received and the bank added, each by whoever did it, just now (H1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "H1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

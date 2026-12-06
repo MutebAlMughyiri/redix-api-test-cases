@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "A transfer moves money between two accounts at once and never the surplus",
+  "expectedResult" : "Of 5000 in the bank, 100 moved to the treasury leaves 4900 and 100, and the surplus as it was (FR-23, AC-23.2, BR-41)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "FR-23 AC-23.2 BR-41",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-040",
+  "testData" : "",
+  "preConditions" : ""
+}

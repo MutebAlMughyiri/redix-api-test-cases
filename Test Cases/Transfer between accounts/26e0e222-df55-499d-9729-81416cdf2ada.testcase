@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "Transfers and account changes are in the history",
+  "expectedResult" : "A transfer is a line of the account history; the treasury's creation, disabling and enabling are three lines of the project history, and a custody added is one more (R21)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R21",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-040",
+  "testData" : "",
+  "preConditions" : ""
+}

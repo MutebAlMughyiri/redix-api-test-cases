@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "The entries list carries the shortfall a draft counts itself and approval forgets it",
+  "expectedResult" : "Of 100 in the bank, 150 waiting is short 50 on the list and a draft of 20 short 70; approved, the 150 is short nothing and the draft still 70 (R16)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-040",
+  "testData" : "",
+  "preConditions" : ""
+}

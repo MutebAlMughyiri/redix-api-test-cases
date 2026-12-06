@@ -1,0 +1,17 @@
+{
+  "order" : "zzo",
+  "description" : "Someone outside is refused and another projects account is unknown",
+  "expectedResult" : "Someone outside the project is refused its account history 403; another project's account is refused unknownAccount; someone taken out of the project is refused (H4, H5, H8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "H4 H5 H8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzn",
+  "description" : "Each project reads only its own account lines",
+  "expectedResult" : "Someone in two projects reads each one's own lines alone, no line in both, and a page asked from the other project's line still holds this one's alone (H2, H3, H6, H13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "H2 H3 H6 H13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
