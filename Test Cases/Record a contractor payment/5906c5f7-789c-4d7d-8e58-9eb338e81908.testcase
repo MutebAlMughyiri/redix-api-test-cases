@@ -1,7 +1,7 @@
 {
   "order" : "zp",
   "description" : "What was typed is refused when it cannot be kept",
-  "expectedResult" : "What was typed; a disabled contract; a finished project; the History table; an id sent twice",
+  "expectedResult" : "A payment of 0 or 1.234, notes of 2001 characters, and a date before the project started or after today are each refused naming why (UC-027, NFR-04, AC-38.1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
   "module" : "UC-027",
   "testData" : "",
   "preConditions" : ""

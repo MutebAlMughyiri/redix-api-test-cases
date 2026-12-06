@@ -1,0 +1,17 @@
+{
+  "order" : "zy",
+  "description" : "A contracts report and its files hold its own payments alone",
+  "expectedResult" : "Of two contracts on one item, paid 3000 and 777, the first's report holds its table alone at 3000 of the item's 3777; its workbook prints its payment, the total, the value and the remaining, and its PDF is a PDF (the owner, 12 Nov 2026)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "the owner 12 Nov 2026",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-027",
+  "testData" : "",
+  "preConditions" : ""
+}

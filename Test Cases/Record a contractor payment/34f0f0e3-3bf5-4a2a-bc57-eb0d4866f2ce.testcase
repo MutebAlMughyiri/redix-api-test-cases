@@ -1,0 +1,17 @@
+{
+  "order" : "zx",
+  "description" : "The item report and its workbook print each payments place in the contract",
+  "expectedResult" : "A payment of 1000 inside and 2000 outside a contract of 34000 leave 33000 remaining; the item's report pays 1000 of 3000 in the contract's table, and its workbook prints them inside and outside the contract (AC-13.1, redix-api #129 R1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-13.1 redix-api #129 R1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-027",
+  "testData" : "",
+  "preConditions" : ""
+}

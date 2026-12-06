@@ -1,0 +1,17 @@
+{
+  "order" : "zw",
+  "description" : "Recording a payment answers how the contract stands once it is counted",
+  "expectedResult" : "Of a 34000 contract, 30000 sent answers 4000 remaining; 5000 more answers an overrun of -1000 counting the 30000 waiting; once both are approved the contract is paid 35000 and overrun (AC-07.1, BR-10, FR-12, FR-21)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-07.1 BR-10 FR-12 FR-21",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-027",
+  "testData" : "",
+  "preConditions" : ""
+}
