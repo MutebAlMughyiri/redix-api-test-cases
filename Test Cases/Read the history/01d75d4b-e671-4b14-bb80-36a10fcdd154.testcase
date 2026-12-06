@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "My history is my own logins lines alone",
+  "expectedResult" : "Someone's own history holds their biometrics, their sign-ins and the manager's change of their email, by whoever did each; the sign-ins and the typed name filter it; no sign-in shows in the project history, none of their lines in the manager's own history, and no hash anywhere (UC-069 R6, R9, R14, redix-api #190 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069 R6 R9 R14 redix-api #190 R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

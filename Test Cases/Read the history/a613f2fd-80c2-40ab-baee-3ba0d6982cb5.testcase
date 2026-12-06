@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "One request is one line of the record it acted on",
+  "expectedResult" : "A project just started holds its registration and approval alone; an item added with its table is one line, and a purchase kept as a draft one line (UC-069 R2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069 R2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

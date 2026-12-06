@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "The project history opens by its permission which a projects starter holds",
+  "expectedResult" : "Whoever started the project reads its history; someone in it without seeProjectHistory is refused 403 (UC-069 R1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069 R1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

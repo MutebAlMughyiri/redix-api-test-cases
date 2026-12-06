@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A line names its record even after it is deleted",
+  "expectedResult" : "A unit B3 renamed B4 then deleted shows deleted unit B4, changed unit B4 saying it was B3, and created unit B3 (UC-069 R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069 R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

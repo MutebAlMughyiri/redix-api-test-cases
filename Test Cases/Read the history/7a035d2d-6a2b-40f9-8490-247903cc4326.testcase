@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "A line shows only to whoever may see its record",
+  "expectedResult" : "Someone who reads the history is not shown another's draft, a table unticked for them or a permission given, which the manager is shown; both see an item added (UC-069 R3, BR-31)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069 R3 BR-31",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

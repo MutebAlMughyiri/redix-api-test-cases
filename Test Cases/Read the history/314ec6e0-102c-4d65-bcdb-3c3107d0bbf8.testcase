@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "A history is filtered by kind and person and searched",
+  "expectedResult" : "The accounts kind keeps the lines of accounts and payment methods alone; one person's keeps what they did; what was typed keeps the lines holding it; any other kind keeps every line (UC-069 R5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069 R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}
