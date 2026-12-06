@@ -1,0 +1,17 @@
+{
+  "order" : "zzy",
+  "description" : "The zones offered come with their city and offset",
+  "expectedResult" : "GET /time-zones offers 18 zones, Asia/Riyadh first as timeZone.riyadh 180 minutes ahead of UTC, and every zone's word is in both the Arabic and the English bundle (redix-api #107 R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

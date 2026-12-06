@@ -1,0 +1,17 @@
+{
+  "order" : "zzw",
+  "description" : "A manager puts the project in a zone of the list",
+  "expectedResult" : "A new project is in Asia/Riyadh, 180 minutes ahead of UTC; its manager puts it in Asia/Shanghai, 480 minutes ahead, and putting it there again writes no second history line (redix-api #107 R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}
