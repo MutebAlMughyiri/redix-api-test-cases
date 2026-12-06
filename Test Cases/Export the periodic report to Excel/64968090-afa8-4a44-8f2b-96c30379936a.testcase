@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "The sheets follow the summarys reading order and the hidden lists sheet is last",
+  "expectedResult" : "The workbook opens on الخلاصة, then رأس المال, then each item's sheet in the order the summary reads them, and ends with القوائم, the one sheet hidden (redix-api #129)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #129",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

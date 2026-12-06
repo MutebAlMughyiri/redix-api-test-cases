@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "Every column fits its content and text past forty five characters wraps",
+  "expectedResult" : "A description of more than 45 characters makes its column 45 characters wide and wraps; the date and the amount show whole, at least 10 characters wide, and no row keeps a height of its own (AC-46.11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-46.11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

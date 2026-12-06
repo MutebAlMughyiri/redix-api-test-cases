@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "Each summary lines name opens its sheet and each sheet links back outside what prints",
+  "expectedResult" : "The summary's line of العظم opens the sheet of الحديد at A1; that sheet's «← الخلاصة» opens the summary at A1 and stands outside the range the sheet prints (redix-api #129)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #129",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "The VAT workbook is in Excels own look Calibri 11 with no page setup",
+  "expectedResult" : "The VAT workbook writes in Calibri 11, Excel's own font, and is not fitted to a page (findings row 267)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 267",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-057",
+  "testData" : "",
+  "preConditions" : ""
+}

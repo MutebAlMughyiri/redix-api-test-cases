@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "Every sheet prints on A4 one wide with the project and report number at its foot and across the page from eight columns",
+  "expectedResult" : "Every shown sheet prints on A4, one page wide and as many tall as it needs, with its name, its page of the pages and «<project> · التقرير <number>» at its foot; a table of eight columns or more, as a purchase table, lies across the page, and رأس المال, of fewer, upright (redix-api #129)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #129",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "An item that chooses percentages shows each tables share under its total and the whole under the grand total",
+  "expectedResult" : "رأس المال, with two partners' tables, shows «النسبة» under each table's total and «اجمالي الكل» with «نسبة الكل» under them; an item of one table shows none of the three even when it asks for shares (AC-46.5, AC-46.6, AC-46.9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-46.5 AC-46.6 AC-46.9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}
