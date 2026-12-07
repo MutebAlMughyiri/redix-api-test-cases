@@ -1,7 +1,7 @@
 {
   "order" : "o",
   "description" : "A bulk approval names every failure and approves the rest",
-  "expectedResult" : "AC-19.2: a bulk approval names every failure and approves the rest",
+  "expectedResult" : "AC-19.2: a bulk approval names every failure with its code, entryNotPending and unknownEntry, which the API document lists under its 200, and approves the rest (redix-api #76 row 483)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 21:30:00 [Asia/Riyadh]",
   "module" : "UC-032",
   "testData" : "",
   "preConditions" : ""

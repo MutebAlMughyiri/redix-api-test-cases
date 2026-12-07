@@ -1,7 +1,7 @@
 {
   "order" : "m",
   "description" : "The statement lists the approved purchases per quarter",
-  "expectedResult" : "From the middle of the last quarter to today the statement has a sheet for each quarter: the last holds none, this one the approved purchases - one with its supplier, VAT number and description, one with neither supplier nor description showing its table, and a credit note of -15 - and neither the waiting one nor the removed one; a period ending before it starts is refused invalidPeriod (AC-32.1, AC-32.2, D19, UC-026)",
+  "expectedResult" : "From the middle of the last quarter to today the statement has a sheet for each quarter: the last holds none, this one the approved purchases - one with its supplier, VAT number and description, one with neither supplier nor description showing its table, and a credit note of -15 - and neither the waiting one nor the removed one; a period ending before it starts is refused invalidPeriod, whose words are in Arabic and English (AC-32.1, AC-32.2, D19, UC-026, redix-api #76 row 481)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 21:30:00 [Asia/Riyadh]",
   "module" : "UC-056",
   "testData" : "",
   "preConditions" : ""

@@ -1,7 +1,7 @@
 {
   "order" : "zu",
   "description" : "A payment sent again lands once",
-  "expectedResult" : "What was typed; a disabled contract; a finished project; the History table; an id sent twice",
+  "expectedResult" : "What was typed; a disabled contract; a finished project; the History table; an id sent twice, both answers carrying the same number, status and amount (redix-api #76 row 486)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 21:30:00 [Asia/Riyadh]",
   "module" : "UC-027",
   "testData" : "",
   "preConditions" : ""
