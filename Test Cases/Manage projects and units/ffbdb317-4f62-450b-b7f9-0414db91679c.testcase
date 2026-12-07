@@ -1,0 +1,17 @@
+{
+  "order" : "zzz",
+  "description" : "More_info_a location is kept for everyone in the project and in the history",
+  "expectedResult" : "A project's location is one map link, kept for everyone in it, trimmed, and in the History table; a project starts with none (redix-api #194)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #194",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzq",
+  "description" : "More_info_a finished project refuses a location",
+  "expectedResult" : "A finished project keeps the link it had and refuses a new one projectFinished (AC-04.1, redix-api #194 R6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #194",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

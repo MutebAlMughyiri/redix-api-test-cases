@@ -1,0 +1,17 @@
+{
+  "order" : "zzzo",
+  "description" : "More_info_a location of 2000 characters is kept and one longer is refused",
+  "expectedResult" : "A link of 2,000 characters is kept; one of 2,001 is refused invalidLocation and the kept one stays (redix-api #194 R9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #194",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

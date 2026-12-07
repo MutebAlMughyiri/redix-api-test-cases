@@ -1,0 +1,17 @@
+{
+  "order" : "zzzn",
+  "description" : "More_info_a location that is not an https link is refused",
+  "expectedResult" : "An address, an http link, a javascript: value and a link with a space inside are each refused invalidLocation, and the kept link stays (redix-api #194 R9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #194",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}
