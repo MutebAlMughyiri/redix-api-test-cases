@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnns",
+  "description" : "A table moves only to an enabled item of its side, and a refused move leaves it where it was",
+  "expectedResult" : "A move to a revenue item or a disabled item is refused tableItemNotOffered (400), and the table stays in its item",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

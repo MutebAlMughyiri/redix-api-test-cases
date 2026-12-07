@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnt",
+  "description" : "A table named as a table of the item it moves to is refused",
+  "expectedResult" : "A move to an item holding a table of the same name is refused tableNameTaken (409), and the table stays in its item",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnr",
+  "description" : "A table with no name of its own keeps the title it showed when it moves",
+  "expectedResult" : "A table with no name of its own, moved to another item, is named the old item's name it showed, not the new item's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

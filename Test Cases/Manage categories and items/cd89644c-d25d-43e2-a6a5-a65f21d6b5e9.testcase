@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnq",
+  "description" : "A table moves to another item of its side with its entries, last among its tables, and History says so",
+  "expectedResult" : "Moved to another expense item, the table goes last among its tables with its entry and its purchase kind, the old item holds it no more, and History holds one line «changed table»",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:20:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
