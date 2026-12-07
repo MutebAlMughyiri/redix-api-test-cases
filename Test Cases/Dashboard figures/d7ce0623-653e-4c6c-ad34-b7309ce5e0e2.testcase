@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A disabled item holding no approved entry leaves the summary and a line left showing nothing leaves with it",
+  "expectedResult" : "With the items of إيرادات أخرى and فلوس البيع المودعة بالحساب disabled and empty, neither line is in the revenue; العظم stays without دفعات العظم, disabled and empty",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-049, #193 D19, redix-api findings row 487",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "An approved project with no entries"
+}

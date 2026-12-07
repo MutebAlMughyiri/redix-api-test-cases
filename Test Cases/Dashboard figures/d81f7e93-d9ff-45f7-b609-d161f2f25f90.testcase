@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "A disabled item holding approved money stays in the summary",
+  "expectedResult" : "With a sale of 1000 approved, البيع disabled stays under فلوس البيع المودعة بالحساب, the line holding 1000 as the revenue does",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-049, #193 D19, redix-api findings row 487",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "An approved project with a sale of 1000 approved"
+}
