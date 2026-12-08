@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "Asking with a project's UUID keeps a waiting request that names no project",
+  "expectedResult" : "redix-api #202 R1, R8: someone signed in with no project sends a project's UUID, spaces around it trimmed, and gets 201 with a waiting request carrying the UUID they typed and no project name; their list of requests shows it waiting",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

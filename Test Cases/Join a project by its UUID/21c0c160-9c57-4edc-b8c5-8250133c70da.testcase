@@ -1,0 +1,17 @@
+{
+  "order" : "e",
+  "description" : "Mine lists the waiting and the rejected newest first, and withdrawing and dismissing remove them",
+  "expectedResult" : "redix-api #202 D4: a person with one request rejected and a later one waiting sees the waiting one first and the rejected one with its reason; someone else cannot remove theirs (404); withdrawing and dismissing remove each, a second removal 404, and the withdrawn request no longer waits for the manager",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

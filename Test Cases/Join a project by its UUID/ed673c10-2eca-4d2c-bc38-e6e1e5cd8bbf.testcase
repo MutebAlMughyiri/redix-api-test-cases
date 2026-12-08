@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "Approving lets the person in holding what was ticked, as adding them by email does",
+  "expectedResult" : "redix-api #202 R5, R6, R13, R15: the manager sees who asks (name, email, mobile, when), approves with a permission ticked, a role name and a table unticked; the person then holds readProject and that permission, the role name trimmed, the table unseen, and has the project; the request leaves both lists, and History says it was sent and approved",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

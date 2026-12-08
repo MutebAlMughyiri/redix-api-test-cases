@@ -1,0 +1,17 @@
+{
+  "order" : "f",
+  "description" : "Asking again replaces the waiting request and two projects keep two",
+  "expectedResult" : "redix-api #202 R12: asking twice to join one project leaves one request waiting there, the second; a request to another project stands apart",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

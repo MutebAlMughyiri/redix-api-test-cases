@@ -1,0 +1,17 @@
+{
+  "order" : "d",
+  "description" : "A UUID outside answers alike and nothing is kept",
+  "expectedResult" : "redix-api #202 R10, R11: text that is no UUID answers 400 invalidProjectId; a UUID naming no project, a project waiting for the admin and a rejected one all answer 404 noSuchProject; someone in the project 409 alreadyInProject; the admin 403 adminNotAdded; no request is kept",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "h",
+  "description" : "Asking tells every user manager, approving tells the person by the project's name, and a rejection names no project",
+  "expectedResult" : "redix-api #202 R14, G6: both user managers are told joinRequested with the project's name; the approved person is told joinRequestApproved with the name; the rejected person is told joinRequestRejected with an empty project name",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

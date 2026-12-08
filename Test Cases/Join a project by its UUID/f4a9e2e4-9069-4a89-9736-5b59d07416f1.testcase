@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "Only whoever manages the users decides, a rejection with its reason",
+  "expectedResult" : "redix-api #202 R5, R15, G3: someone in the project without manageUsers gets 403 on the list, approve and reject; a rejection needs a reason (reasonRequired) of at most 500 characters (invalidReason); a rejected request cannot be approved (404) and lets nobody in; someone added by email while their request waits is refused 409 alreadyInProject on approval",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

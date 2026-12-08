@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "A waiting request gives nothing in the project",
+  "expectedResult" : "redix-api #202 R2: while the request waits the project is not in the person's list, and its members and its join requests answer them 403",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}
