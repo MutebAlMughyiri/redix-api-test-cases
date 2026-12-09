@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "An unticked tables files are not found",
+  "expectedResult" : "redix-api #106 R9, findings row 496: unticked from a table and a contract, the person downloads neither the invoice of an entry in that table nor the contract's document (404), while an invoice of a table they see answers 200 and the admin still downloads both; ticked again, the contract's document answers 200",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 09-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
