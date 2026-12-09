@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "A documents file is kept by whoever adds documents or attaches a contracts documents",
+  "expectedResult" : "redix-api #208 D5: a document's file is kept by whoever holds AddDocuments or AttachContractDocuments, refused 403 to anyone else",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 09-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : ""
+}

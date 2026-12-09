@@ -1,7 +1,7 @@
 {
   "order" : "x",
-  "description" : "Who holds no attach files cannot keep a file but reads it",
-  "expectedResult" : "Field and Finance keep files; Reader and Project manager only read them",
+  "description" : "Who holds no attach invoices cannot keep a file but reads it",
+  "expectedResult" : "Without AttachInvoices a file is refused 403, and the files kept are still read",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-021",
   "testData" : "",
   "preConditions" : ""

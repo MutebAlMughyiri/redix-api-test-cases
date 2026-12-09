@@ -1,7 +1,7 @@
 {
   "order" : "zo",
-  "description" : "Whoever manages users sees every table whatever is unticked",
-  "expectedResult" : "Both tables are in the report",
+  "description" : "Whoever ticks tables sees every table whatever is unticked",
+  "expectedResult" : "Both tables are in the report of whoever holds TickTables (redix-api #208 R3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""

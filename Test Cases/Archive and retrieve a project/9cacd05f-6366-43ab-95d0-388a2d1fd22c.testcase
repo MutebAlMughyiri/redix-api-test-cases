@@ -1,7 +1,7 @@
 {
   "order" : "i",
-  "description" : "Without ManageProjectFiles neither the archive nor the retrieve answers",
-  "expectedResult" : "AC-73.8: someone in the project without «ملفات المشروع» gets 403 from the archive and from the retrieve",
+  "description" : "Without their permissions neither the archive nor the retrieve answers",
+  "expectedResult" : "AC-73.8: someone in the project without ArchiveProject gets 403 from the archive, and without RetrieveProject from the retrieve (redix-api #208 R3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Thursday 19-11-2026 At 01:40:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 19-11-2026 At 01:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-073",
   "testData" : "",
   "preConditions" : ""

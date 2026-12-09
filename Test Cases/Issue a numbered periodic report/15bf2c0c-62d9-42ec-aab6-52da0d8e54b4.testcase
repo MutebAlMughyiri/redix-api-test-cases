@@ -1,6 +1,6 @@
 {
   "order" : "r",
-  "description" : "Issuing and every file need generate reports and move money no longer does",
+  "description" : "Issuing needs generate reports and every file its download permission",
   "expectedResult" : "Whoever generates reports gets the periodic report, the item report and the contract report each as a PDF and as a workbook, and the VAT statement's workbook, and issues report 2; someone who sees reports and moves money is refused each 403 (redix-api #131 D2, FR-33, AC-33.1)",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-053",
   "testData" : "",
   "preConditions" : ""

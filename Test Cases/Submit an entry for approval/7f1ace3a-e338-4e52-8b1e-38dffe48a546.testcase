@@ -1,6 +1,6 @@
 {
   "order" : "v",
-  "description" : "Who holds no record entries cannot send an entry",
+  "description" : "Who holds no send entries cannot send an entry",
   "expectedResult" : "BR-42: a draft is its author's alone until it is sent; Finance sends anyone's rejected entry again",
   "status" : "PENDING",
   "steps" : [],

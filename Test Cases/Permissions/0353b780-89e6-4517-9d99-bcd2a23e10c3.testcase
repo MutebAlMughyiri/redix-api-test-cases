@@ -1,7 +1,7 @@
 {
   "order" : "zq",
-  "description" : "Whoever registers a project holds every permission of a project in it",
-  "expectedResult" : "Whoever registers a project holds every permission of a project in it but removing approved entries, 17 (BR-29)",
+  "description" : "Whoever registers a project holds every permission of a project in it but removing and restoring approved entries",
+  "expectedResult" : "Whoever registers a project holds every permission of a project in it but removing approved entries and restoring them, 87 (BR-29, redix-api #208 R5)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-009",
   "testData" : "",
   "preConditions" : ""

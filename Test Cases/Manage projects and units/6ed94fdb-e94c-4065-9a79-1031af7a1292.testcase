@@ -1,7 +1,7 @@
 {
   "order" : "r",
-  "description" : "More_info_only whoever manages the project describes it",
-  "expectedResult" : "Only ManageProject describes a project, and only while it is open (AC-04.1)",
+  "description" : "More_info_only whoever edits the project describes it",
+  "expectedResult" : "Only EditProject describes a project, and only while it is open (AC-04.1, redix-api #208 R3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-006",
   "testData" : "",
   "preConditions" : ""

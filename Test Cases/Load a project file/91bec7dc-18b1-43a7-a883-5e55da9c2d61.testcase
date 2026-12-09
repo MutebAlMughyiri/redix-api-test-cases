@@ -1,7 +1,7 @@
 {
   "order" : "zu",
-  "description" : "Loading a project file needs what the file does in their name beside managing project files",
-  "expectedResult" : "Manage project files alone, or with approving, moving money and generating reports but not recording expenses and paying from any account, is refused 403 at the door and nothing is saved; with all six, what the file does in their name, the file loads (findings rows 342, 428)",
+  "description" : "Loading a project file needs what the file does in their name beside importing project files",
+  "expectedResult" : "Import project file alone, or with approving, recording revenue, checking the balances and generating reports but not recording expenses and paying from any account, is refused 403 at the door and nothing is saved; with all of them it loads",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 30-11-2026 At 06:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 01-12-2026 At 09:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-071",
   "testData" : "",
   "preConditions" : ""

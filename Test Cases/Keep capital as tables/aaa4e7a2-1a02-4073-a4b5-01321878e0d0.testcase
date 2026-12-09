@@ -1,7 +1,7 @@
 {
   "order" : "zy",
-  "description" : "Money moves in and out only by whoever may move money",
-  "expectedResult" : "unknownTable (400) for one who only records expenses: the table is not offered them",
+  "description" : "Money moves in and out only by whoever records revenue",
+  "expectedResult" : "unknownTable (400) for one who only records expenses: the table is not offered them; whoever records revenue records it",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""
