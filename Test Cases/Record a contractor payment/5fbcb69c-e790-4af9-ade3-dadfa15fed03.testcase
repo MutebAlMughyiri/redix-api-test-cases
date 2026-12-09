@@ -1,0 +1,17 @@
+{
+  "order" : "zzz",
+  "description" : "A payment into a contract table carries no supplier even when the table ticks it",
+  "expectedResult" : "A payment sent with a supplier into a contract table that ticks the supplier column is refused as unknownColumn; the same payment without one is recorded and carries none, so no supplier statement and no VAT statement counts it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #197 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 09-12-2026 At 03:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 03:10:00 [Asia/Riyadh]",
+  "module" : "UC-027",
+  "testData" : "",
+  "preConditions" : ""
+}
