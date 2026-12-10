@@ -1,0 +1,17 @@
+{
+  "order" : "cn",
+  "description" : "The periodic report is read, issued and downloaded by whoever holds each permission whatever tables they see",
+  "expectedResult" : "Findings row 498 (the owner, 10 Dec 2026): someone holding SeeReports, GenerateReports and DownloadReports with a table unticked issues report 1, then reads the list, the next and report 1 and takes its PDF and Excel, each 200",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 10-12-2026 At 21:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 10-12-2026 At 21:40:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}

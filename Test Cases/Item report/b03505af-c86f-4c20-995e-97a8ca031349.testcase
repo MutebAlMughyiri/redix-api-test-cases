@@ -1,7 +1,7 @@
 {
   "order" : "q",
   "description" : "A sheets file holds only the tables its reader sees",
-  "expectedResult" : "Of رأس المال's tables سالم of 300 and خالد of 100, the manager's workbook holds both; someone unticked from سالم gets خالد alone with its 100, and is refused the periodic report, its workbook and its PDF 403 (BR-31, redix-api #131 D1, #106 R7, #193 R40)",
+  "expectedResult" : "Of رأس المال's tables سالم of 300 and خالد of 100, the manager's workbook holds both; someone unticked from سالم gets خالد alone with its 100 (BR-31, redix-api #131 D1, #106 R7, #193 R40)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 10-12-2026 At 22:00:00 [Asia/Riyadh]",
   "module" : "UC-050",
   "testData" : "",
   "preConditions" : ""
