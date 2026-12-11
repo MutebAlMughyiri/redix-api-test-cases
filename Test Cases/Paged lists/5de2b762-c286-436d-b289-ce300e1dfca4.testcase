@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "Each history answers a page of pageSize",
+  "expectedResult" : "With pageSize and one more lines in each, the project history, the accounts history, the approvals history and My history each answer pageSize lines, and before the last the one left (redix-api #212 R1, R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

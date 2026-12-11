@@ -1,7 +1,7 @@
 {
   "order" : "zzt",
-  "description" : "A page holds fifty lines and a search reads Arabic alike",
-  "expectedResult" : "Of 61 lines a page holds 50 and the next 11, searched or not; a search with a vowel mark or a ه for ة finds the account, and 1,000 finds the sale of 1000 (R22, R104)",
+  "description" : "A page holds pageSize lines and a search reads Arabic alike",
+  "expectedResult" : "Of pageSize and 11 more lines a page holds pageSize and the next 11, searched or not; a search with a vowel mark or a ه for ة finds the account, and 1,000 finds the sale of 1000 (R22, R104, redix-api #212 R7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
   "module" : "UC-015",
   "testData" : "",
   "preConditions" : ""

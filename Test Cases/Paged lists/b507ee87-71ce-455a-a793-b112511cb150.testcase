@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "A take above pageMost is cut to it, and a take that is no number answers pageSize",
+  "expectedResult" : "Of pageMost and one more entries, a take of pageMost, pageMost + 1 or 1000000 answers pageMost and a take of 1 answers 1; a take of 0, -5 or abc answers pageSize (redix-api #212 R6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "x",
   "description" : "A thousand entries are listed within two seconds and their report issued within five",
-  "expectedResult" : "Of 1000 entries, the list of 1000 answers all of them within 2 seconds and the periodic report is issued within 5 (NFR-05)",
+  "expectedResult" : "Of 1000 entries, the list read a page of pageMost at a time answers all of them within 2 seconds and the periodic report is issued within 5 (NFR-05, redix-api #212)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
   "module" : "UC-031",
   "testData" : "",
   "preConditions" : ""

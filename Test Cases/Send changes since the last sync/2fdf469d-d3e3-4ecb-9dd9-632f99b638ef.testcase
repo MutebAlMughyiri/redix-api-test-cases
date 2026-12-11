@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "The sync carries no entries",
+  "expectedResult" : "No list the sync answers reads the entries, and GET /entries/mine is no route (404): the entries are read a page at a time (redix-api #212 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-030",
+  "testData" : "",
+  "preConditions" : ""
+}
