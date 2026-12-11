@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A toggle out of the reports leaves the item report",
+  "expectedResult" : "A toggle out of the reports is not a column of the item's report; put back, its row prints «نعم» (redix-api #211 R4, D9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

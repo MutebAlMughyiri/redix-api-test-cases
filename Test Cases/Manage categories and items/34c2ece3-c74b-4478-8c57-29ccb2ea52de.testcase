@@ -1,7 +1,7 @@
 {
   "order" : "o",
-  "description" : "A new project holds no item and the five fixed columns alone",
-  "expectedResult" : "An approved project holds no item, no payment method and the five fixed columns alone: the date, the description, the movement type, the account and the amount, each printed (#193 R34, #196 R7)",
+  "description" : "A new project holds no item and the four fixed columns and the movement type alone",
+  "expectedResult" : "An approved project holds no item, no payment method and five columns alone: the date, the description, the movement type carrying × −1, the account and the amount, each printed (#193 R34, #196 R7, #211 D7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

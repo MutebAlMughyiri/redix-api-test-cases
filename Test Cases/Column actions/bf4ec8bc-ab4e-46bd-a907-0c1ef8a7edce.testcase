@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "A table that does not ask the movement type records the amount as added",
+  "expectedResult" : "A table that unticks «نوع الحركة» records an entry without it as added, its movement none, and refuses one sending it unknownColumn (redix-api #211 R11, D2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

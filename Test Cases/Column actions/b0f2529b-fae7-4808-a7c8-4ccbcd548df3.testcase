@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "A toggle is never required",
+  "expectedResult" : "A toggle ticked required in its table is answered not required, and an entry without it is sent (redix-api #211 R16)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

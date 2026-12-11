@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "A toggle column is added and an entry keeps it on or off",
+  "expectedResult" : "A column «مرتجع» holding a toggle is answered as toggle; an entry keeps it as true when on and nothing when off; any other value is refused invalidColumnValue naming its key (redix-api #211 R1, D9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

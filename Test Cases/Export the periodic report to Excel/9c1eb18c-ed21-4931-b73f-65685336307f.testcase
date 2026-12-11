@@ -1,7 +1,7 @@
 {
   "order" : "q",
   "description" : "Every list cell reads its block on the hidden lists sheet the supplier left empty if none",
-  "expectedResult" : "The movement type, the supplier, the account and the payment method each choose from their own block of القوائم, under its title; the supplier and the payment method may stay empty, the movement type and the account may not (redix-api #129). A list column's cell waits for redix-api #196",
+  "expectedResult" : "The movement type, the supplier, the account and the payment method each choose from their own block of القوائم, under its title; the supplier, the payment method and a movement type its table does not require may stay empty, the account may not (redix-api #129, #211 D2). A list column's cell waits for redix-api #196",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-055",
   "testData" : "",
   "preConditions" : ""

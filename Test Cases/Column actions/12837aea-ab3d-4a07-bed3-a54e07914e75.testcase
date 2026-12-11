@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "Taken out counts below zero only while the movement type carries the action",
+  "expectedResult" : "With «نوع الحركة» carrying no action, «سحب مبلغ» keeps 1,000; a new project's «نوع الحركة» carries × −1, and keeps −1,000 (redix-api #211 R12, D3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

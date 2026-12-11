@@ -1,7 +1,7 @@
 {
   "order" : "n",
-  "description" : "The movement type is a column every table ticks with no list of its own",
-  "expectedResult" : "The movement type is a fixed column, required and printed, offering no list, and every table ticks it (R47, #196 R7)",
+  "description" : "The movement type is a column a table ticks or not with no list of its own",
+  "expectedResult" : "The movement type is printed, not required of its own, offering no list; the tables of the project file tick it, and a new table that does not name it does not (redix-api #211 R11, D2, D7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-026",
   "testData" : "",
   "preConditions" : ""

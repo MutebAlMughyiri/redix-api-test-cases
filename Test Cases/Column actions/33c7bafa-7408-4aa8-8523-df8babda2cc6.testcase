@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "A column whose action no entry counts changes freely",
+  "expectedResult" : "With no entry counting «مرتجع», its action changes; then, an entry setting it on with no action, it is unticked and removed (redix-api #211 R13, D4, AC4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

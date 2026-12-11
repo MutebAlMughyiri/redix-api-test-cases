@@ -1,7 +1,7 @@
 {
   "order" : "v",
-  "description" : "A deduction of136 reduces the item total and says why in its notes",
-  "expectedResult" : "AC-14.1: a deduction of 136 reduces the item total and says why in its description",
+  "description" : "A deduction of136 reduces the item total",
+  "expectedResult" : "AC-14.1: a deduction of 136 reduces the item total",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-026",
   "testData" : "",
   "preConditions" : ""

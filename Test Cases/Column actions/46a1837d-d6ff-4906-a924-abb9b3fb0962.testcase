@@ -1,0 +1,17 @@
+{
+  "order" : "d",
+  "description" : "A toggle with the action turns the amount below zero when on",
+  "expectedResult" : "With «مرتجع» × −1 on, 1,000 is kept as −1,000, and approved the item's total is −1,000 (redix-api #211 R2, AC1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "An entry reopened and saved again keeps its amount and choices",
+  "expectedResult" : "An entry «سحب مبلغ» with «مرتجع» on reads back 1,000, minus and true, and sent again unchanged keeps them (redix-api #211 R6, AC3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

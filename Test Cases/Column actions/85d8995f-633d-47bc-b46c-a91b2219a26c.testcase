@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "A table that requires the movement type refuses to send without it",
+  "expectedResult" : "A table that requires «نوع الحركة» refuses to send without it, requiredColumnMissing, and keeps a draft (redix-api #211 R11, D2, D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

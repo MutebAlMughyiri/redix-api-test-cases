@@ -1,0 +1,17 @@
+{
+  "order" : "h",
+  "description" : "A column whose action entries count keeps its action and stays",
+  "expectedResult" : "With one entry counting «مرتجع», changing its action, unticking it and removing it are each refused actionCounted with counting 1; its use says counting 1, and it keeps its action and its table (redix-api #211 R13, D4, AC4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

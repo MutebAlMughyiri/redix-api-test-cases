@@ -1,7 +1,7 @@
 {
   "order" : "zzznnnn",
-  "description" : "An entry with no movement type is refused",
-  "expectedResult" : "Refused with movementNeeded, a draft too, when the movement type is left out or is neither of the two",
+  "description" : "A movement type that names neither added nor taken out is refused",
+  "expectedResult" : "A movement type of sideways, empty, 3 or notChosen is refused 400; «سحب مبلغ» is kept as −200 (redix-api #211 D8, R12)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-022",
   "testData" : "",
   "preConditions" : ""

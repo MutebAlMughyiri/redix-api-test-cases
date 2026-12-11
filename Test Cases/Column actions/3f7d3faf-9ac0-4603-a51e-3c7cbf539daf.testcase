@@ -1,0 +1,17 @@
+{
+  "order" : "k",
+  "description" : "The columns say their action by name",
+  "expectedResult" : "The columns say their action by name: «نوع الحركة» and a toggle × −1 negate, the date and a toggle with none none (redix-api #211 R15, D6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

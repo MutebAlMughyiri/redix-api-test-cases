@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "A project file carries a columns action and a toggle on",
+  "expectedResult" : "A project file exports a column's action; loaded, a toggle × −1 arrives with its action and its row with «نعم» counts −100, the one without +100 (redix-api #211 R9, D9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}
