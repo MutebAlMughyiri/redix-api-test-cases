@@ -1,7 +1,7 @@
 {
   "order" : "m",
   "description" : "The app reads how long to wait before anyone signs in",
-  "expectedResult" : "Anyone, signed in or not, reads the configured values, none of them empty, how long to wait for a request and for a file each a whole number of seconds (UC-070)",
+  "expectedResult" : "Anyone, signed in or not, reads the configured values, none of them empty but appUpdateLink until an instance sets one (redix-app #129 R4), how long to wait for a request and for a file each a whole number of seconds (UC-070)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-070",
   "testData" : "",
   "preConditions" : ""
