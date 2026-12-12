@@ -1,0 +1,17 @@
+{
+  "order" : "zr",
+  "description" : "A form that cannot be read is refused and keeps nothing",
+  "expectedResult" : "A multipart form cut short before its end, and a body that is no form, each answer 400 badRequest, not fileRequired; the same picture sent in a whole form afterwards answers 201, so nothing was kept (redix-api #107 R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 01:55:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 01:55:00 [Asia/Riyadh]",
+  "module" : "UC-021",
+  "testData" : "",
+  "preConditions" : ""
+}
