@@ -1,0 +1,17 @@
+{
+  "order" : "h",
+  "description" : "Swapping a toggle back for the movement type hands its entries back as taken out",
+  "expectedResult" : "An entry with «مرتجع» ticked becomes «سحب مبلغ», −1,000 kept; one with it off has no movement type and keeps 1,000; the item's total is 0 (findings row 517 G1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

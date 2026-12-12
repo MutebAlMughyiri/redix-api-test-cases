@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "Swapping the movement type for a toggle hands every entry taken out over, its amount and the totals kept",
+  "expectedResult" : "An approved «سحب مبلغ» entry of 1,000 has «مرتجع» ticked, no movement type and −1,000 kept; an «إضافة مبلغ» one is left as it was; the item's total does not move; the History gains one line, for the entry handed over (findings row 517 R4, R7, R8, D4, G2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

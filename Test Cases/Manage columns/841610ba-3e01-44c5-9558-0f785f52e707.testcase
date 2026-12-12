@@ -1,0 +1,17 @@
+{
+  "order" : "zzon",
+  "description" : "The account leaves the reports when unticked, and comes back when ticked",
+  "expectedResult" : "«الحساب» taken out of the reports answers 200 with showInReports false, and the item's report prints no «الحساب»; ticked again, the report prints it (findings row 519)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

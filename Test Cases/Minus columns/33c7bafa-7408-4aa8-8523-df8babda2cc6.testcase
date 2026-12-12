@@ -1,7 +1,7 @@
 {
   "order" : "j",
-  "description" : "An expense taken out is recorded without a description",
-  "expectedResult" : "An expense «سحب مبلغ» with no description is sent, kept as −1,000 (redix-api #211 R14, D5, AC6)",
+  "description" : "A column no entry counts below zero leaves freely",
+  "expectedResult" : "With only an entry leaving «مرتجع» off, the column is unticked from its table and deleted (findings row 517 R10)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
   "module" : "UC-013",
   "testData" : "",
   "preConditions" : ""

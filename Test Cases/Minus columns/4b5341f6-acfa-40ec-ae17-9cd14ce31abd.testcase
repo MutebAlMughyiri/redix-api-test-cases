@@ -1,0 +1,17 @@
+{
+  "order" : "f",
+  "description" : "A table takes one column that turns the amount below zero",
+  "expectedResult" : "Ticking «مرتجع» beside «نوع الحركة», or two toggles, is refused oneMinus (400), and the table keeps «نوع الحركة» alone (findings row 517 R6, D3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "An entry reopened and saved again keeps its amount and its toggle",
+  "expectedResult" : "A draft with «مرتجع» ticked keeps −1,000, no movement type and «مرتجع» true, before and after it is saved again as typed (redix-api #211 R6, D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

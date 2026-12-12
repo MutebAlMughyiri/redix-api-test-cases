@@ -1,7 +1,7 @@
 {
   "order" : "zzo",
-  "description" : "The fixed columns are renamed and moved and stay in the reports",
-  "expectedResult" : "Each fixed column is renamed, keeps what it holds, and is refused out of the reports, fixedColumn; the columns are moved in any order (R7, BR-20, D3)",
+  "description" : "The fixed columns are renamed and moved, and stay in the reports but the account",
+  "expectedResult" : "The date, the description and the amount are each renamed, keep what they hold, and are refused out of the reports, fixedColumn; the columns are moved in any order (R7, BR-20, D3, findings row 519)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
   "module" : "UC-013",
   "testData" : "",
   "preConditions" : ""

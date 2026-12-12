@@ -1,7 +1,7 @@
 {
   "order" : "e",
-  "description" : "A toggle with the action counts the amount as typed when off",
-  "expectedResult" : "With «مرتجع» × −1 off, 1,000 is kept as 1,000 (redix-api #211 R2)",
+  "description" : "A toggle left off counts the amount as typed",
+  "expectedResult" : "An entry of 1,000 with «مرتجع» left off keeps 1,000 (findings row 517 R3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
   "module" : "UC-013",
   "testData" : "",
   "preConditions" : ""

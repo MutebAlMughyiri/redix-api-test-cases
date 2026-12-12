@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "A column entries count below zero stays until another takes its place",
+  "expectedResult" : "With one entry ticking «مرتجع», its use answers counting 1 and entries 1; unticking it with nothing in its place, and deleting it, are refused minusCounted (409) with counting 1, and the table still ticks it (findings row 517 R10, G5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}
