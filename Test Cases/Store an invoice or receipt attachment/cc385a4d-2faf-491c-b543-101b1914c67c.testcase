@@ -1,0 +1,17 @@
+{
+  "order" : "zq",
+  "description" : "A name past 255 letters is kept as its last 255",
+  "expectedResult" : "A file named in 255 Arabic letters keeps its name whole; one named in 300 is kept under its last 255 letters, counted as letters, not bytes (NFR-06)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "NFR-06",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 01:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 01:25:00 [Asia/Riyadh]",
+  "module" : "UC-021",
+  "testData" : "",
+  "preConditions" : ""
+}
