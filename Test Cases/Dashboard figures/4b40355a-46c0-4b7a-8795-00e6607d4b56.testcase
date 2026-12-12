@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "Completion at a midpoint rounds half away from zero",
+  "expectedResult" : "Revenue of 800 from a sale and approved expenses of 1 make 0.125%, which the summary answers as 0.13, half rounded away from zero, never 0.12 (findings row 367)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 367",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}

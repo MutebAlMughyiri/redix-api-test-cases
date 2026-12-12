@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "Items of one name in two categories each name their category on their sheet",
+  "expectedResult" : "The report's workbook: الحديد of العظم and a second الحديد added to التشطيب, each with an approved entry, print on the sheets «الحديد · العظم» and «الحديد · التشطيب», and no sheet is named الحديد alone (AC-46.3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-46.3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

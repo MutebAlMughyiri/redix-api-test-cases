@@ -5,7 +5,7 @@
   "status" : "DISABLED",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "",
+  "reference" : "redix-api findings row 214",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

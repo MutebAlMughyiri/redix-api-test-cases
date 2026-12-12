@@ -1,0 +1,17 @@
+{
+  "order" : "k",
+  "description" : "An inactive member is refused as one already in the project",
+  "expectedResult" : "A member made inactive in the project asks to join it and is refused with 409 alreadyInProject (redix-api #202 R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202 R11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

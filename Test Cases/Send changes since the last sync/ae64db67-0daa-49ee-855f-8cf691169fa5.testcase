@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "The sync leaves out a list the person may not read and answers the rest",
+  "expectedResult" : "A person holding none of the seven every member holds syncs with 200: the lists hold the accounts offered and the columns but not the accounts or the contracts, which need «يرى الحسابات» and «يرى العقود»; a member holding the seven gets both (redix-api #208 D18)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 D18",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-030",
+  "testData" : "",
+  "preConditions" : ""
+}

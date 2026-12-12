@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "Approving a join past the seven asks to grant permissions a table left unticked to tick tables and a role name to name roles",
+  "expectedResult" : "A member holding «قبول طلبات الانضمام» alone is refused with 403 approving a request with a permission past the seven every member holds, with a table left unticked, or with a role name; one also holding «منح الصلاحيات», «تحديد الجداول» and «تسمية الأدوار» approves it with all three (redix-api #208 D20)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 D20",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

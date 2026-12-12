@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnv",
+  "description" : "A moved tables approved entries count in the report of its new item and leave the old one",
+  "expectedResult" : "A table Villa 1 of the excavation item holds an approved entry; once moved to the steel item, the steel item's report holds Villa 1 and its total grows by what the excavation item's total lost, which is above zero (redix-api #200 R2, D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200 R2, D1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

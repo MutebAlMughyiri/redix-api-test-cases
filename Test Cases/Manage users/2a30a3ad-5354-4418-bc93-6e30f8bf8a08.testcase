@@ -1,0 +1,17 @@
+{
+  "order" : "zzup",
+  "description" : "A holder of edit users alone changes a persons name and a member without it cannot",
+  "expectedResult" : "In one project, a member holding «تعديل المستخدمين» and nothing else of the Users group renames a person there with 200; a member without it is refused with 403 and the name stays (redix-api #208 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-007",
+  "testData" : "",
+  "preConditions" : ""
+}

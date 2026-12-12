@@ -1,0 +1,17 @@
+{
+  "order" : "zzza",
+  "description" : "A contract of no value prints its total and nothing remaining",
+  "expectedResult" : "A contract with no value set holds an approved payment of 3000: its report's workbook sheet carries «الاجمالي» and no «المبلغ المتبقي» line, and its PDF is a PDF (redix-api #193 R32, #197 R2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R32",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-027",
+  "testData" : "",
+  "preConditions" : ""
+}

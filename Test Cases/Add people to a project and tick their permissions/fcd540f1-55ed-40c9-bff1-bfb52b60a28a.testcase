@@ -1,0 +1,17 @@
+{
+  "order" : "zwq",
+  "description" : "A retired permission is ticked by no one and adds no one",
+  "expectedResult" : "Ticking ManageUsers, ManageProject, ManageStructure, ManageSettings, AttachFiles, MoveMoney, ManageProjectFiles, SeeAllCapital or SeeChosenCapital is refused with 400 invalidPermission, and adding a person holding ManageUsers is a body the API cannot read, 400 badRequest; the person keeps only reading the project, and one of the permissions MoveMoney became, TransferMoney, ticks (redix-api #208 D4, R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 D4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

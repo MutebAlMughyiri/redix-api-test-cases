@@ -1,0 +1,17 @@
+{
+  "order" : "zzn",
+  "description" : "A list shows ones own entries and others only to whoever sees others entries",
+  "expectedResult" : "A sent entry of another person is not in the entries list of someone holding none of the seven every member holds, whose own draft is; a member holding «يرى قيود الآخرين» finds the sent entry in it (redix-api #208 D10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 D10",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-028",
+  "testData" : "",
+  "preConditions" : ""
+}

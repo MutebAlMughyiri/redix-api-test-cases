@@ -1,11 +1,11 @@
 {
   "order" : "u",
   "description" : "A credit note is typed as a plain amount above zero",
-  "expectedResult" : "Money taken out is typed above zero, and an amount below zero is refused (R48)",
+  "expectedResult" : "Money taken out is typed above zero, and an amount below zero is refused (UC-013)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "redix-api #193 R48",
+  "reference" : "redix-api UC-013",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

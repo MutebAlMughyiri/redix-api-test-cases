@@ -1,0 +1,17 @@
+{
+  "order" : "zuoq",
+  "description" : "The export carries the bank accounts the payment methods with their accounts and the suppliers but no cash custody",
+  "expectedResult" : "A project holding the bank حساب المؤسسة, a cash custody Site cash, a payment method Transfer paying from the bank, and the supplier شركة النخيل exports a file whose accounts are the bank alone, whose Transfer pays from حساب المؤسسة, and whose suppliers hold شركة النخيل (redix-api #193 D12, D13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 D12, D13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

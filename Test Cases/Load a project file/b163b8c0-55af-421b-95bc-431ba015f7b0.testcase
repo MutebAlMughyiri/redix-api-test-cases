@@ -1,11 +1,11 @@
 {
   "order" : "zun",
   "description" : "A projects exported tables imported elsewhere are the same and add nothing the second time",
-  "expectedResult" : "A project's exported tables, imported into another, are the same there, and add nothing the second time (R13, R16)",
+  "expectedResult" : "A project's export is a file of version 5 (redix-api #196 R14); its tables, imported into another, are the same there, and add nothing the second time (R13, R16)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "",
+  "reference" : "redix-api #196 R14",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "A moved tables line names the item it left and the item it went to and a renamed one names none",
+  "expectedResult" : "Villa 1 moves from الحفر to الحديد: the newest structure line is «changed table Villa 1» with from الحفر and to الحديد; renamed Villa 2 where it is, its line has no from or to (findings row 523, redix-api #200 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 523, #200 R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

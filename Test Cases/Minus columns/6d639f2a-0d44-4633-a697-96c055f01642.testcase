@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "A new table, a new item's table and a new contract each take one column that turns the amount below zero",
+  "expectedResult" : "Adding a table, a contract or an item whose table ticks «نوع الحركة» beside «مرتجع» is refused oneMinus (400), and the item keeps the tables it had (findings row 517 R6, D3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 517 R6, D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 18:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 18:45:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

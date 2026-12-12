@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "A payment into a contract is not on the VAT statement",
+  "expectedResult" : "An approved payment of 1000 into a contract and an approved purchase of 115 in the same quarter: the quarter's sheet lists the purchase alone, then its total; the contractor payment carries no supplier, so VAT does not count it (redix-api #197 R3, D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #197 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-056",
+  "testData" : "",
+  "preConditions" : ""
+}

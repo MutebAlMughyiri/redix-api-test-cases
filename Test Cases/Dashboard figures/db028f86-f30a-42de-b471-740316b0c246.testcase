@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "Without seeExpenses or seeRevenue the summary names each category with its total but none of its items",
+  "expectedResult" : "A member holding what every member holds, seeSummary among them, but neither seeExpenses nor seeRevenue reads the summary: العظم shows with its total of 300, and no expense or revenue category holds an item (findings row 522)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 522",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}

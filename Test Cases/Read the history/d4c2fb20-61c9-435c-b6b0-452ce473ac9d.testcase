@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "An entrys description saved again as it is writes no line",
+  "expectedResult" : "A draft's description changed to Second batch writes a line; the same description saved again leaves the newest line as it was (findings row 493, UC-069 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 493",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

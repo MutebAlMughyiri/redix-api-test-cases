@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "A choice added to a list column is a line of its own a column's choice",
+  "expectedResult" : "A list column «Grade» added with the choice A is a line of a column; the choice B added to it afterwards is the newest line, created, its thing columnChoice, which History calls «خيار العمود» (findings row 465)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 465",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

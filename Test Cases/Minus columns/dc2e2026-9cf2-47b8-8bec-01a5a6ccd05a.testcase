@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "A table saved again with its column that turns the amount below zero changes no entry",
+  "expectedResult" : "Saving the table again with «مرتجع» still ticked leaves the entry at −1,000 with «مرتجع» on, the item's total as it was, and writes no History line (findings row 517 R11, AC7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 517 R11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 18:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 18:45:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

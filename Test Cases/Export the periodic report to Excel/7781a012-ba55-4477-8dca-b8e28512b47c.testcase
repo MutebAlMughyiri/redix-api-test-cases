@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "The summary shows a main category as one line without its sheets and no figure without the sale",
+  "expectedResult" : "The report's workbook: «الخلاصة» shows العظم as one line, never its sheet الحديد; رأس المال, a sheet with no category, is a line of its own; neither «مجموع الايرادات بدون البيع» nor «الفائض بدون البيع» shows (redix-api #193 R25, R26)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R25, R26",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

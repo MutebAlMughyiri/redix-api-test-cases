@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "A changed location is a line of its own kind and a changed description stays a change of the project",
+  "expectedResult" : "The admin keeps a map link as the project's location: the newest project line is «changed projectLocation» and the project's name; a changed description after it is «changed project» and the name (findings row 523, redix-api #194 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 523, #194 R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

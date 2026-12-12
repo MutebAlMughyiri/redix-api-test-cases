@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "An entry taken out by the movement type, reopened and saved again, keeps its amount and its movement type",
+  "expectedResult" : "An entry of 1,000 at «سحب مبلغ» reads −1,000 and minus, and saved again unchanged it still does (redix-api #211 R6, D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #211 R6, D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 18:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 18:45:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "Someone added by email while their request waits is not approved again and a rejection still closes it",
+  "expectedResult" : "A newcomer asks to join, then is added by their email: approving the request is refused with 409 alreadyInProject, rejecting it answers 200, and nothing waits any more (redix-api #202 G3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202 G3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

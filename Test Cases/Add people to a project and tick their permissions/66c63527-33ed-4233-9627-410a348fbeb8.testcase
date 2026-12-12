@@ -1,0 +1,17 @@
+{
+  "order" : "zwp",
+  "description" : "Adding a person past the seven asks to grant permissions a table left unticked to tick tables and a role name to name roles",
+  "expectedResult" : "A member holding «إضافة المستخدمين» alone adds a person holding the seven every member holds, and is refused with 403 a person holding one permission more, a person with a table left unticked, and a person with a role name; one also holding «منح الصلاحيات», «تحديد الجداول» and «تسمية الأدوار» adds a person with all three (redix-api #208 D20, R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 D20",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

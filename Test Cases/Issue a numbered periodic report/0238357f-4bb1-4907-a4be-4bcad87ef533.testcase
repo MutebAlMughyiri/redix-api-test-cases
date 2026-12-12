@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "An issued report keeps the columns it was issued with when a column is renamed",
+  "expectedResult" : "Report 1 is issued over an approved purchase whose table shows المورد; المورد is then renamed Vendor; report 1 still shows the columns it was issued with, المورد among them, while the project's columns now say Vendor (redix-api #193 R4, D18, BR-26)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R4, D18",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

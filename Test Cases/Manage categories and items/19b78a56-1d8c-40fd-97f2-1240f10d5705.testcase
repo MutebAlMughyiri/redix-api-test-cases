@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnu",
+  "description" : "A table moves only for whoever may edit tables, and never in a finished project",
+  "expectedResult" : "A person without Edit tables is refused 403 moving a table to another item, and it stays; with Edit tables they move it; once the project is finished, moving it back is refused 409 projectFinished (redix-api #200 R9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200 R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

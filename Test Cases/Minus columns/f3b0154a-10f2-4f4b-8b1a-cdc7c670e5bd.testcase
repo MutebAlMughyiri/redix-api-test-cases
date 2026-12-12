@@ -5,7 +5,7 @@
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "",
+  "reference" : "redix-api findings row 517 R4, R7, R8, D4, G2",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

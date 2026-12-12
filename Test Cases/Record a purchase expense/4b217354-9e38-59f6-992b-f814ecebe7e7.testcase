@@ -1,11 +1,11 @@
 {
   "order" : "zzznnnn",
   "description" : "A movement type that names neither added nor taken out is refused",
-  "expectedResult" : "A movement type of sideways, empty, 3 or notChosen is refused 400; «سحب مبلغ» is kept as −200 (redix-api #211 D8, R12)",
+  "expectedResult" : "A movement type of sideways, empty, 3 or notChosen is refused 400; «سحب مبلغ» is kept as −200 (redix-api #211 D8, findings row 517 R3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "redix-api #193 R47",
+  "reference" : "redix-api #211, findings row 517",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

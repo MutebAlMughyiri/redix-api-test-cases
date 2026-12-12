@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnw",
+  "description" : "Deleting a contracts table asks to edit contracts beside deleting tables",
+  "expectedResult" : "A contract with no payment in it: a member holding «حذف الجداول» alone is refused deleting its table with 403; one holding «تعديل العقود» beside it deletes it (redix-api #208 D19)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 D19",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

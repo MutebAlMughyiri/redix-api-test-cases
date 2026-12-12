@@ -5,7 +5,7 @@
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "",
+  "reference" : "AC-52.1",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

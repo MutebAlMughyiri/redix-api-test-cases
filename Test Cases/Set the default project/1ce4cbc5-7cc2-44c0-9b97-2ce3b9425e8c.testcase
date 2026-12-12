@@ -1,0 +1,17 @@
+{
+  "order" : "ztp",
+  "description" : "A confirmation asked in a language REDIX does not speak is in Arabic",
+  "expectedResult" : "A person asking from a phone in French to confirm a new email gets the confirm-ar template at that address (redix-api #191 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #191 R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}

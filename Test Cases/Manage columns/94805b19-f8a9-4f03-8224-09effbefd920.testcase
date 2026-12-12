@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnnnno",
+  "description" : "An items report shows its columns in the projects one order once it is changed",
+  "expectedResult" : "The project's columns are put in reverse order; the item's report of an approved purchase shows the columns its table prints in that new order (redix-api #196 D3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

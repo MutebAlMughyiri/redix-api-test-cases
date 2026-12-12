@@ -1,0 +1,17 @@
+{
+  "order" : "l",
+  "description" : "Withdrawing and rejecting each write a History line",
+  "expectedResult" : "One newcomer's request is withdrawn and another's rejected: the project's History, in its people area, says it deleted the first person's join request and rejected the second's (redix-api #202 R15)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202 R15",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

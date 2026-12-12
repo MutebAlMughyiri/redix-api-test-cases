@@ -1,7 +1,7 @@
 {
   "order" : "zzz",
   "description" : "More_info_a location is kept for everyone in the project and in the history",
-  "expectedResult" : "A project's location is one map link, kept for everyone in it, trimmed, and in the History table; a project starts with none (redix-api #194)",
+  "expectedResult" : "A project's location is one map link, kept for everyone in it, trimmed, and in the History table, its line of its own kind, «موقع المشروع» (changed projectLocation and the project's name); a project starts with none (redix-api #194, findings row 523)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

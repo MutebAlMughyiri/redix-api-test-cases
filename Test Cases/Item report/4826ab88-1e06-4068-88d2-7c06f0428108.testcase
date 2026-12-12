@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "A table without the unit price and the quantity prints neither",
+  "expectedResult" : "الحديد's table, made to tick its purchase columns but «سعر الحبة» and «العدد», prints its header in the item's workbook with المورد and without either of the two (UC-053, redix-api #129 R2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

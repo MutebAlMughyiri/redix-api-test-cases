@@ -1,0 +1,17 @@
+{
+  "order" : "zuop",
+  "description" : "An import adds what the project lacks and renames and removes nothing",
+  "expectedResult" : "A project holding an item Guarding and a text column Grade, neither in the file, loads the whole file: Guarding and Grade are still there under their names, Grade still a text column, and every column the project held before is still there (redix-api #193 R16)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

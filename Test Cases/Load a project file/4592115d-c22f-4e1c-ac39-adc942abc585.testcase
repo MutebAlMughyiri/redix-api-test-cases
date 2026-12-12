@@ -1,0 +1,17 @@
+{
+  "order" : "zuoo",
+  "description" : "A column of the file that holds something else in the project is refused and nothing is saved",
+  "expectedResult" : "The project has a text column Grade; a file whose Grade is a list with the choice A is refused 400 rowsRefused, its one row file columnHoldsOther naming Grade; Grade stays a text column and nothing is saved (redix-api #193 G7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 G7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

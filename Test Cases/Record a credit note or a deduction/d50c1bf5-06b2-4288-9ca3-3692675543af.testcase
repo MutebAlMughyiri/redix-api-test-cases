@@ -1,11 +1,11 @@
 {
   "order" : "o",
   "description" : "The movement type decides the totals direction",
-  "expectedResult" : "Money added keeps its amount; money taken out keeps it below zero (R47, R48)",
+  "expectedResult" : "Money added keeps its amount; money taken out keeps it below zero (findings row 517 R3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "redix-api #193 R48",
+  "reference" : "redix-api findings row 517 R3",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

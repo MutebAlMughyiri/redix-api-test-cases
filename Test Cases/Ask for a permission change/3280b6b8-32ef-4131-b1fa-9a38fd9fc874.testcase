@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "A permission request tells the holders of approving them and no one else",
+  "expectedResult" : "A member asks for a permission: a member holding «قبول طلبات الصلاحيات» is told permissionRequested; a member who sees and rejects permission requests but holds no approving is not told (redix-api #208 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
