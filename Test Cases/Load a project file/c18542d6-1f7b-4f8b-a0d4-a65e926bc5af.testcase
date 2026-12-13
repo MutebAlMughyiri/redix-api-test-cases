@@ -1,0 +1,17 @@
+{
+  "order" : "zuot",
+  "description" : "A projects tables exported as a workbook imported elsewhere are the same and add nothing the second time",
+  "expectedResult" : "GET project-file/xlsx answers a workbook: «البنود», «الأعمدة», «الحسابات», «طرق الدفع», «الموردون», «التقرير», a sheet per named table headed by its columns, no contract, a list column choosing from the hidden «القوائم»; imported into another project its tables are the same there, and a second import adds nothing (redix-api #199 R6, R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #199 R6, R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

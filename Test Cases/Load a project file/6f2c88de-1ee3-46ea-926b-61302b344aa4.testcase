@@ -1,0 +1,17 @@
+{
+  "order" : "zuov",
+  "description" : "A refused row of a workbook names its table its row and its column",
+  "expectedResult" : "«العدد» typed كثير on row 1 and a date typed 2/11/2026 on row 2 of the sheet «بلاط» answer rowsRefused with two rows, each naming التشطيب, بلاط, بلاط and its «#»: row 1 Add entry's invalidColumnValue naming «العدد», row 2 Add entry's invalidDate, whose words name the date, as a JSON row's are; nothing is saved (redix-api #199 R3, R4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #199 R3, R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

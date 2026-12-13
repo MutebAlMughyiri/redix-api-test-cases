@@ -1,0 +1,17 @@
+{
+  "order" : "zuou",
+  "description" : "A workbook not laid out as a project workbook is refused and nothing is read",
+  "expectedResult" : "A workbook without «البنود», one whose «الحسابات» lacks «الرصيد الفعلي», one whose side is a word no side has, and a file that only starts like a zip each answer 400 notAProjectFile and save nothing; the workbook as laid out then imports (redix-api #199 R3, G2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #199 R3, G2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
