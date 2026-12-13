@@ -1,0 +1,17 @@
+{
+  "order" : "j",
+  "description" : "History keeps a permission given or taken by its name",
+  "expectedResult" : "Findings row 551: approveEntries given to someone and taken back, the project's archive holds both History lines, each keeping the permission as ApproveEntries, its name, and no line about a permission keeps it by a number",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "Findings row 551",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 18:26:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 18:26:00 [Asia/Riyadh]",
+  "module" : "UC-073",
+  "testData" : "",
+  "preConditions" : ""
+}
