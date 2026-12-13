@@ -1,0 +1,18 @@
+{
+  "order" : "zu",
+  "description" : "An attachment whose file is not kept on disk is not found",
+  "expectedResult" : "An attachment row whose file is gone from the storage folder answers 404 on every door that reads it (attachments fileOf); needs the server's disk touched, so no live test proves it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "attachments fileOf",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-021",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (needsVerification item 4)."
+}

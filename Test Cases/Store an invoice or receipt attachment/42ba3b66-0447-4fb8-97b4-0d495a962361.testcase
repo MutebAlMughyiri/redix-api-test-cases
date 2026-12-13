@@ -1,0 +1,18 @@
+{
+  "order" : "zt",
+  "description" : "A file of an entry whose table the reader cannot see is not found",
+  "expectedResult" : "A person holding read on the project but not on the entry's table is answered 404 for the entry's attachment, not 403 and not the file (attachments seenAttachment, BR-31, redix-api #106 R9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #106 R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-021",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (needsVerification item 3)."
+}

@@ -1,0 +1,18 @@
+{
+  "order" : "zuor",
+  "description" : "Recording an entry from a project-file load tells no deciders",
+  "expectedResult" : "Loading a project file whose rows record entries answers 200 with those entries kept, and whoever approves entries in the project is told nothing of them (entries Record tellDeciders false, redix-api #132 D7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #132 D7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (UC-U12)."
+}

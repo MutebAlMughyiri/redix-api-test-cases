@@ -1,0 +1,18 @@
+{
+  "order" : "t",
+  "description" : "A document form sending several files keeps all of them",
+  "expectedResult" : "A contract document form sent with two or more files in one multipart form keeps every file, each with its own name and hash; a form whose later file cannot be read keeps none (attachments FormFiles loop); the form is a web contract form, so no API test proves it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-064; attachments.go FormFiles",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (UC-U07)."
+}

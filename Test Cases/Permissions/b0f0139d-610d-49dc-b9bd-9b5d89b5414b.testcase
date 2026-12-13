@@ -1,0 +1,18 @@
+{
+  "order" : "zv",
+  "description" : "A database fault behind the gate answers 500, never 401",
+  "expectedResult" : "When the database cannot say whether a session's device is open, the gate answers 500 with no Bearer challenge, so a fault does not sign the app's person out (access Gate ErrDatabase, gate.go); a black-box test cannot make the database fail, so a Go test with a failing Querier is needed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "access gate.go ErrDatabase",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (UC-U16)."
+}

@@ -1,0 +1,18 @@
+{
+  "order" : "v",
+  "description" : "A biometric device whose idle window passed is renewed on refresh and recorded in history",
+  "expectedResult" : "A phone signed in with biometrics and left unused past its idle window renews from its refresh token and takes a new refresh token in its place, and its signInByFingerprint history line is written for the renewal (UC-011, NFR-09); needs the server's clock moved, so no live test proves it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-011, NFR-09",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-011",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (UC-U05)."
+}

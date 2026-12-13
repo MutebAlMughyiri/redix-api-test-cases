@@ -1,0 +1,18 @@
+{
+  "order" : "zs",
+  "description" : "A signed file link opens its file, and a changed or never-made link is not found",
+  "expectedResult" : "The «المرفق» cell of a report workbook links to /files/{link}; fetching it with no sign-in answers the file's bytes under its own name; a link whose signature is altered, or one never made, answers 404 (attachments ByLink, redix-api #171); an expired link needs its week to pass",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #171",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-021",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (UC-U20)."
+}

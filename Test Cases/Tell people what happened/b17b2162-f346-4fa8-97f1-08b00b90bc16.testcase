@@ -1,0 +1,18 @@
+{
+  "order" : "zo",
+  "description" : "A user who cannot see the entry table is not notified about the entry",
+  "expectedResult" : "When an entry is sent for approval in a table one decider does not see, that decider's notifications hold nothing of the entry while a decider who sees the table is told entrySubmitted (recording.go EntryHiddenFrom, redix-api #106 R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #106 R11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:04:32 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : "",
+  "comment" : "written by pi agent as follow-up to the redix-api code review (UC-U14)."
+}
