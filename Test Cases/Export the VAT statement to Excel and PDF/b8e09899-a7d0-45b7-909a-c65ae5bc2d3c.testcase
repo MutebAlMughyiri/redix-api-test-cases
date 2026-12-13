@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "Every sheet of the VAT workbook works at the rate in force and names it in its title, an older quarter's too",
+  "expectedResult" : "Of a project with a purchase dated in the last quarter and one today, the workbook of both quarters has a sheet each, each titled «ضريبة المشتريات عن الربع ... سنة ... بنسبة 15%» at the rate GET /config says, and each row's VAT a formula at that rate, the older quarter's too (redix-api #198 R3, R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-057 redix-api #198 R3 R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "module" : "UC-057",
+  "testData" : "115 dated the first day of the last quarter, 230 today",
+  "preConditions" : ""
+}
