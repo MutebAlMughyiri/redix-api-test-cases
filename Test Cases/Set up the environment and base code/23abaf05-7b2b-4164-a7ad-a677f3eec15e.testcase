@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "Every answer takes its type as said and tells no other site where it came from",
+  "expectedResult" : "A route read, an unknown path (404), a known path asked with another method (405) and the privacy page each answer X-Content-Type-Options nosniff and Referrer-Policy same-origin; served over plain HTTP, as on the PC, none answers Strict-Transport-Security, which only an instance with a domain sends (findings row 550)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 550",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 17:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 17:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
