@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "An address never signed in with gets the welcome alone",
+  "expectedResult" : "A decider who turned entrySubmitted on has their email changed by the admin: an entry sent mails the new address nothing, while being added to a second project mails it the welcome alone; once a code to it signs them in, the next entry sent is mailed (redix-api #124 R10, D11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #124 R10, D11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

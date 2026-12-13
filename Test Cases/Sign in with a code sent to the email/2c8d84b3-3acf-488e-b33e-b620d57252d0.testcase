@@ -1,7 +1,7 @@
 {
   "order" : "zzs",
   "description" : "An email names its Resend template and carries the code alone",
-  "expectedResult" : "The email names the template of its kind and language and holds the code alone; Resend fills in the words (redix-api #191)",
+  "expectedResult" : "The email names the template of its kind and language and holds the code alone, as its one variable CODE; Resend fills in the words (redix-api #191, #124 D9)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

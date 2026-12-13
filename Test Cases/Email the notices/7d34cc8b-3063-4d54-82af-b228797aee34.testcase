@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "A person added to a project is emailed even before they first sign in",
+  "expectedResult" : "The admin adds a new person by New user: a notice-ar email reaches the typed address before any sign-in, its TITLE the project's name, its TEXT «أُضفت إلى المشروع. ادخل إلى REDIX بهذا البريد.» and its LINK the web's /notification/{id}/open of the person's addedToProject bell row (redix-api #124 R3, R5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #124 R3, R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

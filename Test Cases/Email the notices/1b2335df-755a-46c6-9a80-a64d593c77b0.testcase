@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "The email is in the language the person last signed in with",
+  "expectedResult" : "Signed in with Accept-Language en, the welcome to another project goes as notice-en, its TEXT the English words; signed in again in Arabic, the next goes as notice-ar (redix-api #124 R13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #124 R13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

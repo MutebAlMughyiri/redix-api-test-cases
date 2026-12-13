@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "A refused change emails nothing",
+  "expectedResult" : "Adding someone already in the project is refused 409 alreadyInProject, and no notice reaches their address (redix-api #124 R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #124 R11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}
