@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "A Telegram code works once and a new one ends the one before",
+  "expectedResult" : "A Telegram code signs in once, and a newer code ends the one before",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #215 R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

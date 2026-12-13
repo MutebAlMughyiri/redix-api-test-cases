@@ -1,0 +1,17 @@
+{
+  "order" : "f",
+  "description" : "Changing the mobile ends the Telegram link and keeping it keeps the link",
+  "expectedResult" : "Saving the same mobile keeps the Telegram link; changing it ends the link, so the new number's code never reaches the old chat",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #215 R16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

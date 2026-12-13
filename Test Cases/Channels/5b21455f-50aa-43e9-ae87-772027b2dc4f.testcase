@@ -1,0 +1,17 @@
+{
+  "order" : "d",
+  "description" : "Without WhatsApp its link and Meta's address are not found",
+  "expectedResult" : "Without WhatsApp, GET /auth/whatsapp, GET /whatsapp and POST /whatsapp answer 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #215 D6, D13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "e",
+  "description" : "A local and an international number are one mobile",
+  "expectedResult" : "A mobile typed 05XXXXXXXX is kept as +9665XXXXXXXX: Telegram's number matches it, either form signs in, and the other form is mobileTaken",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #215 R15, D12",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

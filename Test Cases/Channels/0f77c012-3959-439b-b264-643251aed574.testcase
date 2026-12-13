@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "Config says which ways are on",
+  "expectedResult" : "GET /config answers telegramSignIn and whatsAppSignIn 1 where the way's settings are set, 0 where they are not, in each of the four runs",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #215 R3, D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 02:15:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
