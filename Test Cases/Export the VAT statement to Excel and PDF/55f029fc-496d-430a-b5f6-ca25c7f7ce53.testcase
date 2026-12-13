@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "The VAT workbook lists only the approved purchases dated inside the period, in their order",
+  "expectedResult" : "With approved purchases of 115 then 230 dated today, an approved one of 40 dated yesterday, a draft of 50, one of 60 waiting, one rejected and an approved sale of 90, the workbook of today alone lists 115 then 230 and totals 345 (UC-057, findings row 547)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-057 findings row 547",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 18:08:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 18:08:00 [Asia/Riyadh]",
+  "module" : "UC-057",
+  "testData" : "",
+  "preConditions" : ""
+}
