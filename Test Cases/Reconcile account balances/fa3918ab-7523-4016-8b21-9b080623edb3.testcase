@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A project never reconciled reads its latest reconciliation at the zero moment, in UTC",
+  "expectedResult" : "Before any count the latest reconciliation is at 0001-01-01T00:00:00Z, ending in Z like every other moment; after a count it is at that count's moment, no longer the zero one (findings row 552)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "LOW",
+  "reference" : "UC-040 findings row 552",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 17:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 17:10:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}
