@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "The daily notice setting is kept per person, and an invalid time is refused",
+  "expectedResult" : "GET /me/daily-notice answers on at 00:00 for a new person; PUT off at 07:30 answers 204 and GET reads it back for that person, while another person still reads on at 00:00; 24:00, 7:30, 07:60 and seven each answer 400 invalidTime and leave 07:30 kept (redix-api #121 R5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #121 R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-076",
+  "testData" : "",
+  "preConditions" : ""
+}

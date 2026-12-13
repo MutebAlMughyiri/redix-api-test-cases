@@ -1,0 +1,17 @@
+{
+  "order" : "j",
+  "description" : "A person who turned the notice off is told nothing",
+  "expectedResult" : "With the notice off, no dayWithdrawals row reaches the person at the minute, although the day holds their withdrawal (redix-api #121 R5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #121 R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-076",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "A day with no withdrawals the person may see tells nothing",
+  "expectedResult" : "A person whose project's day holds only revenue, and one who sees only their own entries in a project whose day holds only others' entries, are told nothing at their minute (redix-api #121 R8, R9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #121 R8, R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-076",
+  "testData" : "",
+  "preConditions" : ""
+}
