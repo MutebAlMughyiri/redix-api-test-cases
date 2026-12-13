@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "An entry saved again through Edit as it is writes no line",
+  "expectedResult" : "A draft purchase with its file is recorded; Edit sends back every field as it is - its table, account, payment method and file - and the newest History line stays the one before it (findings row 528, UC-069 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 528",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

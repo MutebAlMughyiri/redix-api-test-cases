@@ -1,0 +1,17 @@
+{
+  "order" : "za",
+  "description" : "An entry whose account alone is changed through Edit writes its line",
+  "expectedResult" : "The same draft sent back through Edit paid from a second account, every other field as it was, writes a new History line (findings row 528, UC-069 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 528",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}
