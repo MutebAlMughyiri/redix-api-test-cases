@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "R4 R6 redix-api #110 #193 R35",
-  "groups" : [],
+  "groups" : [ "UC-016" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",

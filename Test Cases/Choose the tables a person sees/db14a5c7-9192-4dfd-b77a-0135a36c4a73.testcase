@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "R9",
-  "groups" : [],
+  "groups" : [ "UC-009" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 09-12-2026 At 04:00:00 [Asia/Riyadh]",

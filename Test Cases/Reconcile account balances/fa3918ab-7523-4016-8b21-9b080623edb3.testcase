@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "LOW",
   "reference" : "UC-040 findings row 552",
-  "groups" : [],
+  "groups" : [ "UC-041" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 17:10:00 [Asia/Riyadh]",

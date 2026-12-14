@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "D2 FR-29 BR-09",
-  "groups" : [],
+  "groups" : [ "UC-035" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",

@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "FR-19 AC-19.2",
-  "groups" : [],
+  "groups" : [ "UC-032" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 01:30:00 [Asia/Riyadh]",

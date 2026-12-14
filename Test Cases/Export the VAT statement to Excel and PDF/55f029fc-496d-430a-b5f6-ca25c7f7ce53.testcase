@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "UC-057 findings row 547",
-  "groups" : [],
+  "groups" : [ "UC-057" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 18:08:00 [Asia/Riyadh]",

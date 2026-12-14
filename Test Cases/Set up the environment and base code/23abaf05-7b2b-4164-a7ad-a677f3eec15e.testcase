@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "findings row 550",
-  "groups" : [],
+  "groups" : [ "UC-001" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 17:30:00 [Asia/Riyadh]",
