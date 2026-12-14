@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "An entry sent is pushed to whoever decides it",
+  "expectedResult" : "A decider whose phone kept a Firebase token in Arabic is pushed once an entry is sent: the project's name as the title, «قيد ينتظر قرارك» as the text, and the bell row itself, naming the entry, as the data",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #53 R1, R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

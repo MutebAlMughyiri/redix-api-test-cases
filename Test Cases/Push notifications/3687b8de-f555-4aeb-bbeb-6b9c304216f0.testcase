@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "Each phone is pushed in the language its app is set to",
+  "expectedResult" : "One person's three phones, kept in Arabic, English and French, are pushed the same entry in Arabic, English, and Arabic for the language the words do not hold",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #53 R12",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

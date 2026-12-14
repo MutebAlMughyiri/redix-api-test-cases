@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "A decision is pushed to whoever recorded the entry, through Huawei Push Kit",
+  "expectedResult" : "A recorder whose phone kept a Huawei token in English is pushed through Push Kit when their entry is approved, then when another is rejected, each in the English words and naming its entry",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #53 R1, R2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

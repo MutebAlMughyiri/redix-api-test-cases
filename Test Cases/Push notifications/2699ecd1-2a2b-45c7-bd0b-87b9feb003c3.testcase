@@ -1,0 +1,17 @@
+{
+  "order" : "d",
+  "description" : "A phone signed out is pushed nothing",
+  "expectedResult" : "After one of a person's two phones signs out, the next entry sent is pushed to the other phone only",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #53 R11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

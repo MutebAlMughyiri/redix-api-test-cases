@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "A change refused pushes nothing",
+  "expectedResult" : "Adding someone already in the project is refused alreadyInProject, and their phone is pushed nothing",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #53 R10",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

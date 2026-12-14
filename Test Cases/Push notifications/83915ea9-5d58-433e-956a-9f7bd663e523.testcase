@@ -1,0 +1,17 @@
+{
+  "order" : "e",
+  "description" : "A token its service calls gone is forgotten",
+  "expectedResult" : "A person's other phone is pushed while the service calls the first phone's token gone; at the next entry the gone token is not tried again",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #53 R6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
