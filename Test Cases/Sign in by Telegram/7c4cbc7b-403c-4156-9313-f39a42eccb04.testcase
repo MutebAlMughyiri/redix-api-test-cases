@@ -1,0 +1,17 @@
+{
+  "order" : "l",
+  "description" : "A number shared with the bot is answered with a sign-in code at once, which signs its account in",
+  "expectedResult" : "Someone shares their own number with REDIX's bot: its reply is signIn.codeMessage with a new four-digit code and no Share my number button, and that code signs the account holding the number in (redix-api findings row 565)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 565",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

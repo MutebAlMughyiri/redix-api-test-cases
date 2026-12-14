@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "A chat that sends /stop is unlinked and gets no more codes",
+  "expectedResult" : "A linked chat sends /stop: the bot answers telegram.stopped with Telegram's Share my number button again, and a code asked for the mobile afterwards reaches that chat no more (redix-api findings row 566, Telegram's terms: consent revocable)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 566",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 22:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 22:45:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
