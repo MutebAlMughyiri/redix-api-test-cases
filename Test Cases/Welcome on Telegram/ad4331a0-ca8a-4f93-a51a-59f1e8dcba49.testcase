@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "The welcome on Telegram is in the language the person last signed in with",
+  "expectedResult" : "A linked person signs in again with Accept-Language en and is added to another project: the message and its web button are in English (redix-api #219 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #219 R8",
+  "groups" : [ "telegram", "UC-077" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "A person whose Telegram is linked gets the welcome there too",
+  "expectedResult" : "A person links their Telegram by sharing their number, then is added to another project: the bot writes notifications.addedToProjectTelegram with the project's name and notifications.buttonsBelow; under it a row with notifications.openOnWeb opening the notification's link, and a row with notifications.androidApp opening dev's Google Play page, the iPhone's and Huawei's left out since dev sets neither (redix-api #219 R2, R10, R13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #219 R2, R10, R13",
+  "groups" : [ "telegram", "UC-077" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

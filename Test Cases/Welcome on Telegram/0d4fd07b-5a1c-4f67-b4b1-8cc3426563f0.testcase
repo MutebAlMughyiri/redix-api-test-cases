@@ -1,0 +1,17 @@
+{
+  "order" : "e",
+  "description" : "A New user refused sends nothing on Telegram",
+  "expectedResult" : "Adding a linked person to a project they are already in is refused 409 alreadyInProject, and the bot writes nothing (redix-api #219 R6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #219 R6",
+  "groups" : [ "telegram", "UC-077" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

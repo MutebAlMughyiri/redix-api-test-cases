@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "The welcome carries the server's links and the stores' badges",
+  "expectedResult" : "The admin adds a new person by New user: the welcome-ar email carries WEB, the web address its LINK starts with; ANDROID, dev's Google Play page; IPHONE and HUAWEI, which dev does not set, the web address; and draws the pictures app-store and google-play (redix-api #219 R10-R13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #219 R10-R13",
+  "groups" : [ "UC-077" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}
