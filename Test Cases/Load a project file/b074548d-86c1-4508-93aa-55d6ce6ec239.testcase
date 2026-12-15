@@ -1,0 +1,17 @@
+{
+  "order" : "zuoxbnn",
+  "description" : "A load sending no file is refused and nothing is read",
+  "expectedResult" : "Loading a project file with a form that carries no file answers 400 fileRequired and nothing is saved",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-071, #141 batch 3",
+  "groups" : [ "UC-071" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 11:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 11:20:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
