@@ -1,0 +1,17 @@
+{
+  "order" : "zqn",
+  "description" : "An entry is sent naming its account even where its table ticks the account as not required",
+  "expectedResult" : "With the account ticked as not required in its table, an entry sent with no account is refused as missing the account's column and nothing waits: the date, the account and the amount are asked of every table (redix-api #196 R8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-032, redix-api #196 R8, #141 batch 3",
+  "groups" : [ "UC-032" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 13:35:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 13:35:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

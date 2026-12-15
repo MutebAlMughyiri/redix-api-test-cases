@@ -1,7 +1,7 @@
 {
   "order" : "n",
   "description" : "A document is any file named by its extension while an invoice stays a picture or a PDF",
-  "expectedResult" : "A document is any file, named by its extension, while an invoice stays a picture or a PDF",
+  "expectedResult" : "A document is any file, its type named by its extension and an extension no table names kept as application/octet-stream, while an invoice stays a picture or a PDF",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 13:15:00 [Asia/Riyadh]",
   "module" : "UC-064",
   "testData" : "",
   "preConditions" : ""
