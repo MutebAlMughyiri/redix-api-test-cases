@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnnnnoannnn",
+  "description" : "A column that is no list given choices keeps none",
+  "expectedResult" : "A text column added with two choices is kept with no choice",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-013, #141 batch 3",
+  "groups" : [ "UC-013" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 12:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 12:50:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

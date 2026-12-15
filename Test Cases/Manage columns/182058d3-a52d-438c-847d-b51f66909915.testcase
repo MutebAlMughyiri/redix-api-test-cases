@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnnnnoannn",
+  "description" : "A project waiting for approval takes no column and approval gives it the starting columns",
+  "expectedResult" : "The admin adding a column to a project waiting for approval is answered 403, and once approved the project holds the five starting columns: the date, the description, the movement, the account and the amount",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-013, redix-api #196 D7, #141 batch 3",
+  "groups" : [ "UC-013" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 12:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 12:50:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}
