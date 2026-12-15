@@ -1,0 +1,17 @@
+{
+  "order" : "zzonn",
+  "description" : "A contract turned back into a table takes its documents with it",
+  "expectedResult" : "A contract holding a document, turned back into a table from its table's form, is no longer among the contracts, its table is an ordinary table, and the document goes with the contract",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-020, G16, #141 batch 3",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 09:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 09:10:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

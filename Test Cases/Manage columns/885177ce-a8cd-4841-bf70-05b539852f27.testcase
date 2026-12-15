@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnnnnoann",
+  "description" : "A table requiring the supplier and the file refuses an entry missing either, and takes one giving both",
+  "expectedResult" : "Once its table requires the supplier and the attachment, a purchase sent with neither is refused requiredColumnMissing, with the supplier alone still refused, and with both recorded",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-013, EntryAnswers.MissingOf, #141 batch 3",
+  "groups" : [ "UC-013" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 09:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 09:40:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

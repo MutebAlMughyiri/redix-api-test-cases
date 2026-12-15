@@ -1,0 +1,17 @@
+{
+  "order" : "zzon",
+  "description" : "A contract's table form keeps it a contract, renamed, with its new value and the columns ticked",
+  "expectedResult" : "Editing a contract's table as a contract still renames the contract, sets its value, keeps it on its item and ticks the columns the form sends",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-020, redix-api #196 G1, #197, #141 batch 3",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 09:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 09:10:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}
