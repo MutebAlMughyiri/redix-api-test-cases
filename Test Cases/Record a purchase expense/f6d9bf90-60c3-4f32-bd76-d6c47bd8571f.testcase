@@ -1,7 +1,7 @@
 {
   "order" : "zzznnnq",
   "description" : "An amount that is nothing below zero too big or of more than two decimals is refused",
-  "expectedResult" : "Amounts 0, -5, 1.234, 1000000000000000.99 and one that is no number are refused invalidAmount; the id of all zeros is refused invalidEntryId (UC-022, NFR-04, redix-api #107 D6)",
+  "expectedResult" : "Amounts 0, -5, 1.234, 1.00005 (its fifth decimal rounding it to 1.0001), 1000000000000000.99, -100000000000000000000 and one that is no number are refused invalidAmount; the id of all zeros is refused invalidEntryId (UC-022, NFR-04, redix-api #107 D6)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 15:05:00 [Asia/Riyadh]",
   "module" : "UC-022",
   "testData" : "",
   "preConditions" : ""
