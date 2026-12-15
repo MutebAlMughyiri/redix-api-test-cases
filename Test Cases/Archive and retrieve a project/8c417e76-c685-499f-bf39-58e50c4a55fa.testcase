@@ -1,0 +1,17 @@
+{
+  "order" : "jn",
+  "description" : "An archive whose tables columns or values its release does not hold is refused as no archive",
+  "expectedResult" : "An archive edited by hand is refused as no archive, nothing saved, for each of: a table its release does not hold, a shared table, a column its table does not hold, text in a whole number's column, a number in a text column, a value of nothing, an empty row, and a row its table already holds",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-073, redix-api #141 batch 3",
+  "groups" : [ "UC-073" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 15:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 15:50:00 [Asia/Riyadh]",
+  "module" : "UC-073",
+  "testData" : "",
+  "preConditions" : ""
+}
