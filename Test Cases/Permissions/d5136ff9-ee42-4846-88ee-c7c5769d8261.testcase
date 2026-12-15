@@ -1,7 +1,7 @@
 {
   "order" : "q",
   "description" : "The database refuses a permission the code does not know and the admins in a project",
-  "expectedResult" : "The database refuses an unknown permission, and the admin's in a project (BR-32)",
+  "expectedResult" : "The database refuses an unknown permission, and each server-wide one in a project: ApproveProjects, ChangeVatRate and SeeMonitoring (BR-32, redix-api #151 D12)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:12:46 [Asia/Riyadh]",
   "module" : "UC-009",
   "testData" : "",
   "preConditions" : ""
