@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnoa",
+  "description" : "A sign-in code goes to Resend as its template holding the code with the logo inside from REDIX and signs the newcomer in",
+  "expectedResult" : "With Resend's key set, a newcomer's code is handed to Resend, not kept in the folder: from REDIX at the instance's address, the template sign-in-ar, its one variable CODE, the logo inside; signing in with that code answers 200",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 4",
+  "groups" : [ "resend", "UC-002" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 10:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 10:20:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

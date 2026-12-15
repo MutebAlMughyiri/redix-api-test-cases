@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnob",
+  "description" : "A mail Resend refuses reaches no one and asking for the code answers as it does for any address",
+  "expectedResult" : "When Resend refuses the mail of an address, asking for its code still answers 202, and Resend was handed the sign-in-ar mail",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 4",
+  "groups" : [ "resend", "UC-002" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 10:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 10:20:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
