@@ -1,0 +1,17 @@
+{
+  "order" : "zuoxb",
+  "description" : "A blank name of a column a main category an item or a table is refused naming its place and nothing is saved",
+  "expectedResult" : "A file with a blank column name, a blank main category, a blank item and a blank table name is refused with four rows: the column's and three of the structure, each saying the name is invalid; no main category, entry or report is saved",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [ "UC-071" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 09:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 09:40:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
