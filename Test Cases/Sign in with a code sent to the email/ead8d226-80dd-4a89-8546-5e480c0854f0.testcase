@@ -1,7 +1,7 @@
 {
   "order" : "zzzsnnnnnnnnnnn",
   "description" : "An install named past 64 characters is refused and one of 64 signs in",
-  "expectedResult" : "An install id of 65 characters answers 400 and opens nothing; the same code with an install id of 64 characters then opens the session (redix-api #190 D14)",
+  "expectedResult" : "An install id of 65 characters answers 400 and opens nothing, at the code's sign-in and at Google's last step; the same code with an install id of 64 characters then opens the session (redix-api #190 D14)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 01:10:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 13-12-2026 At 01:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:40:00 [Asia/Riyadh]",
   "module" : "UC-002",
   "testData" : "",
   "preConditions" : ""

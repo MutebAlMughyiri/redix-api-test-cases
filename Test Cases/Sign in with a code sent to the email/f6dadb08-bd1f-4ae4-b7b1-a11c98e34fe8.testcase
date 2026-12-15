@@ -1,7 +1,7 @@
 {
   "order" : "zzzsnnnnnnnnnnnn",
   "description" : "A sign in request whose body is not JSON is refused",
-  "expectedResult" : "A body that is not JSON, or JSON cut short, sent to ask for a code, to sign in with it, to renew a session or to turn biometrics on answers 400 badRequest; the same ask with a JSON body answers 202",
+  "expectedResult" : "A body that is not JSON, or JSON cut short, sent to ask for a code, to sign in with it, to renew a session, to finish a sign-in by Google or to turn biometrics on answers 400 badRequest; the same ask with a JSON body answers 202",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 01:45:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 13-12-2026 At 01:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:40:00 [Asia/Riyadh]",
   "module" : "UC-002",
   "testData" : "",
   "preConditions" : ""
