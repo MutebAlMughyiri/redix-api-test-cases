@@ -1,0 +1,17 @@
+{
+  "order" : "zzzann",
+  "description" : "An item's report leaves out a contract with no value and no payment yet",
+  "expectedResult" : "The item's report holds the contract with a value and leaves out the one with none and no payment",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 568",
+  "groups" : [ "UC-027" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 14:00:50 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 14:00:50 [Asia/Riyadh]",
+  "module" : "UC-027",
+  "testData" : "",
+  "preConditions" : ""
+}
