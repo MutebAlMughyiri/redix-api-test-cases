@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnwn",
+  "description" : "An order naming no category of the project is refused",
+  "expectedResult" : "Reordering the categories by ids none of which is a category of the project answers 400 invalidOrder (AC-39.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-012, AC-39.1, #141 batch 3",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

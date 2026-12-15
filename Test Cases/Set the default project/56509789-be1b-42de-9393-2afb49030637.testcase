@@ -1,0 +1,17 @@
+{
+  "order" : "ztpn",
+  "description" : "A project the person is not in cannot be their default",
+  "expectedResult" : "Making a project the person does not read their default answers 403, as every route of a project refuses whoever does not hold its permission, and leaves the default as it was (AC-37.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-010, AC-37.1, #141 batch 3",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}

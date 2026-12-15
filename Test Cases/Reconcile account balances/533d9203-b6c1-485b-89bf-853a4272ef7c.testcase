@@ -1,0 +1,17 @@
+{
+  "order" : "pn",
+  "description" : "An actual balance with more than two decimal places is refused",
+  "expectedResult" : "Entering an actual balance of 700.255 answers 400 invalidAmount and keeps no count (FR-24)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-041, FR-24, #141 batch 3",
+  "groups" : [ "UC-041" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

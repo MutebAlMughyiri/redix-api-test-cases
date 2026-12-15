@@ -1,0 +1,17 @@
+{
+  "order" : "zwqn",
+  "description" : "A permission there is none of cannot be taken, and a person added with a role name over the limit is refused",
+  "expectedResult" : "Taking a permission whose name is none answers 400 invalidPermission; adding a person whose role name is longer than its 50 letters answers 400 invalidRoleName and adds nobody",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-008, redix-api #208 R3, #141 batch 3",
+  "groups" : [ "UC-008" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:40:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}
