@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnoc",
+  "description" : "A cancel on Google's page, an email Google has not verified or a return replayed hands the app no code",
+  "expectedResult" : "Google's return hands the app its link with no code when the person cancels on Google's page, when Google has not verified the email, and when the same return comes again, since Google trades its code once (redix-api #188 R5, R8), proved against the stand-in for Google (redix-api #141 D10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 D10",
+  "groups" : [ "UC-002" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:09:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:09:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

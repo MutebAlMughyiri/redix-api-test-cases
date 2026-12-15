@@ -1,7 +1,7 @@
 {
   "order" : "zzzo",
   "description" : "A Google account signs in the account holding its verified email",
-  "expectedResult" : "Choosing a Google account on Google's page opens a session for the REDIX account holding its email, in any case of its letters, and writes SignIn (redix-api #188 R1, R4); needs a real Google account, so no test proves it since redix-api's Go tests, which faked Google, were removed",
+  "expectedResult" : "Choosing a Google account on Google's page opens a session for the REDIX account holding its email, in any case of its letters, and writes it in the person's history as a sign-in by Google (redix-api #188 R1, R4), proved against the stand-in for Google (redix-api #141 D10)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:09:00 [Asia/Riyadh]",
   "module" : "UC-002",
   "testData" : "",
   "preConditions" : ""
