@@ -1,0 +1,17 @@
+{
+  "order" : "zb",
+  "description" : "A file attached to an entry, a contract's document, a periodic report issued and a role name are each a line of the project history",
+  "expectedResult" : "«سجل المشروع» says each in a line of its own: a file attached to an entry, by the file's name; a document attached to a contract; a periodic report issued, by its number, for whoever sees the reports; a role name given, by the name (UC-069, redix-api #86)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069, redix-api #86, #141 batch 3",
+  "groups" : [ "UC-069" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:20:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}
