@@ -1,0 +1,17 @@
+{
+  "order" : "sn",
+  "description" : "An item's sheet takes its name without the letters Excel forbids, cut to 28 letters",
+  "expectedResult" : "The workbook of an item with no approved entry holds one sheet named for it: each of []:*?/\\ turned to a space and the name cut to 28 letters; a name of those letters alone names its sheet with a dash",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, ReportFormats.SheetName, #141 batch 3",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 08:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 08:15:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

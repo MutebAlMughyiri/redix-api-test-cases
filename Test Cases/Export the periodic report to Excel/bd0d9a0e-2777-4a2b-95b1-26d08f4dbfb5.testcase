@@ -1,0 +1,17 @@
+{
+  "order" : "xn",
+  "description" : "A cash custody's line in the summary is green, and the bank's is not",
+  "expectedResult" : "The summary of a report issued with a cash custody beside the bank fills the custody's name and balance green, and leaves the bank's line unfilled",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-055, FR-46, #141 batch 3",
+  "groups" : [ "UC-055" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 08:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 08:15:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}
