@@ -1,7 +1,7 @@
 {
   "order" : "j",
   "description" : "Each person's email choices are kept, and a kind turned off sends nothing",
-  "expectedResult" : "Welcome turned off and entryApproved on, GET /me/emails answers entryApproved and dayWithdrawals on; added to a second project the bell welcomes them and nothing is mailed; a kind named notAKind is refused 400 unknownKind (redix-api #124 R7)",
+  "expectedResult" : "Welcome turned off and entryApproved on, GET /me/emails answers entryApproved alone on; added to a second project the bell welcomes them and nothing is mailed; a kind named notAKind is refused 400 unknownKind (redix-api #124 R7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",

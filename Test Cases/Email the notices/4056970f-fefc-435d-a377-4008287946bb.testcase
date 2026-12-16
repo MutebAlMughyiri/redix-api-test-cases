@@ -1,7 +1,7 @@
 {
   "order" : "g",
   "description" : "Every kind the bell tells can be emailed, and is only when chosen",
-  "expectedResult" : "GET /me/emails lists the thirteen kinds in the database's order, only dayWithdrawals and addedToProject on, isProven true after a code sign-in; an entry sent for approval mails the decider nothing until they turn entrySubmitted on, then the next one mails «قيد ينتظر قرارك» (redix-api #124 R4, R7, R12)",
+  "expectedResult" : "GET /me/emails lists the twelve kinds in the database's order, only addedToProject on, isProven true after a code sign-in; an entry sent for approval mails the decider nothing until they turn entrySubmitted on, then the next one mails «قيد ينتظر قرارك» (redix-api #124 R4, R7, R12)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",

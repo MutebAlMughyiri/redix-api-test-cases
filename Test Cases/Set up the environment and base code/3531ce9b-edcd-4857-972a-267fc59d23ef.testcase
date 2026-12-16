@@ -1,7 +1,7 @@
 {
   "order" : "ub",
-  "description" : "A route reading a body refuses an empty one: an email and its confirmation, a contract, a join request and its approval, a person's details, one's own, the daily notice and the email choices",
-  "expectedResult" : "Each of the nine routes answers 400 to a request with no body, before it reads anything else, as every route reading a body does (web.Read)",
+  "description" : "A route reading a body refuses an empty one: an email and its confirmation, a contract, a join request and its approval, a person's details, one's own and the email choices",
+  "expectedResult" : "Each of the eight routes answers 400 to a request with no body, before it reads anything else, as every route reading a body does (web.Read)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
