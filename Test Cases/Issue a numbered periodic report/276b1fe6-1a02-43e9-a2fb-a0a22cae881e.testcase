@@ -1,0 +1,19 @@
+{
+  "order" : "n",
+  "description" : "The next report carries the latest count of the accounts, as the latest reconciliation reads it",
+  "expectedResult" : "After the bank is counted at 150 with 100 spent, the next report carries actual total 150, surplus -100 and difference 250, at the latest reconciliation's moment",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "The owner, 25 Dec 2026",
+  "groups" : [
+    "UC-053"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

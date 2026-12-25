@@ -1,0 +1,19 @@
+{
+  "order" : "n",
+  "description" : "The next report of a project never counted carries no count, at the zero moment",
+  "expectedResult" : "Never counted, the next report's reconciliation is at 0001-01-01T00:00:00Z with actual total 0 and no account checked",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 25 Dec 2026",
+  "groups" : [
+    "UC-053"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
