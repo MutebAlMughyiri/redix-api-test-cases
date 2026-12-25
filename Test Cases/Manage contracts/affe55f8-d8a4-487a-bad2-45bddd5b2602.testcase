@@ -1,0 +1,17 @@
+{
+  "order" : "zzonp",
+  "description" : "Whoever reads the project reads the figures of the contracts they see without their documents",
+  "expectedResult" : "GET /contracts/standing answers a recorder without See contracts each contract they see with what it paid and what remains, none of its documents, and none of a contract unticked for them; the whole list stays refused (403) (findings row 637)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 637",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 17:30:45 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 17:30:45 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

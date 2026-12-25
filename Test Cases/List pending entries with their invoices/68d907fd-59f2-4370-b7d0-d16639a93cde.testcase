@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "A row says why its caller may not change its description or take it away, and what taking it away asks",
+  "expectedResult" : "For a recorder holding Describe entries and Delete entries, their own entry waiting says describeRefusal empty, removedWith deleteEntries and removeRefusal entryWaitingForDecision; the admin's approved entry says notYourEntry, removeApprovedEntries and an empty removeRefusal",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-031, AC-50.2, redix-api #119, #225 row 595",
+  "groups" : [ "UC-031" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 17:12:57 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 17:12:57 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

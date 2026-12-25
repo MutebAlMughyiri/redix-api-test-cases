@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "The app reads the permissions every member holds and the quick rejection reasons",
+  "expectedResult" : "GET /config answers everyMember, the seven permissions the form adding a person ticks, and quickRejectionReasons, the four words a rejection offers to pick, each joined by commas: the lists the app and the web read from the API alone (redix-api #208 R5, findings rows 645, 646)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #208 R5 #225 rows 645 646",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 17:21:27 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 17:21:27 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}

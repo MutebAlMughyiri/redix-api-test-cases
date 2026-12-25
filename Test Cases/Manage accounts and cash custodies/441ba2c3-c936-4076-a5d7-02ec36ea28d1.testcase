@@ -1,0 +1,17 @@
+{
+  "order" : "zzy",
+  "description" : "Whoever reads the project reads the accounts revenue may come into",
+  "expectedResult" : "GET /accounts/offered/revenue answers every active account, banks first, to a recorder without See accounts, who is refused the whole list (403): the accounts the web's Add entry offers revenue (findings row 637)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 637",
+  "groups" : [ "UC-015" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 17:30:44 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 17:30:44 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
