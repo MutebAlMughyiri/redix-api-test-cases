@@ -1,0 +1,17 @@
+{
+  "order" : "zzono",
+  "description" : "A contract's table form moves it to another item with its payments",
+  "expectedResult" : "A contract moved through its table's Edit to another expense item is kept in that item with its payments, and its old item no longer holds it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-020, redix-api #225 row 583",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 16:42:01 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 16:42:01 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "jo",
+  "description" : "Someone with a table unticked neither takes the archive nor retrieves one",
+  "expectedResult" : "Someone holding ArchiveProject and RetrieveProject takes the archive; once a table is unticked for them the archive, the preview and the retrieve each answer 403, as an archive holds every entry and a retrieve replaces them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-073 R18, redix-api #225 row 585",
+  "groups" : [ "UC-073" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 16:44:53 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 16:44:53 [Asia/Riyadh]",
+  "module" : "UC-073",
+  "testData" : "",
+  "preConditions" : ""
+}

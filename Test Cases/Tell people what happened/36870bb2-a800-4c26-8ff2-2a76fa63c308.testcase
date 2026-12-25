@@ -1,0 +1,17 @@
+{
+  "order" : "zp",
+  "description" : "Someone made inactive in a project is not told of it",
+  "expectedResult" : "An entry sent while one of two deciders is inactive tells the active one; the inactive one, made active again, holds no notification of it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-036, UC-007 R5, redix-api #225 row 586",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 16:45:59 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 16:45:59 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
