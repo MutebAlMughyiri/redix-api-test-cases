@@ -1,0 +1,17 @@
+{
+  "order" : "znnnnnnnnan",
+  "description" : "A partners distribution table names another capital table on its Edit and what remains follows it",
+  "expectedResult" : "PUT of partner A's table in «توزيعات الأرباح» with capitalTableId B's capital table answers 200; its capitalTableId is B's, and what remains of it is figured from B's capital, 2,900 in place of 900",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026, replacing #226 D2's never changes",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

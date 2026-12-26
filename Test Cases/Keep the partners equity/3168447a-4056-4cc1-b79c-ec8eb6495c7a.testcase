@@ -1,0 +1,17 @@
+{
+  "order" : "znnnnnnnnann",
+  "description" : "A distribution tables Edit is refused a capital table another names or one not of capital and none keeps its own",
+  "expectedResult" : "capitalTableId of another partner's capital table answers 409 capitalTableTaken; one of another item 400 invalidCapitalTable, and on a table of another item too; an Edit without one keeps the table's own",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026, #226 D2, D6",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}
