@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnn",
+  "description" : "Neither the API's door nor the web's serves the profiler",
+  "expectedResult" : "/debug/pprof/heap?debug=1 answers 404 on the API's port and on the web's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 27 Dec 2026: pprof in every instance, off",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
