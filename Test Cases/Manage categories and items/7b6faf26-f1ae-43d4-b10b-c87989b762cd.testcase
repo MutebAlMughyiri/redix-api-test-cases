@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnwnn",
+  "description" : "An item holding a table a built-in item or another projects item is not deleted",
+  "expectedResult" : "DELETE of an item holding a table answers 409 itemHasTables, of «توزيعات الأرباح» 409 builtInItem, and of another project's item 404; all three stay",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026, #226 G2",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

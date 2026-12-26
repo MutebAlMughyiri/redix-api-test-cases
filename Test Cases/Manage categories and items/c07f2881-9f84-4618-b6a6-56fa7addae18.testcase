@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnwnnn",
+  "description" : "Deleting an item asks its own permission",
+  "expectedResult" : "Someone holding «حذف التصنيفات», «تعطيل البنود وتفعيلها» and «حذف الجداول» is answered 403; someone holding «حذف البنود» deletes the empty item",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026: every create, read, update and delete has its own permission",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
