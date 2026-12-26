@@ -1,6 +1,6 @@
 {
   "order" : "j",
-  "description" : "Each person's email choices are kept, and a kind turned off sends nothing",
+  "description" : "UC-077 R2: each person's choices are kept, a kind turned off mails nothing, and a kind that is not one is refused unknownKind",
   "expectedResult" : "Welcome turned off and entryApproved on, GET /me/emails answers entryApproved alone on; added to a second project the bell welcomes them and nothing is mailed; a kind named notAKind is refused 400 unknownKind (redix-api #124 R7)",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
   "module" : "UC-077",
   "testData" : "",
   "preConditions" : ""

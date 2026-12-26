@@ -1,6 +1,6 @@
 {
   "order" : "s",
-  "description" : "The email is in the language the person last signed in with",
+  "description" : "UC-077 R5: a notice is mailed in the language its person last signed in with",
   "expectedResult" : "Signed in with Accept-Language en, the welcome to another project goes as welcome-en, its TEXT the English words; signed in again in Arabic, the next goes as welcome-ar (redix-api #124 R13) (its own template since redix-api #219)",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 14-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
   "module" : "UC-077",
   "testData" : "",
   "preConditions" : ""

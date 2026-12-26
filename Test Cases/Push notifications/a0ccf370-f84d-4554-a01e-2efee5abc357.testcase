@@ -1,6 +1,6 @@
 {
   "order" : "b",
-  "description" : "A decision is pushed to whoever recorded the entry, through Huawei Push Kit",
+  "description" : "UC-036 R1, R2: an entry approved or rejected is pushed to whoever recorded it, through Huawei Push Kit for a phone without Google's services",
   "expectedResult" : "A recorder whose phone kept a Huawei token in English is pushed through Push Kit when their entry is approved, then when another is rejected, each in the English words and naming its entry",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
   "module" : "UC-036",
   "testData" : "",
   "preConditions" : ""

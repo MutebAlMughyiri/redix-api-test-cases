@@ -1,6 +1,6 @@
 {
   "order" : "d",
-  "description" : "A phone signed out is pushed nothing",
+  "description" : "UC-036 R4: a phone signed out is pushed nothing, and the person's other phones still are",
   "expectedResult" : "After one of a person's two phones signs out, the next entry sent is pushed to the other phone only",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
   "module" : "UC-036",
   "testData" : "",
   "preConditions" : ""

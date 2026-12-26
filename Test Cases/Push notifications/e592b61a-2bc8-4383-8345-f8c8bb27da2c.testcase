@@ -1,6 +1,6 @@
 {
   "order" : "a",
-  "description" : "An entry sent is pushed to whoever decides it",
+  "description" : "UC-036 R1, R5: an entry sent is pushed to whoever decides it, the project's name its title, the bell's words its text, the bell row its data",
   "expectedResult" : "A decider whose phone kept a Firebase token in Arabic is pushed once an entry is sent: the project's name as the title, «قيد ينتظر قرارك» as the text, and the bell row itself, naming the entry, as the data",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
   "module" : "UC-036",
   "testData" : "",
   "preConditions" : ""

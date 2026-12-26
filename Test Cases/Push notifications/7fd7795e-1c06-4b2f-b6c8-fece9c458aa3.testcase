@@ -1,6 +1,6 @@
 {
   "order" : "f",
-  "description" : "A token moves to the phone that keeps it last, and a welcome to a project is pushed",
+  "description" : "UC-036 R2: every kind the bell tells is pushed, a person added to a project told so on their phone; a token kept again by another person's phone moves to it",
   "expectedResult" : "A token kept by one person's phone and then another's: adding the first person to a project pushes nothing to it; adding the second pushes their welcome, «أُضفت إلى هذا المشروع في REDIX. ادخل بهذا البريد الإلكتروني، وسيصلك رمز الدخول عليه. ستجد المشروع في قائمة مشاريعك.»",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
   "module" : "UC-036",
   "testData" : "",
   "preConditions" : ""
