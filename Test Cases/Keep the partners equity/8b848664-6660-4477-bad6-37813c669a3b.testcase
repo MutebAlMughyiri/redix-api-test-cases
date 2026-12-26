@@ -1,0 +1,17 @@
+{
+  "order" : "znna",
+  "description" : "What remains is what is due and what was taken and below zero it is overdrawn yet the entry saves",
+  "expectedResult" : "A partner of 1,000 capital with no profit takes out 1,500: the withdrawal saves, what remains is -500 and isOverdrawn is true; taking 400 leaves 600 and is not overdrawn",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 A7, D3",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

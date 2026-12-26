@@ -1,0 +1,17 @@
+{
+  "order" : "za",
+  "description" : "Each partner's share, profit and what is due come from the whole capital to ten decimals",
+  "expectedResult" : "Three partners of 1,000,000 each and a net profit of 1,000,000: each share and the profit rate are 33.3333333333, each profit 333,333.3333 and what is due 1,333,333.3333; the three profits add up to the net profit within a halala",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 A13, D14",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

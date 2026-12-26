@@ -1,0 +1,17 @@
+{
+  "order" : "znnnnna",
+  "description" : "Neither built-in item is renamed moved disabled or put on a side and the partners side takes nothing else",
+  "expectedResult" : "Renaming, disabling, moving into a category or to a side either built-in item is refused as builtInItem (409); a category or an item added on the partners' equity side is refused as partnersEquitySide (400)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 A1, G2",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

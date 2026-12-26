@@ -1,0 +1,17 @@
+{
+  "order" : "zna",
+  "description" : "The surplus is the capital and the net profit and the distributions and the revenue holds none of them",
+  "expectedResult" : "Capital 1,000 in, a sale of 500, an expense of 200 and a distribution of 100 out: revenue 500, net profit 300, capital 1,000, distributions -100, surplus 1,200, completion expenses over expenses and surplus",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 A3, A4, R4, D8",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

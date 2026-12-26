@@ -1,0 +1,17 @@
+{
+  "order" : "znnna",
+  "description" : "A partners distribution table names one capital table and that table is taken by one",
+  "expectedResult" : "A distribution table naming no capital table, or a table outside رأس المال, is refused as invalidCapitalTable (400); a second for the same capital table as capitalTableTaken (409); any other item's table naming one as invalidCapitalTable",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 A6, D2, D6",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 07:26:24 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}
