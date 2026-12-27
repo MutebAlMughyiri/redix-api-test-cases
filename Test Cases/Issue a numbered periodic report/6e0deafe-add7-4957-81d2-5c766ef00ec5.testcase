@@ -1,0 +1,17 @@
+{
+  "order" : "snn",
+  "description" : "An issued reports PDF is the same file on every download, and another reports PDF is its own",
+  "expectedResult" : "Two reports issued in a row: downloading report 1's PDF again answers the very file its first download did, report 2's PDF starts %PDF and differs from report 1's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 27 Dec 2026, findings row 665: keep each PDF once made",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 20:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 20:20:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
