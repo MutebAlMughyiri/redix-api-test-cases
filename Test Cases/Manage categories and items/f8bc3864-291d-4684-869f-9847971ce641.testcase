@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznnnnnnnnnnwnnnn",
+  "description" : "Reordering an items tables asks to edit tables not items",
+  "expectedResult" : "Someone holding «تعديل البنود» alone is answered 403; someone holding «تعديل الجداول» alone puts the item's tables in the order given",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 27 Dec 2026, findings row 670: reordering an item's tables asks «تعديل الجداول»",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 19:18:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 19:18:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
