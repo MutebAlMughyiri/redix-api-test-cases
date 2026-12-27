@@ -1,7 +1,7 @@
 {
   "order" : "zzzzzzzzzd",
   "description" : "A distribution tables swap hands a payout that came back over as a deposit and back again and no balance moves",
-  "expectedResult" : "A partner of 1,000 capital is paid 300 and 100 comes back «مرتجع» ticked, the bank at 800; swapping «مرتجع» for «نوع الحركة» makes the 100 «إيداع مبلغ», kept at -100, and leaves the 300 with no movement, kept at 300; saving the table with no minus column is refused 409 minusCounted; swapping back makes the 100 «مرتجع» ticked again; the bank stays 800 throughout",
+  "expectedResult" : "A partner of 1,000 capital is paid 300 and 100 comes back «مرتجع» ticked, the bank at 800; swapping «مرتجع» for «نوع الحركة» makes the 100 «إضافة مبلغ», kept at -100, and leaves the 300 with no movement, kept at 300; saving the table with no minus column is refused 409 minusCounted; swapping back makes the 100 «مرتجع» ticked again; the bank stays 800 throughout",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
