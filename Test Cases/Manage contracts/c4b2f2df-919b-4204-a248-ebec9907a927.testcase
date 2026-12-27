@@ -1,0 +1,17 @@
+{
+  "order" : "zzonq",
+  "description" : "Contracts leaves out a contract in a table unticked for the reader, its documents with it",
+  "expectedResult" : "A reader holding «يرى العقود» and unticked from one contract's table: GET .../contracts and .../contracts/standing answer only the other contract",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 650",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 04:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 04:45:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}
