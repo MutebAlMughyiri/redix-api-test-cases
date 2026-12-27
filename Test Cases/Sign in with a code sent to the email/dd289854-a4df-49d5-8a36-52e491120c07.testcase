@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnod",
+  "description" : "The sign-in code is asked for and typed at sign-in-code alone; the old email-code paths answer nothing",
+  "expectedResult" : "POST /auth/sign-in-code answers 202; POST /auth/email-code and POST /auth/email-code/finish answer 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 629",
+  "groups" : [ "UC-002" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
