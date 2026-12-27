@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnnnn",
+  "description" : "A start that names no environment runs as Prod, with Prod's own settings",
+  "expectedResult" : "With no REDIX_Environment, migrate opens the database REDIX_Prod_Database__Path names, exit code 0, and keeps nothing in the local data folder",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 627: default to Prod (the owner, 27 Dec 2026)",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 03:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:15:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
