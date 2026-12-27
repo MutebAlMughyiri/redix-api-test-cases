@@ -1,0 +1,17 @@
+{
+  "order" : "pnnnn",
+  "description" : "An entry approved after a count leaves the total it counted and the difference it found",
+  "expectedResult" : "A partner's 1,000 is approved into the bank and 300 moved to the cash; counting the bank at 650.50 shows a total of 950.50 and a difference of -49.50; approving another 500 into the bank raises the surplus to 1,500, and the latest check and the summary still answer 950.50 and -49.50",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-041, BR-08, #227",
+  "groups" : [ "UC-041" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

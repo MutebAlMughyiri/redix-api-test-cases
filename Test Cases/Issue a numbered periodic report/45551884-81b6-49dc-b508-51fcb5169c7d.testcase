@@ -1,0 +1,17 @@
+{
+  "order" : "snnn",
+  "description" : "A report carries each account as the approved entries say and the difference the latest count found on its day",
+  "expectedResult" : "A partner's 1,000 is approved into the bank and 300 moved to the cash; the bank is counted at 650.50; another 500 is approved into the bank; the report issued then carries the bank at 1,200, the cash at 300, a total of 1,500 and a difference of -49.50 dated at the count",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053, #227 D1, D3",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

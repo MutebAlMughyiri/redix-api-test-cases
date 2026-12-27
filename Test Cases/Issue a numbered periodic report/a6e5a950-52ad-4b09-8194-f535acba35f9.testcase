@@ -1,0 +1,17 @@
+{
+  "order" : "snnnn",
+  "description" : "An entry approved after a count that already saw its money is counted once on the report",
+  "expectedResult" : "1,000 is approved into the bank and 500 more waits; the bank is counted at 1,500; the 500 is approved; the report issued then carries the bank at 1,500, not 2,000, a total of 1,500 and the difference of 500 the count found",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053, #227 R6",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
