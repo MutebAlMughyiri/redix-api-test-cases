@@ -1,0 +1,17 @@
+{
+  "order" : "pnnn",
+  "description" : "A counted account holding less than its books shows the shortfall as the difference, whatever was left out",
+  "expectedResult" : "Bank 700 and «كاش» 300 by their books, surplus 1000: a count of the bank alone at 650.50 answers the total 950.50 and the difference (49.50), the summary's too",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 588: an unchecked account counts at its books balance (the owner, 27 Dec 2026)",
+  "groups" : [ "UC-041" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

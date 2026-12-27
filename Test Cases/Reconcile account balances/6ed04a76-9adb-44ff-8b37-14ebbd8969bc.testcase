@@ -1,0 +1,17 @@
+{
+  "order" : "pnn",
+  "description" : "An account the count leaves out, a disabled one too, counts at its books balance and adds nothing to the difference",
+  "expectedResult" : "Bank 700 and «كاش» 300 by their books, surplus 1000: a count of the bank alone at 700 answers the total 1000, the difference 0, and the summary's difference 0; the same with «كاش» disabled",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 588: an unchecked account counts at its books balance (the owner, 27 Dec 2026)",
+  "groups" : [ "UC-041" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}
