@@ -1,0 +1,17 @@
+{
+  "order" : "zp",
+  "description" : "A supplier waiting for approval is answered by its id to whoever sees an entry holding it",
+  "expectedResult" : "A supplier a field person added, waiting for approval, held by a purchase sent for approval: GET /suppliers/search with supplier answers it to another recorder, who sees that purchase's table, though it is not on offer to them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 652",
+  "groups" : [ "UC-018" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 03:35:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:35:00 [Asia/Riyadh]",
+  "module" : "UC-018",
+  "testData" : "",
+  "preConditions" : ""
+}

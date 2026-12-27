@@ -1,0 +1,17 @@
+{
+  "order" : "zq",
+  "description" : "A supplier waiting for approval is not answered by its id when no entry the person sees holds it",
+  "expectedResult" : "GET /suppliers/search with supplier answers nothing for a recorder when the supplier waiting for approval is held by no entry, only by the admin's draft, or only by an entry in a table unticked for them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 652",
+  "groups" : [ "UC-018" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 03:35:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:35:00 [Asia/Riyadh]",
+  "module" : "UC-018",
+  "testData" : "",
+  "preConditions" : ""
+}

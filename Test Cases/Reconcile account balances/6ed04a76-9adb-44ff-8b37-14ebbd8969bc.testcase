@@ -5,7 +5,7 @@
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "redix-api findings row 588: an unchecked account counts at its books balance (the owner, 27 Dec 2026)",
+  "reference" : "redix-api #225 row 588",
   "groups" : [ "UC-041" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
