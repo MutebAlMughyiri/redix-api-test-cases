@@ -1,7 +1,7 @@
 {
   "order" : "n",
-  "description" : "10c_a deduction a credit note and a removed entry are not listed and cannot take one",
-  "expectedResult" : "A deduction, a credit note and a removed entry are not listed and cannot take one",
+  "description" : "A removed entry is not listed and cannot take one",
+  "expectedResult" : "A removed entry is not in the attachable list, and attaching a file to it is not found (404)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:10:00 [Asia/Riyadh]",
   "module" : "UC-039",
   "testData" : "",
   "preConditions" : ""

@@ -1,0 +1,17 @@
+{
+  "order" : "zp",
+  "description" : "An entry whose amount is minus, a partner's withdrawal among them, is listed and takes a file",
+  "expectedResult" : "A purchase with a minus movement and a partner's «سحب مبلغ» in «رأس المال» are both in the attachable list, and each takes a shared file (200) that its page then lists",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 589: every entry takes a file (the owner, 27 Dec 2026)",
+  "groups" : [ "UC-039" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 03:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:10:00 [Asia/Riyadh]",
+  "module" : "UC-039",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -9,8 +9,8 @@
   "groups" : [ "UC-001" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
-  "createdAt" : "Sunday 27-12-2026 At 03:15:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 27-12-2026 At 03:15:00 [Asia/Riyadh]",
+  "createdAt" : "Sunday 27-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 03:00:00 [Asia/Riyadh]",
   "module" : "UC-001",
   "testData" : "",
   "preConditions" : ""
