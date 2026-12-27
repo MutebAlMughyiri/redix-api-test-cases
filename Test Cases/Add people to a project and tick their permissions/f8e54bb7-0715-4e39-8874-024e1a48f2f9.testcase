@@ -1,0 +1,17 @@
+{
+  "order" : "zwqnn",
+  "description" : "Taking a person out asks to remove users and unticking anything else to grant permissions",
+  "expectedResult" : "Someone holding «منح الصلاحيات وسحبها» alone is answered 403 taking «قراءة المشروع», whatever its letters' case; someone holding «إزالة المستخدمين» alone is answered 403 taking another permission, and takes the person out of the project with «قراءة المشروع»",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 27 Dec 2026, findings row 669: taking a person out asks «إزالة المستخدمين»",
+  "groups" : [ "UC-008" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 19:29:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 19:29:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}
