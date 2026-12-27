@@ -1,0 +1,17 @@
+{
+  "order" : "zc",
+  "description" : "A permission and a table given and taken read given and taken, as «منح» and «سحب» say",
+  "expectedResult" : "Project History, area people, newest first, reads: given tableSight, taken tableSight, taken permission, given permission",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 625",
+  "groups" : [ "UC-069" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 04:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 04:45:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}
