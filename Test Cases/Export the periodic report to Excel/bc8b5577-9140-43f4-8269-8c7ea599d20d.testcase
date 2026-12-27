@@ -1,0 +1,17 @@
+{
+  "order" : "xnn",
+  "description" : "A partners distributions sheet shows what remains as what is due less what was taken and the surplus takes the distributions off",
+  "expectedResult" : "A partner of 1,000 capital takes out 400: the issued report's sheet of توزيعات الأرباح shows «المتبقي» as the cell of «المستحقات» less the total, 600; الخلاصة shows the distributions at 400, the surplus formula ends by taking that line off, the surplus 600 equals the accounts total 600 and the check reads TRUE",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 27 Dec 2026: المتبقي = المستحق - الاجمالي, a payout above zero",
+  "groups" : [ "UC-055" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 23:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 23:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}
