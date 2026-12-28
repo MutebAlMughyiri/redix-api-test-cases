@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "UC-036 R9: a push through Huawei Push Kit is sent as an important work notice, for its banner; one through Firebase carries none of Push Kit's fields",
+  "expectedResult" : "An entry sent to a decider with a Huawei phone and a Firebase phone: the message Push Kit is asked to send carries android.category WORK and android.notification.importance NORMAL; the Firebase message's android part is only priority HIGH",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #53, the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 15:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
