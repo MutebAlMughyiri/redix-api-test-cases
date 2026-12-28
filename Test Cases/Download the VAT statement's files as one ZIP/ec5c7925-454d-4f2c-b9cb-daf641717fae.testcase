@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "The ZIP asks SeeVat and DownloadVatStatement, and seeing every table, as the workbook does",
+  "expectedResult" : "The ZIP asks SeeVat and DownloadVatStatement, and seeing every table, as the workbook does",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #113",
+  "groups" : [ "UC-056" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "UC-056",
+  "testData" : "",
+  "preConditions" : ""
+}
