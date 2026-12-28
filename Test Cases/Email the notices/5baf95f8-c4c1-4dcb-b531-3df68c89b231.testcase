@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "UC-077 R5: a rejected request to join is emailed titled REDIX, the project it asked for left unnamed (the owner, 28 Dec 2026)",
+  "expectedResult" : "A newcomer who turned on the email of joinRequestRejected asks to join and is rejected: the notice emailed to them has TITLE app.title (REDIX) and TEXT the words of notifications.joinRequestRejected",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner, 28 Dec 2026",
+  "groups" : [ "UC-077" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

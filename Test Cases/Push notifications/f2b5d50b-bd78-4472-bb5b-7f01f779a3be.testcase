@@ -1,0 +1,17 @@
+{
+  "order" : "k",
+  "description" : "UC-036 R5: a request to join let in is pushed titled its project's name, not REDIX",
+  "expectedResult" : "A newcomer's request to join is approved: the push is titled the project's name its bell row carries, not app.title, with the words of notifications.joinRequestApproved",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner, 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
