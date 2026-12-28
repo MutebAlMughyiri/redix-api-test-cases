@@ -1,7 +1,7 @@
 {
   "order" : "g",
-  "description" : "UC-077 R1, R2: every kind the bell tells can be mailed, the welcome on until turned off, every other kind once turned on",
-  "expectedResult" : "GET /me/emails lists the twelve kinds in the database's order, only addedToProject on, isProven true after a code sign-in; an entry sent for approval mails the decider nothing until they turn entrySubmitted on, then the next one mails «قيد ينتظر قرارك» (redix-api #124 R4, R7, R12)",
+  "description" : "UC-077 R1, R2: every kind the bell tells can be mailed, the welcome and an entry waiting on until turned off, every other kind once turned on (the owner, 28 Dec 2026)",
+  "expectedResult" : "GET /me/emails lists the thirteen kinds in the database's order, entrySubmitted and addedToProject on, isProven true after a code sign-in; an entry sent for approval mails the decider who never chose «قيد ينتظر قرارك»; once they turn entrySubmitted off, only addedToProject is on and the next entry sent mails them nothing (redix-api #124 R4, R7, R12; the owner, 28 Dec 2026)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 23:30:00 [Asia/Riyadh]",
   "module" : "UC-077",
   "testData" : "",
   "preConditions" : ""
