@@ -1,0 +1,17 @@
+{
+  "order" : "yonn",
+  "description" : "Another change to an entry waiting for approval is still refused",
+  "expectedResult" : "After the change to 175 was sent, a change to 180 is refused 409 entryWaitingForDecision",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 687 (redix-api #225)",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

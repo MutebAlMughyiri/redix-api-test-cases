@@ -1,0 +1,17 @@
+{
+  "order" : "sn",
+  "description" : "A project's file is sent for no cache to keep",
+  "expectedResult" : "A kept document's file is answered with Cache-Control no-store, so nothing of it stays in the browser after signing out",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 698 (redix-api #225)",
+  "groups" : [ "UC-064" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "yon",
+  "description" : "A change sent again after it went for approval is answered as kept",
+  "expectedResult" : "Someone of the field changes their draft to 175 and sends it; the same change sent again is answered 200, pending approval, not refused",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 687 (redix-api #225)",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

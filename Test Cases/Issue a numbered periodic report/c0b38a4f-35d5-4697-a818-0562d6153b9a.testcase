@@ -1,0 +1,17 @@
+{
+  "order" : "snnnnnnn",
+  "description" : "An issue naming the number after the latest issues it",
+  "expectedResult" : "With report 1 issued, an issue naming 2 issues report 2, and the project has two reports",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 685 (redix-api #225)",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

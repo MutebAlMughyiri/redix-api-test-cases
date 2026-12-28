@@ -1,0 +1,17 @@
+{
+  "order" : "znnb",
+  "description" : "Taking what is due as it shows leaves nothing and a riyal more is overdrawn",
+  "expectedResult" : "Partners A of 299 capital and B of 1, and a net profit of 301: A's profit, 299 × 301 ÷ 300 = 299.99666…, is 300.00, rounded once to the halala, and what is due 599.00; taking 599 leaves 0 remaining, not overdrawn; taking 1 more leaves -1, overdrawn; B's due is 2.00",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 722: a partner's profit and due in halalas, compared to the halala; redix-api #226 A7, D3, D14",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

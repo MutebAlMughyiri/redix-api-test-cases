@@ -1,0 +1,17 @@
+{
+  "order" : "snnnnnn",
+  "description" : "An issue sent again with the number it showed issues one report",
+  "expectedResult" : "Issue pressed twice with the number 1 that the next report showed answers report 1 both times, and the project has one report",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 685 (redix-api #225)",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

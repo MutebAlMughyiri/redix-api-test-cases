@@ -1,0 +1,17 @@
+{
+  "order" : "un",
+  "description" : "The profit percent is kept to ten decimals",
+  "expectedResult" : "Expenses of 300 and sales of 400: the net cost 300, the profit 100, and the profit percent 33.3333333333, ten decimals as the API writes it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026: percentages such as the profit rate keep ten decimals",
+  "groups" : [ "UC-049" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}

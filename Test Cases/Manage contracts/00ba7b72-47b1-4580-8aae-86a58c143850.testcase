@@ -1,0 +1,17 @@
+{
+  "order" : "zzonrn",
+  "description" : "A contract with no item chosen is refused as no item offered",
+  "expectedResult" : "A contract whose body leaves itemId out is refused 400 itemNotOffered, not as a request the API cannot read",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 701 (redix-api #225)",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

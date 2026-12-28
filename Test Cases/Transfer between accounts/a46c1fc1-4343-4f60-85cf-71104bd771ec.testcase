@@ -1,0 +1,17 @@
+{
+  "order" : "tnn",
+  "description" : "An id another person's transfer holds is refused and nothing moves again",
+  "expectedResult" : "The same transfer sent by another person with Transfer money is refused 409 transferExists, and the balances stay 4,900 and 100",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 685 (redix-api #225)",
+  "groups" : [ "UC-040" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-040",
+  "testData" : "",
+  "preConditions" : ""
+}

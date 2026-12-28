@@ -1,0 +1,17 @@
+{
+  "order" : "jon",
+  "description" : "An archive edited to point at another project's account is refused and nothing is saved",
+  "expectedResult" : "An archive whose entry is edited to pay from another project's bank is refused 400 notAnArchive, and the project keeps the supplier added since",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 696 (redix-api #225)",
+  "groups" : [ "UC-073" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-073",
+  "testData" : "",
+  "preConditions" : ""
+}

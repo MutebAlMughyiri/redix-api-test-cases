@@ -1,0 +1,17 @@
+{
+  "order" : "zzzsnnnnnnnnodn",
+  "description" : "A renewal whose answer was lost renews again with the token it sent",
+  "expectedResult" : "A session renewed with its refresh token renews again with the same token, its answer lost, and the token that second renewal gave renews too",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 688 (redix-api #225)",
+  "groups" : [ "UC-002" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
