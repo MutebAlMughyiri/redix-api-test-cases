@@ -1,0 +1,17 @@
+{
+  "order" : "snnnnn",
+  "description" : "Approving a payout and issuing again lowers its accounts line by it and leaves the difference where the count put it",
+  "expectedResult" : "A partner's 1,000 is approved into the bank and the bank is counted at 990; the report issued then carries the bank at 1,000 and a difference of -10.00; a payout of 300 from the partner's table in توزيعات الأرباح is approved; the report issued next carries the bank at 700 and the difference still -10.00",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053, #227 acceptance criterion 2",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 04:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 04:10:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
