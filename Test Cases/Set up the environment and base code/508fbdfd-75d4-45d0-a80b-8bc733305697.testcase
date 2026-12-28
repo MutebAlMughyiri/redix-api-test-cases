@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnnnn",
+  "description" : "A start that names no environment, or names it empty, stops at once naming REDIX_Environment and opens no database: the server, migrate, settings export and settings import alike",
+  "expectedResult" : "With no REDIX_Environment, or an empty one, each start ends with exit code 1, its error names REDIX_Environment, and its folder holds no database: neither the one REDIX_Database__Path names, nor Prod's, nor one in the local data folder",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, reversing redix-api #225 findings row 627's default to Prod",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:45:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnnnnn",
+  "description" : "The metrics page answers on the port its setting names on the server itself",
+  "expectedResult" : "With REDIX_Dev_Metrics__Address=127.0.0.1:9472, /metrics answers 200 there in Prometheus' text format, with the goroutines, Go's heap and collections, the database's file above 0 bytes and its write-ahead log, and both pools' waits for a connection; the instance's memory, or the reason it is not measured where no control group counts it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 28 Dec 2026: the metrics page in REDIX, on the server's loopback (redix-api #151)",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}

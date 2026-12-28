@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnnnnnn",
+  "description" : "Neither the API's door nor the web's serves the metrics page",
+  "expectedResult" : "/metrics answers 404 on the API's door and on the web's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 28 Dec 2026: the metrics page in REDIX, on the server's loopback (redix-api #151)",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
