@@ -1,0 +1,17 @@
+{
+  "order" : "zq",
+  "description" : "UC-036: the admin deciding a project they manage is told nothing of their own decision, nor of their own project registered (the owner, 28 Dec 2026)",
+  "expectedResult" : "The admin registers a project, which they manage, and approves it: the admin's bell holds nothing about it, neither projectRegistered nor projectApproved",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner, 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
