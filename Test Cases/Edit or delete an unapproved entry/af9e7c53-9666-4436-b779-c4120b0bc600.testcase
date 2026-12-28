@@ -1,7 +1,7 @@
 {
   "order" : "yonn",
   "description" : "Another change to an entry waiting for approval is still refused",
-  "expectedResult" : "After the change to 175 was sent, a change to 180 is refused 409 entryWaitingForDecision",
+  "expectedResult" : "After the change to 175 was sent, a change to 180 made on the entry as it was before it is refused 409 entryWaitingForDecision, and the entry keeps 175",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 28-12-2026 At 11:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 23:20:00 [Asia/Riyadh]",
   "module" : "UC-033",
   "testData" : "",
   "preConditions" : ""
