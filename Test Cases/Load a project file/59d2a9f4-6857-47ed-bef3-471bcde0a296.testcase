@@ -1,0 +1,17 @@
+{
+  "order" : "zuoxbnnnnn",
+  "description" : "A partners table in the distributions comes back linked to the same partners table in the capital when its project file is loaded elsewhere",
+  "expectedResult" : "A project holds the partners A and B in رأس المال and a table A in توزيعات الأرباح for B's table; its project file loaded into another project gives that project's table A in توزيعات الأرباح the link to its own table B in رأس المال",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-071, redix-api #226 A12, G8",
+  "groups" : [ "UC-071" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 04:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 04:14:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
