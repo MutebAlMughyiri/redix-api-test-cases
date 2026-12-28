@@ -1,0 +1,17 @@
+{
+  "order" : "zy",
+  "description" : "UC-036: a tick that changes nothing, and a permission request approved, tell nobody that permissions changed",
+  "expectedResult" : "Ticking a permission held and unticking one not held tell nothing; a request approved tells permissionRequestApproved alone",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "v",
-  "description" : "Someone who left a project is no longer told of it",
-  "expectedResult" : "Someone who left a project no longer sees it (BR-33)",
+  "description" : "Someone who left a project is no longer told of it, but that they were removed",
+  "expectedResult" : "Someone taken out of a project no longer sees what they were told of it: the project's notifications are only removedFromProject (BR-33, the owner, 28 Dec 2026)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 18-11-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
   "module" : "UC-036",
   "testData" : "",
   "preConditions" : ""

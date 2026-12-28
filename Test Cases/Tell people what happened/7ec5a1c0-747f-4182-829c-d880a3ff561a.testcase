@@ -1,0 +1,17 @@
+{
+  "order" : "zw",
+  "description" : "UC-036: nobody is told of their own approved entry removed, and an entry removed before it was approved tells nobody",
+  "expectedResult" : "Someone removing their own approved entry is told only of its approval; an entry still waiting deleted by the admin leaves its author nothing about it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

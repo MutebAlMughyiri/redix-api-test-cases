@@ -1,0 +1,17 @@
+{
+  "order" : "zv",
+  "description" : "UC-036: an approved entry removed tells whoever recorded it, naming its number",
+  "expectedResult" : "An entry sent by its author and approved, then removed by someone holding the removal: the author's notifications hold entryRemoved, unread, naming the entry and its number",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

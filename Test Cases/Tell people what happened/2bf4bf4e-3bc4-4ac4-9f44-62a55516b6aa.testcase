@@ -1,0 +1,17 @@
+{
+  "order" : "zz",
+  "description" : "UC-036: someone removed from a project is told so once, the project named, and nothing of it after",
+  "expectedResult" : "Taking readProject: the person's notifications of the project are removedFromProject alone, with the project's name; an entry sent after tells them nothing",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
