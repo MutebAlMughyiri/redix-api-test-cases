@@ -1,0 +1,17 @@
+{
+  "order" : "yq",
+  "description" : "A change sent again after someone else changed the entry is refused as entryChangedSince and overwrites nothing",
+  "expectedResult" : "Someone of the field sends an entry of 150; the admin changes it to 175, another manager of any entry then changes it to 180; the admin's change sent again with its old lastChange is refused 409 entryChangedSince; the entry keeps 180 and its last change",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

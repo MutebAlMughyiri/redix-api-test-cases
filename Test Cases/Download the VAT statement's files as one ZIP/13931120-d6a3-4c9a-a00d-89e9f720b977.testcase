@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "A kept file that is missing is named by its entry in the statement, so its page grays the ZIP with the entry the ZIP refuses with",
+  "expectedResult" : "A kept file that is missing is named by its entry in the statement, so its page grays the ZIP with the entry the ZIP refuses with",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #113",
+  "groups" : [ "UC-056" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "UC-056",
+  "testData" : "",
+  "preConditions" : ""
+}

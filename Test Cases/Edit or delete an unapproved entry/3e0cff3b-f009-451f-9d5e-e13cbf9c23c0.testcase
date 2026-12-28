@@ -1,0 +1,17 @@
+{
+  "order" : "yr",
+  "description" : "A change sent again after its entry was rejected is answered as kept and leaves the rejection as it was",
+  "expectedResult" : "Someone of the field changes their draft to 175 and sends it, the admin rejects it; the same change sent again is answered 200, the entry still rejected and its last change unchanged",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

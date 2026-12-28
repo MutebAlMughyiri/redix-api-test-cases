@@ -1,0 +1,17 @@
+{
+  "order" : "yp",
+  "description" : "A change that carries no last change, sent by an app older than it, is refused as appTooOld and changes nothing",
+  "expectedResult" : "Someone of the field changes their draft of 150 to 175 with no lastChange: 409 appTooOld; the entry keeps 150 and its last change",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

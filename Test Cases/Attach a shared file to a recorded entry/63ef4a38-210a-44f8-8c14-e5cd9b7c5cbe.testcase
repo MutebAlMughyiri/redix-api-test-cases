@@ -1,0 +1,17 @@
+{
+  "order" : "zq",
+  "description" : "A change that replaced an entry's own file beside a shared one, sent again after its answer was lost, finds its file and is answered as kept, writing nothing",
+  "expectedResult" : "An entry holds a shared file and its own; a change replaces its own file with another; the same change sent again is answered 200, the entry holds the shared file and the chosen one, and its last change is unchanged",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026",
+  "groups" : [ "UC-039" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "module" : "UC-039",
+  "testData" : "",
+  "preConditions" : ""
+}
