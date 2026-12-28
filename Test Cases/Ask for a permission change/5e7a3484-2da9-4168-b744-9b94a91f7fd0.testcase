@@ -1,0 +1,17 @@
+{
+  "order" : "k",
+  "description" : "Someone removed from a project has their waiting request withdrawn, so approving it cannot let them in again; another person's request still waits (the owner, 28 Dec 2026)",
+  "expectedResult" : "Two members ask for recordEntries; the admin removes one: the waiting list holds only the other's request, approving the removed person's answers 404, and their project list does not hold the project",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner, 28 Dec 2026",
+  "groups" : [ "UC-009" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
