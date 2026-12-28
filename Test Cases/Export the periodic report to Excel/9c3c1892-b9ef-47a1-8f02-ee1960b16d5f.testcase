@@ -1,0 +1,19 @@
+{
+  "order" : "s",
+  "description" : "The summary holds the surplus the capital the revenue the sales and profit and what waits on the right and the accounts and the expenses on the left",
+  "expectedResult" : "On the right, top to bottom: the surplus, its difference from the accounts and the match; رأس المال; «ايرادات» to «مجموع الايرادات»; المبيعات, «التكلفة (المصروفات - الإيرادات)», الربح, نسبة الربح من التكلفة and توزيعات الأرباح; then what waits. On the left: the account, «إجمالي الحسابات», then «مصروفات», its categories, «مجموع المصروفات», the previous report's expenses and the difference. The report's number, day and time stand on one line under the project, and «مصروفات التقرير الحالي» is not repeated",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner's layout of الخلاصة, 28 Dec 2026",
+  "groups" : [
+    "UC-055"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

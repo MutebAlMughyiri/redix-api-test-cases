@@ -1,7 +1,7 @@
 {
   "order" : "p",
-  "description" : "The workbook shows waiting expenses beside their difference and waiting revenue and partners equity under the surplus",
-  "expectedResult" : "With an expense of 5, a tax refund of 70 and two partners' entries of 200 waiting, الخلاصة shows the one expense waiting and its 5 under the difference, then under the surplus the revenue entry waiting and its 70, and «حقوق الشركاء بانتظار الاعتماد (2)» and its 200 (findings row 147, redix-api #226 A10)",
+  "description" : "The workbook shows what waits, the expenses, the revenue and the partners equity, in a box of its own under the sales and profit",
+  "expectedResult" : "With an expense of 5, a tax refund of 70 and two partners' entries of 200 waiting, الخلاصة shows under توزيعات الأرباح, a row apart, the one expense waiting and its 5, the revenue entry waiting and its 70, and «رأس المال والتوزيعات بانتظار الاعتماد (2)» and its 200 (findings row 147, redix-api #226 A10; the owner's layout, 28 Dec 2026)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Saturday 26-12-2026 At 08:00:14 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
   "module" : "UC-055",
   "testData" : "",
   "preConditions" : ""

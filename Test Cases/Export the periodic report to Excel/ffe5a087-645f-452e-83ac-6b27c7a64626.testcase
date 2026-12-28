@@ -1,7 +1,7 @@
 {
   "order" : "n",
   "description" : "The workbook is laid out as the statement and every total is live",
-  "expectedResult" : "The workbook holds الخلاصة, رأس المال, the purchases' table and the hidden lists; الخلاصة shows the project, the report's number and day, the account beside them, revenue on one side and expenses on the other, under the revenue «حقوق الشركاء» with رأس المال, صافي الربح and توزيعات الأرباح making the surplus, every total a formula and العظم reading its table's total; a movement names its movement type (AC-46.1, redix-api #129, #226 D7)",
+  "expectedResult" : "The workbook holds الخلاصة, رأس المال, the purchases' table and the hidden lists; الخلاصة shows the project and the previous report's expenses, the surplus made of الربح and رأس المال less توزيعات الأرباح, the cost named as the home names it, every total a formula and العظم reading its table's total; a movement names its movement type (AC-46.1, redix-api #129, #226 D7; the owner's layout, 28 Dec 2026)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 06-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Saturday 26-12-2026 At 08:00:14 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
   "module" : "UC-055",
   "testData" : "",
   "preConditions" : ""

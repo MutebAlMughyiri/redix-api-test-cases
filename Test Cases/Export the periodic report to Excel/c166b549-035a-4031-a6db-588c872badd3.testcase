@@ -1,0 +1,19 @@
+{
+  "order" : "s",
+  "description" : "The surplus box says in words whether the accounts match the surplus",
+  "expectedResult" : "An expense of 115 paid from the bank: «المطابقة» reads «مطابق», its formula naming «غير مطابق» for accounts that differ from the surplus, and no cell reads TRUE",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026: the match in words, not TRUE or FALSE",
+  "groups" : [
+    "UC-055"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}

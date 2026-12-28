@@ -1,0 +1,19 @@
+{
+  "order" : "s",
+  "description" : "With nothing waiting the workbook draws no line of what waits",
+  "expectedResult" : "A project with nothing waiting: الخلاصة ends its right side with توزيعات الأرباح, and no line says what waits",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053 A10; the owner's layout, 28 Dec 2026: a line shows only when something waits",
+  "groups" : [
+    "UC-055"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 14:30:00 [Asia/Riyadh]",
+  "module" : "UC-055",
+  "testData" : "",
+  "preConditions" : ""
+}
