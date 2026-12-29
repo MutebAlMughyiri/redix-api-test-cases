@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnnnnnnnn",
+  "description" : "redix-api #232 R6: a server not started to let the tests move its clock has no route that moves it",
+  "expectedResult" : "On a server started without REDIX_Clock__Movable, as every instance and every run but the clock group's, PUT /test/clock answers 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 14:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 14:00:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
