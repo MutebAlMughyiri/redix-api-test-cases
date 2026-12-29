@@ -1,0 +1,17 @@
+{
+  "order" : "l",
+  "description" : "redix-api #232 R11: the approval history leaves out an entry of a table the person was unticked from",
+  "expectedResult" : "A person who reads the approval history sees the decisions on both tables' entries; once a table is unticked for them, only the seen table's, while the manager's history still names the unticked table",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-009" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 14:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 14:40:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}

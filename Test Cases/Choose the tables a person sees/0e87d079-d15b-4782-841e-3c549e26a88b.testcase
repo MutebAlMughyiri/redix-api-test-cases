@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "redix-api #232 R11: the entries count leaves out the entries of a table the person was unticked from",
+  "expectedResult" : "A person counts as many entries seen as the manager under the entries' filters; once a table is unticked for them, one fewer, while the manager's count stays",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-009" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 14:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 14:40:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
