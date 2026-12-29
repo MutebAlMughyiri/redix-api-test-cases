@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnnnnnnnnnn",
+  "description" : "redix-api #232 R52: a profiler address the database keeps turns the profiler on at the start, and an empty one leaves it off",
+  "expectedResult" : "After settings import keeps REDIX_Profiling__Address=127.0.0.1:6071, a Dev server started with no profiler variable answers /debug/pprof/heap?debug=1 there with 200; after it keeps REDIX_Profiling__Address= empty, nothing answers on 6071 once the server answers its health",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 29 Dec 2026: pprof switched on and off by a setting stored in the database (redix-api #232 R52)",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}

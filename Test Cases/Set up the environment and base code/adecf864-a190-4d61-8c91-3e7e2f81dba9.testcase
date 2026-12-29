@@ -1,6 +1,6 @@
 {
   "order" : "ubnnnnnn",
-  "description" : "The profiler answers on the port its variable names on the server itself",
+  "description" : "The profiler answers on the port its setting names on the server itself",
   "expectedResult" : "With REDIX_Dev_Profiling__Address=127.0.0.1:6061, /debug/pprof/heap?debug=1 and /debug/pprof/goroutine?debug=1 answer 200 there, with the heap profile and the goroutine profile",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 22:00:00 [Asia/Riyadh]",
   "module" : "UC-001",
   "testData" : "",
   "preConditions" : ""

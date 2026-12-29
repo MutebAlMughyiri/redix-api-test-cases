@@ -1,7 +1,7 @@
 {
   "order" : "ubnnnnnnnn",
   "description" : "A profiler address off the server itself stops the server at its start, naming its variable",
-  "expectedResult" : "REDIX_Profiling__Address set to 0.0.0.0:6061, :6061, 192.0.2.10:6061, localhost:6061 or 127.0.0.1 with no port stops the server at once, exit code 1, naming REDIX_Profiling__Address",
+  "expectedResult" : "REDIX_Profiling__Address set to 0.0.0.0:6061, :6061, 192.0.2.10:6061, localhost:6061 or 127.0.0.1 with no port, or kept in the database as 0.0.0.0:6061, stops the server at once, exit code 1, naming REDIX_Profiling__Address",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 22:00:00 [Asia/Riyadh]",
   "module" : "UC-001",
   "testData" : "",
   "preConditions" : ""
