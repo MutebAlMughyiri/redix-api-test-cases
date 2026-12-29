@@ -1,0 +1,17 @@
+{
+  "order" : "zzz",
+  "description" : "Findings row 727: only an entry's line of the account history carries its entry's kind",
+  "expectedResult" : "In a project with a sale of 1000 into its bank, a second account, a transfer of 400, a purchase of 300 and a count, the account history's lines of the purchase and the sale carry entryKind purchase and revenue, and the count's, the transfer's and the two accounts' lines carry no entryKind",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 findings row 727; the owner, 29 Dec 2026, redix-api #232",
+  "groups" : [ "UC-015" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
