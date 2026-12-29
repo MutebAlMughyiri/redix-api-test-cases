@@ -1,0 +1,17 @@
+{
+  "order" : "ubnnnnnnnnnnnnnn",
+  "description" : "redix-api #232 R10: a database holding History lines under the old names, upgraded by migrate, keeps every line, AssignProject now Give and RemoveProject Take",
+  "expectedResult" : "A database built at migration 97 from redix-api's own migrations, holding three History lines, AssignProject, RemoveProject and Create, is upgraded by the server's migrate, which ends with 0: the three lines are still there in their order, Give, Take and Create, each with the record and the after it had",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 14:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 14:15:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : "redix-api checked out beside redix-api-automation, as CI checks the two out"
+}
