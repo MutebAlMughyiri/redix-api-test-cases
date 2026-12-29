@@ -1,0 +1,17 @@
+{
+  "order" : "ze",
+  "description" : "A project files load longer than a page is one line for each entry it sent and each it approved, across the pages, and none for their parts",
+  "expectedResult" : "Two and a half pages of approved entries loaded from one project file are, read a page at a time to the end of the project history, two lines each, its sending and its approval, no line twice and no line of an entry's parts, though the pages begin and end inside the load (UC-069 R2, redix-api #232 point 7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069 R2",
+  "groups" : [ "UC-069" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 21:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 21:00:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}
