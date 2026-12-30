@@ -1,0 +1,17 @@
+{
+  "order" : "snnnnnnnnn",
+  "description" : "Five PDFs asked at the same moment, beyond the three the server makes together, wait their turn and each arrives whole: none is refused",
+  "expectedResult" : "Of a project with five reports issued, each holding its own entries, the five reports' PDFs asked at the same moment each answer 200 with a whole PDF of its own report: the server makes at most three PDFs at a time, and a fourth and a fifth wait in a queue and start when one finishes, never refused for being one too many (the owner, 30 Dec 2026, redix-api #232 R2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232 R2",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 21:35:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 21:35:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

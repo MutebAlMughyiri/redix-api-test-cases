@@ -1,7 +1,7 @@
 {
   "order" : "snnnnnnnn",
-  "description" : "A report of 2,500 entries, laid out a thousand rows at a time, is one PDF holding every row once and in order, its parts cut at a page boundary so no page of the item is short but its last",
-  "expectedResult" : "Of a project of 2,500 approved entries, the next report issued downloads as one PDF whose pages, read in order, hold the rows of entries 1 to 2,500, each once; every page of the item between its first, under its title, and its last holds as many rows as a page holds. The server lays it out a thousand table rows at a time, so no run of Typst holds the whole report in memory, and ends each part cut inside the item with the last page its rows fill, the next part going on from the row after it, their pages numbered on (the owner, 29 and 30 Dec 2026, redix-api #232 step 7)",
+  "description" : "A report of 2,500 entries, laid out two hundred rows at a time, is one PDF holding every row once and in order, its parts cut at a page boundary so no page of the item is short but its last",
+  "expectedResult" : "Of a project of 2,500 approved entries, the next report issued downloads as one PDF whose pages, read in order, hold the rows of entries 1 to 2,500, each once; every page of the item between its first, under its title, and its last holds as many rows as a page holds. The server lays it out two hundred table rows at a time, so no run of Typst holds the whole report in memory, and ends each part cut inside the item with the last page its rows fill, the next part going on from the row after it, their pages numbered on (the owner, 29 and 30 Dec 2026, redix-api #232 step 7, R1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 30-12-2026 At 09:50:00 [Asia/Riyadh]",
-  "updatedAt" : "Wednesday 30-12-2026 At 11:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 21:35:00 [Asia/Riyadh]",
   "module" : "UC-053",
   "testData" : "",
   "preConditions" : ""
