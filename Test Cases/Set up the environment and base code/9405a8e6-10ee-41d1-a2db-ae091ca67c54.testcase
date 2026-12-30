@@ -1,0 +1,19 @@
+{
+  "order" : "ubnnnnnnnnnnnnnnnnn",
+  "description" : "redix-api #232 step 6: the metrics page holds how often each named query ran and how long its runs took, by its name alone",
+  "expectedResult" : "With REDIX_Dev_Metrics__Queries=true, five readings of a project's accounts raise redix_query_runs_total of AccountsOf by at least 5 and raise its redix_query_seconds_total; every line of the two figures holds a query's name and a number, never its text or a value",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 30 Dec 2026: SQLite metrics in Grafana, off unless switched on (redix-api #232, step 6)",
+  "groups" : [
+    "UC-001"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 09:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 09:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}

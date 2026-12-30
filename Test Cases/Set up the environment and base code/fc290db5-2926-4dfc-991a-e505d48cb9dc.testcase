@@ -1,0 +1,19 @@
+{
+  "order" : "ubnnnnnnnnnnnnnnnnnn",
+  "description" : "redix-api #232 step 6: the metrics page holds no query until the setting the database keeps turns them on",
+  "expectedResult" : "A Dev server started with no Metrics__Queries stored, or an empty one, shows no line of redix_query_runs_total for any query; after settings import keeps REDIX_Metrics__Queries=true it shows them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 30 Dec 2026: SQLite metrics in Grafana, off unless switched on (redix-api #232, step 6)",
+  "groups" : [
+    "UC-001"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 09:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 09:30:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
