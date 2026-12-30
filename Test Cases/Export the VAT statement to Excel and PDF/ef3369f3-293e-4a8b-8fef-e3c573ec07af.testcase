@@ -1,7 +1,7 @@
 {
   "order" : "q",
-  "description" : "Each row of the VAT workbook starts with its entry's number and ends with its first file, linked",
-  "expectedResult" : "Each row of the VAT workbook starts with its entry's number and ends with its first file, linked",
+  "description" : "The VAT workbook holds only the accountant's ten columns, no entry number and no file, and leaves the three REDIX does not keep empty",
+  "expectedResult" : "Of an approved purchase with a file, the workbook's header has ten columns and the row stops at the invoice total: no entry number, no file name and no link in any cell, and the amount before the discount, the discount and the invoice number empty (the owner 30 Dec 2026, redix-app #113)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 09:20:00 [Asia/Riyadh]",
   "module" : "UC-057",
   "testData" : "",
   "preConditions" : ""

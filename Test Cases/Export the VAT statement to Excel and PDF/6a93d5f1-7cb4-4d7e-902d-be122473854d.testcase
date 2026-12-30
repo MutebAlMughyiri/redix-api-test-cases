@@ -1,0 +1,19 @@
+{
+  "order" : "r",
+  "description" : "Each sheet of the VAT workbook closes with the sales VAT, the purchases VAT and the VAT due, its sales block left empty, a sale too",
+  "expectedResult" : "Of an approved purchase of 115 and an approved sale of 90 this quarter, the sheet has under the purchases the sales' title «ضريبة المبيعات عن الربع ... سنة ...», the same ten headers, one empty row and a total of 0 in each amount column, the sale not listed; then «إجمالي ضريبة المبيعات» (the sales' VAT total), «إجمالي ضريبة المشتريات» (the purchases' VAT total) and «فرق الضريبة المستحقة», sales less purchases, on red (the owner 30 Dec 2026, redix-app #113)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #113",
+  "groups" : [
+    "UC-057"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 09:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 09:20:00 [Asia/Riyadh]",
+  "module" : "UC-057",
+  "testData" : "",
+  "preConditions" : ""
+}
