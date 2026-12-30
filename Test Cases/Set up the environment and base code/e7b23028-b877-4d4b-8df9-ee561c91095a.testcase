@@ -1,0 +1,17 @@
+{
+  "order" : "zzznn",
+  "description" : "redix-api #232: a body in a coding the server does not read, and one that says gzip but is not, is refused as unreadable and keeps nothing",
+  "expectedResult" : "A gzipped body labelled br, which the server passes on as it is, and a plain body labelled gzip each answer 400 badRequest, and no account is kept (the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}

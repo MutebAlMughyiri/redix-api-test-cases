@@ -1,7 +1,7 @@
 {
   "order" : "zzz",
-  "description" : "redix-api #232: a JSON answer is gzipped and whole for a client that takes it and plain for one that does not, an answer, a refusal, the words and a JSON file alike; a workbook goes as it is",
-  "expectedResult" : "Asked with Accept-Encoding gzip, a project's accounts, a 404 refusal, the Arabic words and the project's JSON file answer Content-Encoding gzip, and unzipped they are the same as when asked with identity, which answers no Content-Encoding; both carry Vary Accept-Encoding. The project's workbook, asked with gzip, answers 200 with no Content-Encoding",
+  "description" : "redix-api #232: an answer over 1 KB is gzipped and whole for a client that takes it and plain for one that does not, one of 1 KB or less goes as it is, an answer, a refusal, the words and a JSON file alike; a workbook goes as it is",
+  "expectedResult" : "Asked with Accept-Encoding gzip, each of a project's accounts, a 404 refusal, the Arabic words and the project's JSON file answers Content-Encoding gzip when it is over 1 KB plain and goes as it is when it is 1 KB or less, both sizes among them; unzipped it is the same as asked plain, and both carry Vary: Accept-Encoding; a workbook goes as it is (gzhttp, the owner, 30 Dec 2026, redix-api #232)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -9,7 +9,7 @@
   "groups" : [ "UC-001" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
-  "createdAt" : "Wednesday 30-12-2026 At 01:00:00 [Asia/Riyadh]",
+  "createdAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
   "updatedAt" : "Wednesday 30-12-2026 At 01:00:00 [Asia/Riyadh]",
   "module" : "UC-001",
   "testData" : "",

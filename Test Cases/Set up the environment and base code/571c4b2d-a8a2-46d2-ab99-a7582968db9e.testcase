@@ -1,0 +1,17 @@
+{
+  "order" : "zzzn",
+  "description" : "redix-api #232: a JSON body sent gzipped is read as the same body sent plain",
+  "expectedResult" : "An account sent as gzipped JSON with Content-Encoding: gzip answers 200 and is kept, as the same body sent plain is: the server reads a body sent gzipped on every route, gzhttp's AllowCompressedRequests (the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}

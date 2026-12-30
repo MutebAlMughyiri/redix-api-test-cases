@@ -1,0 +1,17 @@
+{
+  "order" : "zzznnn",
+  "description" : "redix-api #232: a gzipped body over the request size once unzipped is refused as the same body sent plain is",
+  "expectedResult" : "A JSON body of 31 MB, under a megabyte gzipped, answers 400 and keeps nothing: the request size, 30 MB, holds the body once unzipped as well as sent (http.MaxBytesHandler inside gzhttp; the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-001" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "module" : "UC-001",
+  "testData" : "",
+  "preConditions" : ""
+}
