@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "A number of rows that is no whole number above zero is refused, and the number stays",
+  "expectedResult" : "A person who keeps 0 or -3 is refused 400 invalidNumberOfRows each time, and still reads 10 suppliers (redix-api #235 R10, #107 R2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 R10, #107 R2",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}

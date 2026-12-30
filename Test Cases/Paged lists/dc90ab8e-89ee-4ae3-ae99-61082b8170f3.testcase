@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "A number of rows above fifty is kept as fifty",
+  "expectedResult" : "A person who keeps 80 is answered 204, reads 50 suppliers and signs in to a session saying 50 (the owner, 30 Dec 2026, redix-api #235 R10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 R10",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}

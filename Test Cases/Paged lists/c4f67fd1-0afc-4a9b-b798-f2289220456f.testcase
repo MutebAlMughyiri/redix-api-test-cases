@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "A new person's number of rows is ten, which their session says and a list answers when no take is sent",
+  "expectedResult" : "A person just added to a project signs in to a session saying numberOfRows 10, and of the project's fifty-one suppliers a read with no take answers 10 (the owner, 30 Dec 2026, redix-api #235 R9, R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 R9, R11",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}

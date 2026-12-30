@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "A number of rows kept is the page of that person's lists alone, from their next read",
+  "expectedResult" : "A person who keeps 7 reads 7 suppliers at their next read and signs in to a session saying 7, while the admin still reads their own number (redix-api #235 R9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 R9",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}
