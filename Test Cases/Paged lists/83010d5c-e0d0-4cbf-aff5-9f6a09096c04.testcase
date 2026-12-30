@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "The search and the filters of the paged lists keep what they kept on the phone",
+  "expectedResult" : "The text 50 keeps the supplier, the contract and the document named 50 alone; noValue and purchases each answer a page of fifty, overrun and contractorPayments none, and entry keeps the entry it names alone (redix-api #235 D7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 D7",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}

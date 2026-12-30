@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "The counts answer each filter and the unread notifications",
+  "expectedResult" : "Of fifty-one contracts with no value and fifty-one purchases waiting, the contracts' count answers all 51, overrun 0, noValue 51, what waits answers all 51, purchases 51, contractorPayments 0, and whoever decides the entries has 51 unread (redix-api #235 D7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 D7",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}

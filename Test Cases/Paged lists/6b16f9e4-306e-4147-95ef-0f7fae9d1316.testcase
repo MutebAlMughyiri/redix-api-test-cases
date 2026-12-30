@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "A before the list no longer holds answers listChanged",
+  "expectedResult" : "On each of the ten lists, a before naming no row of it answers 409 listChanged, so the app and the web read the list again from its first page (redix-api #235 D6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 D6",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}

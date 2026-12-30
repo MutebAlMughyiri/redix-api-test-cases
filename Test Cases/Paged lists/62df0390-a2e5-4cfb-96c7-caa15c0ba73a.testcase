@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "A take above fifty is answered fifty on every paged list",
+  "expectedResult" : "On each of the ten lists, past fifty rows, take=51 and take=5000 each answer fifty rows (redix-api #235 R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #235 R7",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}
