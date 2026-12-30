@@ -1,0 +1,17 @@
+{
+  "order" : "zuoxbnnnnnn",
+  "description" : "Two imports asked at the same moment run one after the other and both finish: the second waits its turn and is never refused",
+  "expectedResult" : "Two projects, each loaded with the full project file at the same moment: both answers are 200 and each project holds its file's entries. The server runs one import at a time, the app's or the web's, a preview too; another waits in a queue and starts when the running one finishes (the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "UC-071" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
