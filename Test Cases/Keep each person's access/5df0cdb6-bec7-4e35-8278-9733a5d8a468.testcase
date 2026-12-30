@@ -1,0 +1,19 @@
+{
+  "order" : "n",
+  "description" : "redix-api #120 R6: each change to what a person may do reads their access again on their next request, and nobody else's: a permission ticked or taken, made inactive or active again, a table unticked or ticked again",
+  "expectedResult" : "For each of the six changes the admin makes to one member, another member's next request reads no access, and the changed member's next request reads theirs once: one more run of HeldInProjects",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 30 Dec 2026: refreshed only when permissions change, and only for the people affected (redix-api #120 R6, #232)",
+  "groups" : [
+    "UC-009"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}

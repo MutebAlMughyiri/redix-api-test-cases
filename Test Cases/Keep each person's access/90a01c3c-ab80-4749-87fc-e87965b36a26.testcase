@@ -1,0 +1,19 @@
+{
+  "order" : "m",
+  "description" : "redix-api #120 D1: a write that changes what nobody may do reads nobody's access again: a project renamed, a number of rows kept",
+  "expectedResult" : "Two members, each kept after a request; one renames the project and the other keeps a number of rows of 20, then each asks again: the metrics page's runs of HeldInProjects do not move",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 30 Dec 2026: permissions read once and kept, a write that changes no permission leaves them (redix-api #120 D1, #232)",
+  "groups" : [
+    "UC-009"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}

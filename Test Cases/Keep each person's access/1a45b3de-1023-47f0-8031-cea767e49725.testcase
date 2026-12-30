@@ -1,0 +1,20 @@
+{
+  "order" : "q",
+  "description" : "redix-api #120 D8: a person who asked nothing for an access token's lifetime is let go, and read again on their next request; one who asked within it is not",
+  "expectedResult" : "With the server's clock 14 minutes ahead, a renewal reads no access; with it 15 minutes and 5 seconds ahead of another person's sign-in, their renewal reads theirs once",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 30 Dec 2026: removed when their session ends (redix-api #120 D8)",
+  "groups" : [
+    "UC-009",
+    "clock"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
