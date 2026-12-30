@@ -1,0 +1,19 @@
+{
+  "order" : "o",
+  "description" : "redix-api #120 R6, BR-34: approving a project reads its starter's access again on their next request, and nobody else's",
+  "expectedResult" : "Once the admin approves a waiting project, a member of another project asks and no access is read; the one who started it asks and theirs is read once",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 30 Dec 2026: a project's status changes what its members may do (redix-api #120 R6, BR-34)",
+  "groups" : [
+    "UC-009"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}

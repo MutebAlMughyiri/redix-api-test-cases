@@ -1,0 +1,19 @@
+{
+  "order" : "p",
+  "description" : "redix-api #120 D8: a person is read on their first request, and a change to what they may do before it reads nothing",
+  "expectedResult" : "A permission ticked for someone added but not signed in reads no access; their sign-in reads theirs once, and their next request reads it no more",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 30 Dec 2026: only active people are kept, read on their first request (redix-api #120 D8)",
+  "groups" : [
+    "UC-009"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-009",
+  "testData" : "",
+  "preConditions" : ""
+}
