@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "An empty filter narrows nothing, in the list and in its count",
+  "expectedResult" : "An empty from, to and number answer 200 with both entries, and the count says 2 of 2 (the owner, 31 Dec 2026, findings row 748)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 748",
+  "groups" : [ "UC-031" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 17:19:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 17:19:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}
