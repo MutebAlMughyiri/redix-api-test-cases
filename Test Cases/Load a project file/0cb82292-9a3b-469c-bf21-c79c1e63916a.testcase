@@ -1,7 +1,7 @@
 {
   "order" : "u",
-  "description" : "A file loads its missing structure and every row approved in the managers name telling no decider",
-  "expectedResult" : "AC-57.1, D5, D6, D7, D13: a file loads its missing categories, items, tables, contracts, partners, suppliers and payment methods, and every row is recorded and approved in the manager's name, telling no decider; a contract is named by its table and adds no supplier (redix-api #197 R7)",
+  "description" : "A file loads its missing structure and every row approved in the loaders name telling no decider",
+  "expectedResult" : "AC-57.1, D5, D6, D7, D13: a file loads its missing categories, items, tables, contracts, partners, suppliers and payment methods, and every row is recorded and approved in the name of whoever loads the file, telling no decider; a contract is named by its table and adds no supplier (redix-api #197 R7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
