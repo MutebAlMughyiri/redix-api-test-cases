@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "A VAT statement's period of two years less a day is built, and one of two years is refused",
+  "expectedResult" : "From two years less a day before today to today the statement is listed and its workbook built; from two years before today to today both answer invalidPeriod",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 31 Dec 2026, redix-api #225 row 689",
+  "groups" : [ "UC-056" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-056",
+  "testData" : "",
+  "preConditions" : ""
+}
