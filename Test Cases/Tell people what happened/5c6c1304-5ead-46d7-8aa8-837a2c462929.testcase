@@ -1,0 +1,17 @@
+{
+  "order" : "zzn",
+  "description" : "UC-036, the owner 31 Dec 2026: a person's notifications hold what each of their projects told them, each naming its own project, and the unread count counts them all; a project not theirs tells them nothing",
+  "expectedResult" : "A person in two projects is told of each, each notification with its own project's name, and GET /notifications/unread answers 2; an entry sent in a third project, not theirs, is not among their notifications",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 31 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 09:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 09:10:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
