@@ -1,0 +1,17 @@
+{
+  "order" : "zv",
+  "description" : "An items and a contracts workbook open each entrys own file from its row and a row without a file opens none",
+  "expectedResult" : "Three approved purchases of an item, the first and the third each with a file of its own, the second with none: in the item's workbook the «المرفق» cell of the first row and of the third opens, with no sign-in, that entry's own file, and the second row's holds no link; a contract's payment with a file opens it from its row of the contract's workbook (the owner, 16 Nov 2026; redix-api #240 Q2: the links are made from the files the report read)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #171, redix-api #240 Q2",
+  "groups" : [ "UC-021" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 01-01-2027 At 05:28:06 [Asia/Riyadh]",
+  "updatedAt" : "Friday 01-01-2027 At 05:28:06 [Asia/Riyadh]",
+  "module" : "UC-021",
+  "testData" : "",
+  "preConditions" : ""
+}
