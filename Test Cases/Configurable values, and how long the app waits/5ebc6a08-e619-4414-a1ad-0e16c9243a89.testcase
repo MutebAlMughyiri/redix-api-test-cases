@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "redix-app #139 R1, R4: with every store's link set a minimum build above 0 is kept, and the app reads it with each store's link",
+  "expectedResult" : "A Dev server started after settings import kept the App Store's, Google Play's and AppGallery's links and appMinimumBuild 7 answers GET /config with appMinimumBuild 7 and each store's link under Stores__AppStore, Stores__GooglePlay and Stores__AppGallery",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 1 Jan 2027: store links in the config (redix-app #139 R1, R4)",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 01-01-2027 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 01-01-2027 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}

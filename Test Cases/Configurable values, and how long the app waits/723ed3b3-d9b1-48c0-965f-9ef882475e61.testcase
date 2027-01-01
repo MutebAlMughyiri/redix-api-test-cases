@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "redix-app #139 R4: settings import refuses a minimum build above 0 while a store's link is empty, naming each empty one, and keeps nothing it named",
+  "expectedResult" : "On an empty Dev database, a settings file raising appMinimumBuild to 7 with only the App Store's link exits 1 naming REDIX_Stores__GooglePlay and REDIX_Stores__AppGallery, and settings export still shows appMinimumBuild 0 and the App Store's link empty; once all three links and the minimum are kept, a file emptying AppGallery's link exits 1 naming it, and the link stays",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 1 Jan 2027: store links in the config, the minimum refused while one is empty (redix-app #139 R4)",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 01-01-2027 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 01-01-2027 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}

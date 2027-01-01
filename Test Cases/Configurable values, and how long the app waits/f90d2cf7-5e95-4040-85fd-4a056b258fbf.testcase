@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "redix-app #139: a database holding the one update link, upgraded by migrate, holds it in each store's empty link, keeps a link already set, and answers the three",
+  "expectedResult" : "A database at migration 127 holding appUpdateLink https://old.example.test/update and a hidden Google Play link, upgraded by migrate, holds the old link under the App Store and AppGallery, keeps Google Play's own, marks the three public, and holds no appUpdateLink",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "One shape only (the owner 29 Dec 2026); migration 00128 (redix-app #139)",
+  "groups" : [ "UC-070" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 01-01-2027 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 01-01-2027 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : ""
+}
